@@ -1,0 +1,14 @@
+# Review before trusting this workspace. Local, non-admin Codex only.
+sandbox_mode = "workspace-write"
+approval_policy = "never"
+web_search = "indexed"
+allow_login_shell = false
+
+[sandbox_workspace_write]
+network_access = false
+
+[agents]
+max_concurrent_threads_per_session = 6
+
+[features]
+prefer_mxc = true

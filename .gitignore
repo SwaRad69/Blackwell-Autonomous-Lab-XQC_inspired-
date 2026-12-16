@@ -1,0 +1,9 @@
+references/prior-work/
+.venv/
+__pycache__/
+*.pyc
+build/
+*.obj
+*.exe
+.env
+.env.*
