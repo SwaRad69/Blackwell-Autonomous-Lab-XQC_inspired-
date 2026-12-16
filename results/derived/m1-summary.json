@@ -1,0 +1,3473 @@
+{
+  "grouped_replay": [
+    {
+      "across_processes": {
+        "default": {
+          "max": 363.521484375,
+          "median": -3.90576171875,
+          "min": -96.9501953125,
+          "n": 4
+        },
+        "normal": {
+          "max": 62.8583984375,
+          "median": -295.768798828125,
+          "min": -484.5419921875,
+          "n": 4
+        },
+        "unchanged": {
+          "max": 2.38916015625,
+          "median": -461.05126953125,
+          "min": -1048.69677734375,
+          "n": 4
+        }
+      },
+      "hot_bytes": 1048576,
+      "pressure_quarters": 5,
+      "process_medians_cycles_per_load": [
+        {
+          "default": -96.9501953125,
+          "hot_offset": 0,
+          "normal": -484.5419921875,
+          "run": "m1-replay-01.jsonl",
+          "seed": 41001,
+          "unchanged": -1048.69677734375
+        },
+        {
+          "default": 363.521484375,
+          "hot_offset": 4096,
+          "normal": -368.85107421875,
+          "run": "m1-replay-02.jsonl",
+          "seed": 41002,
+          "unchanged": -922.375
+        },
+        {
+          "default": -8.2900390625,
+          "hot_offset": 16384,
+          "normal": -222.6865234375,
+          "run": "m1-replay-03.jsonl",
+          "seed": 41003,
+          "unchanged": 2.38916015625
+        },
+        {
+          "default": 0.478515625,
+          "hot_offset": 0,
+          "normal": 62.8583984375,
+          "run": "m1-replay-pilot.jsonl",
+          "seed": 31217,
+          "unchanged": 0.2724609375
+        }
+      ],
+      "ptx_sha256": "d1c59ddf6b09b0e2966a432f5452c197bd0655c164017c018663802078b16792"
+    },
+    {
+      "across_processes": {
+        "default": {
+          "max": 40.67333984375,
+          "median": 40.67333984375,
+          "min": 40.67333984375,
+          "n": 1
+        },
+        "normal": {
+          "max": -187.90625,
+          "median": -187.90625,
+          "min": -187.90625,
+          "n": 1
+        },
+        "unchanged": {
+          "max": 380.3603515625,
+          "median": 380.3603515625,
+          "min": 380.3603515625,
+          "n": 1
+        }
+      },
+      "hot_bytes": 3145728,
+      "pressure_quarters": 5,
+      "process_medians_cycles_per_load": [
+        {
+          "default": 40.67333984375,
+          "hot_offset": 4096,
+          "normal": -187.90625,
+          "run": "m1-replay-04.jsonl",
+          "seed": 41004,
+          "unchanged": 380.3603515625
+        }
+      ],
+      "ptx_sha256": "d1c59ddf6b09b0e2966a432f5452c197bd0655c164017c018663802078b16792"
+    }
+  ],
+  "runs": [
+    {
+      "allocated_bytes": 135790616,
+      "block_estimates": {
+        "clock64_cycles_per_load": [
+          {
+            "controls": {
+              "last_no_replay": 341.3876953125,
+              "normal_no_replay": 341.2314453125,
+              "pressured_first": 889.0361328125,
+              "warm_reference": 341.2724609375
+            },
+            "initial_priority_effect": -0.15625,
+            "warm_cold_span": 547.763671875
+          },
+          {
+            "controls": {
+              "last_no_replay": 341.2021484375,
+              "normal_no_replay": 341.2451171875,
+              "pressured_first": 889.9189453125,
+              "warm_reference": 341.3154296875
+            },
+            "initial_priority_effect": 0.04296875,
+            "warm_cold_span": 548.603515625
+          }
+        ],
+        "globaltimer_ticks_per_load": [
+          {
+            "controls": {
+              "last_no_replay": 120.75,
+              "normal_no_replay": 120.78125,
+              "pressured_first": 314.6875,
+              "warm_reference": 120.75
+            },
+            "initial_priority_effect": 0.03125,
+            "warm_cold_span": 193.9375
+          },
+          {
+            "controls": {
+              "last_no_replay": 120.8125,
+              "normal_no_replay": 120.9375,
+              "pressured_first": 314.96875,
+              "warm_reference": 120.875
+            },
+            "initial_priority_effect": 0.125,
+            "warm_cold_span": 194.09375
+          }
+        ]
+      },
+      "clock64_cycles_per_globaltimer_tick": {
+        "max": 2.827227290372671,
+        "median": 2.8251708910042383,
+        "min": 2.8216650516795867,
+        "n": 8
+      },
+      "files_sha256": {
+        "m1-cal-00.jsonl": "a91a1e4a52b484c51fa29f77c98828a113d282374077912d23e8bda78d2f9762",
+        "reset-monitor-m1-cal-00.json": "c2101c1ae6264da2e37560530afb7066388f15f62effbd576fc1e9c9e310024d",
+        "watchdog-m1-cal-00.json": "ed9e19509acbbf07206bb618ebe45895f163556c317b771df92f18a1aca1b052"
+      },
+      "hot_bytes": 1048576,
+      "hot_offset": 0,
+      "l2_bytes": 33554432,
+      "pressure_quarters": 0,
+      "profile": "calibration",
+      "ptx_sha256": "d1c59ddf6b09b0e2966a432f5452c197bd0655c164017c018663802078b16792",
+      "run": "m1-cal-00.jsonl",
+      "seed": 20261216,
+      "smids": {
+        "0": 8
+      },
+      "supervision": {
+        "hardware_window_s": 4.953,
+        "samples": 13,
+        "started_utc": "2026-12-16T19:38:13.052857+00:00",
+        "temperature_c": [
+          43,
+          44
+        ]
+      },
+      "trial_host_wall_seconds": {
+        "max": 0.00811170000815764,
+        "median": 0.00507004999963101,
+        "min": 0.003312999993795529,
+        "n": 8
+      },
+      "trials": 8,
+      "within_process": {
+        "clock64_cycles_per_load": {
+          "initial_priority_effect": {
+            "max": 0.04296875,
+            "median": -0.056640625,
+            "min": -0.15625,
+            "n": 2
+          },
+          "warm_cold_span": {
+            "max": 548.603515625,
+            "median": 548.18359375,
+            "min": 547.763671875,
+            "n": 2
+          }
+        },
+        "globaltimer_ticks_per_load": {
+          "initial_priority_effect": {
+            "max": 0.125,
+            "median": 0.078125,
+            "min": 0.03125,
+            "n": 2
+          },
+          "warm_cold_span": {
+            "max": 194.09375,
+            "median": 194.015625,
+            "min": 193.9375,
+            "n": 2
+          }
+        }
+      }
+    },
+    {
+      "allocated_bytes": 135790616,
+      "block_estimates": {
+        "clock64_cycles_per_load": [
+          {
+            "controls": {
+              "last_no_replay": 341.1494140625,
+              "normal_no_replay": 341.0830078125,
+              "pressured_first": 889.853515625,
+              "warm_reference": 341.359375
+            },
+            "initial_priority_effect": -0.06640625,
+            "warm_cold_span": 548.494140625
+          },
+          {
+            "controls": {
+              "last_no_replay": 341.2666015625,
+              "normal_no_replay": 341.13671875,
+              "pressured_first": 890.533203125,
+              "warm_reference": 341.3251953125
+            },
+            "initial_priority_effect": -0.1298828125,
+            "warm_cold_span": 549.2080078125
+          }
+        ],
+        "globaltimer_ticks_per_load": [
+          {
+            "controls": {
+              "last_no_replay": 120.8125,
+              "normal_no_replay": 121.09375,
+              "pressured_first": 314.8125,
+              "warm_reference": 121.0
+            },
+            "initial_priority_effect": 0.28125,
+            "warm_cold_span": 193.8125
+          },
+          {
+            "controls": {
+              "last_no_replay": 120.71875,
+              "normal_no_replay": 120.78125,
+              "pressured_first": 315.0,
+              "warm_reference": 120.71875
+            },
+            "initial_priority_effect": 0.0625,
+            "warm_cold_span": 194.28125
+          }
+        ]
+      },
+      "clock64_cycles_per_globaltimer_tick": {
+        "max": 2.8274414315298992,
+        "median": 2.8255160783359674,
+        "min": 2.816685483870968,
+        "n": 8
+      },
+      "files_sha256": {
+        "m1-cal-03.jsonl": "31167352691e221d7ca1ca25682a5541256ab0d28dc2822367480e6a05bcbeed",
+        "reset-monitor-m1-cal-03.json": "da0dba2b81b57a2ee6e6143e6b2228709f28d1daa819fd006f3307fbb4fb9651",
+        "watchdog-m1-cal-03.json": "e4bfdfb63c8425f3df47a86e0bc59c42588a2d00dcc1fb1de0241ca6956f7398"
+      },
+      "hot_bytes": 1048576,
+      "hot_offset": 0,
+      "l2_bytes": 33554432,
+      "pressure_quarters": 3,
+      "profile": "calibration",
+      "ptx_sha256": "d1c59ddf6b09b0e2966a432f5452c197bd0655c164017c018663802078b16792",
+      "run": "m1-cal-03.jsonl",
+      "seed": 20261216,
+      "smids": {
+        "0": 8
+      },
+      "supervision": {
+        "hardware_window_s": 4.453,
+        "samples": 12,
+        "started_utc": "2026-12-16T19:38:19.604567+00:00",
+        "temperature_c": [
+          44,
+          45
+        ]
+      },
+      "trial_host_wall_seconds": {
+        "max": 0.007529200011049397,
+        "median": 0.006850649995612912,
+        "min": 0.002466300007654354,
+        "n": 8
+      },
+      "trials": 8,
+      "within_process": {
+        "clock64_cycles_per_load": {
+          "initial_priority_effect": {
+            "max": -0.06640625,
+            "median": -0.09814453125,
+            "min": -0.1298828125,
+            "n": 2
+          },
+          "warm_cold_span": {
+            "max": 549.2080078125,
+            "median": 548.85107421875,
+            "min": 548.494140625,
+            "n": 2
+          }
+        },
+        "globaltimer_ticks_per_load": {
+          "initial_priority_effect": {
+            "max": 0.28125,
+            "median": 0.171875,
+            "min": 0.0625,
+            "n": 2
+          },
+          "warm_cold_span": {
+            "max": 194.28125,
+            "median": 194.046875,
+            "min": 193.8125,
+            "n": 2
+          }
+        }
+      }
+    },
+    {
+      "allocated_bytes": 135790616,
+      "block_estimates": {
+        "clock64_cycles_per_load": [
+          {
+            "controls": {
+              "last_no_replay": 340.63671875,
+              "normal_no_replay": 884.9677734375,
+              "pressured_first": 885.9658203125,
+              "warm_reference": 340.6552734375
+            },
+            "initial_priority_effect": 544.3310546875,
+            "warm_cold_span": 545.310546875
+          },
+          {
+            "controls": {
+              "last_no_replay": 340.6123046875,
+              "normal_no_replay": 884.998046875,
+              "pressured_first": 885.8076171875,
+              "warm_reference": 340.625
+            },
+            "initial_priority_effect": 544.3857421875,
+            "warm_cold_span": 545.1826171875
+          },
+          {
+            "controls": {
+              "last_no_replay": 340.6591796875,
+              "normal_no_replay": 884.146484375,
+              "pressured_first": 885.48046875,
+              "warm_reference": 340.6083984375
+            },
+            "initial_priority_effect": 543.4873046875,
+            "warm_cold_span": 544.8720703125
+          },
+          {
+            "controls": {
+              "last_no_replay": 340.5712890625,
+              "normal_no_replay": 885.3720703125,
+              "pressured_first": 886.5361328125,
+              "warm_reference": 340.5341796875
+            },
+            "initial_priority_effect": 544.80078125,
+            "warm_cold_span": 546.001953125
+          }
+        ],
+        "globaltimer_ticks_per_load": [
+          {
+            "controls": {
+              "last_no_replay": 121.15625,
+              "normal_no_replay": 314.71875,
+              "pressured_first": 315.0625,
+              "warm_reference": 121.21875
+            },
+            "initial_priority_effect": 193.5625,
+            "warm_cold_span": 193.84375
+          },
+          {
+            "controls": {
+              "last_no_replay": 121.125,
+              "normal_no_replay": 314.90625,
+              "pressured_first": 314.96875,
+              "warm_reference": 121.125
+            },
+            "initial_priority_effect": 193.78125,
+            "warm_cold_span": 193.84375
+          },
+          {
+            "controls": {
+              "last_no_replay": 121.1875,
+              "normal_no_replay": 314.40625,
+              "pressured_first": 314.875,
+              "warm_reference": 121.3125
+            },
+            "initial_priority_effect": 193.21875,
+            "warm_cold_span": 193.5625
+          },
+          {
+            "controls": {
+              "last_no_replay": 121.1875,
+              "normal_no_replay": 314.84375,
+              "pressured_first": 315.21875,
+              "warm_reference": 121.34375
+            },
+            "initial_priority_effect": 193.65625,
+            "warm_cold_span": 193.875
+          }
+        ]
+      },
+      "clock64_cycles_per_globaltimer_tick": {
+        "max": 2.81244733320115,
+        "median": 2.8119820597958523,
+        "min": 2.8063594514550605,
+        "n": 16
+      },
+      "files_sha256": {
+        "m1-cal-05-repeat.jsonl": "e0f75646b194d2b3899053771c615a30764bf8e978370fc1220d682f41b1b71a",
+        "reset-monitor-m1-cal-05-repeat.json": "4a5e128b7266df9c8353d9e3f9604498787a95cb9fc8422dc98b75c1e9234c39",
+        "watchdog-m1-cal-05-repeat.json": "36a430e7d89c953fae7d2fb549a7b7421720bbd6aff3e37630c84640ab4fbb35"
+      },
+      "hot_bytes": 1048576,
+      "hot_offset": 0,
+      "l2_bytes": 33554432,
+      "pressure_quarters": 5,
+      "profile": "calibration",
+      "ptx_sha256": "d1c59ddf6b09b0e2966a432f5452c197bd0655c164017c018663802078b16792",
+      "run": "m1-cal-05-repeat.jsonl",
+      "seed": 20261217,
+      "smids": {
+        "0": 16
+      },
+      "supervision": {
+        "hardware_window_s": 4.969,
+        "samples": 13,
+        "started_utc": "2026-12-16T19:39:22.705206+00:00",
+        "temperature_c": [
+          47,
+          49
+        ]
+      },
+      "trial_host_wall_seconds": {
+        "max": 0.008130200003506616,
+        "median": 0.005229800000961404,
+        "min": 0.0028839000005973503,
+        "n": 16
+      },
+      "trials": 16,
+      "within_process": {
+        "clock64_cycles_per_load": {
+          "initial_priority_effect": {
+            "max": 544.80078125,
+            "median": 544.3583984375,
+            "min": 543.4873046875,
+            "n": 4
+          },
+          "warm_cold_span": {
+            "max": 546.001953125,
+            "median": 545.24658203125,
+            "min": 544.8720703125,
+            "n": 4
+          }
+        },
+        "globaltimer_ticks_per_load": {
+          "initial_priority_effect": {
+            "max": 193.78125,
+            "median": 193.609375,
+            "min": 193.21875,
+            "n": 4
+          },
+          "warm_cold_span": {
+            "max": 193.875,
+            "median": 193.84375,
+            "min": 193.5625,
+            "n": 4
+          }
+        }
+      }
+    },
+    {
+      "allocated_bytes": 135790616,
+      "block_estimates": {
+        "clock64_cycles_per_load": [
+          {
+            "controls": {
+              "last_no_replay": 341.5478515625,
+              "normal_no_replay": 889.76953125,
+              "pressured_first": 890.404296875,
+              "warm_reference": 341.5498046875
+            },
+            "initial_priority_effect": 548.2216796875,
+            "warm_cold_span": 548.8544921875
+          }
+        ],
+        "globaltimer_ticks_per_load": [
+          {
+            "controls": {
+              "last_no_replay": 120.84375,
+              "normal_no_replay": 314.78125,
+              "pressured_first": 314.9375,
+              "warm_reference": 120.90625
+            },
+            "initial_priority_effect": 193.9375,
+            "warm_cold_span": 194.03125
+          }
+        ]
+      },
+      "clock64_cycles_per_globaltimer_tick": {
+        "max": 2.8272412681087515,
+        "median": 2.8264936862924186,
+        "min": 2.824914383561644,
+        "n": 4
+      },
+      "files_sha256": {
+        "m1-cal-05.jsonl": "8701fd4d897df733aa0b0469ce8f7f4aa117413acb86b09be566a171d87d1418",
+        "reset-monitor-m1-cal-05.json": "21d14e4c47436c83a9f25a2f0cb705d9734508d7efaeaa6e92ee4760fc643750",
+        "watchdog-m1-cal-05.json": "df8f8d8014f69443739f49ecd58888cab376b4e42ed3fd59a8bf211d70a9ca4a"
+      },
+      "hot_bytes": 1048576,
+      "hot_offset": 0,
+      "l2_bytes": 33554432,
+      "pressure_quarters": 5,
+      "profile": "calibration",
+      "ptx_sha256": "d1c59ddf6b09b0e2966a432f5452c197bd0655c164017c018663802078b16792",
+      "run": "m1-cal-05.jsonl",
+      "seed": 20261216,
+      "smids": {
+        "0": 4
+      },
+      "supervision": {
+        "hardware_window_s": 3.765,
+        "samples": 11,
+        "started_utc": "2026-12-16T16:16:31.044333+00:00",
+        "temperature_c": [
+          42,
+          43
+        ]
+      },
+      "trial_host_wall_seconds": {
+        "max": 0.005083800002466887,
+        "median": 0.003491099996608682,
+        "min": 0.0017506000003777444,
+        "n": 4
+      },
+      "trials": 4,
+      "within_process": {
+        "clock64_cycles_per_load": {
+          "initial_priority_effect": {
+            "max": 548.2216796875,
+            "median": 548.2216796875,
+            "min": 548.2216796875,
+            "n": 1
+          },
+          "warm_cold_span": {
+            "max": 548.8544921875,
+            "median": 548.8544921875,
+            "min": 548.8544921875,
+            "n": 1
+          }
+        },
+        "globaltimer_ticks_per_load": {
+          "initial_priority_effect": {
+            "max": 193.9375,
+            "median": 193.9375,
+            "min": 193.9375,
+            "n": 1
+          },
+          "warm_cold_span": {
+            "max": 194.03125,
+            "median": 194.03125,
+            "min": 194.03125,
+            "n": 1
+          }
+        }
+      }
+    },
+    {
+      "allocated_bytes": 135790616,
+      "block_estimates": {
+        "clock64_cycles_per_load": [
+          {
+            "controls": {
+              "last_no_replay": 341.3515625,
+              "normal_no_replay": 889.8115234375,
+              "pressured_first": 888.4912109375,
+              "warm_reference": 341.1328125
+            },
+            "initial_priority_effect": 548.4599609375,
+            "warm_cold_span": 547.3583984375
+          },
+          {
+            "controls": {
+              "last_no_replay": 341.3427734375,
+              "normal_no_replay": 889.7900390625,
+              "pressured_first": 888.7041015625,
+              "warm_reference": 341.28515625
+            },
+            "initial_priority_effect": 548.447265625,
+            "warm_cold_span": 547.4189453125
+          }
+        ],
+        "globaltimer_ticks_per_load": [
+          {
+            "controls": {
+              "last_no_replay": 120.71875,
+              "normal_no_replay": 314.78125,
+              "pressured_first": 314.28125,
+              "warm_reference": 121.0625
+            },
+            "initial_priority_effect": 194.0625,
+            "warm_cold_span": 193.21875
+          },
+          {
+            "controls": {
+              "last_no_replay": 120.84375,
+              "normal_no_replay": 314.90625,
+              "pressured_first": 314.90625,
+              "warm_reference": 120.875
+            },
+            "initial_priority_effect": 194.0625,
+            "warm_cold_span": 194.03125
+          }
+        ]
+      },
+      "clock64_cycles_per_globaltimer_tick": {
+        "max": 2.8276598498576235,
+        "median": 2.825116716199923,
+        "min": 2.817823954568921,
+        "n": 8
+      },
+      "files_sha256": {
+        "m1-cal-08.jsonl": "04f916e8263039b267017643a7eebd0ca3164391680144bd20cbb7f10d55d6b1",
+        "reset-monitor-m1-cal-08.json": "d7e82b497b69be31fd61ab30ec30e4b464c316657472266f2bd08681198ba9e6",
+        "watchdog-m1-cal-08.json": "d943bbc6d5cc8a3a3003a0dcea4b64163402edfcf2bc8a822d53c54bc82c7148"
+      },
+      "hot_bytes": 1048576,
+      "hot_offset": 0,
+      "l2_bytes": 33554432,
+      "pressure_quarters": 8,
+      "profile": "calibration",
+      "ptx_sha256": "d1c59ddf6b09b0e2966a432f5452c197bd0655c164017c018663802078b16792",
+      "run": "m1-cal-08.jsonl",
+      "seed": 20261216,
+      "smids": {
+        "0": 8
+      },
+      "supervision": {
+        "hardware_window_s": 4.625,
+        "samples": 12,
+        "started_utc": "2026-12-16T19:38:25.555838+00:00",
+        "temperature_c": [
+          44,
+          46
+        ]
+      },
+      "trial_host_wall_seconds": {
+        "max": 0.006141300007584505,
+        "median": 0.00481930000387365,
+        "min": 0.0023901000095065683,
+        "n": 8
+      },
+      "trials": 8,
+      "within_process": {
+        "clock64_cycles_per_load": {
+          "initial_priority_effect": {
+            "max": 548.4599609375,
+            "median": 548.45361328125,
+            "min": 548.447265625,
+            "n": 2
+          },
+          "warm_cold_span": {
+            "max": 547.4189453125,
+            "median": 547.388671875,
+            "min": 547.3583984375,
+            "n": 2
+          }
+        },
+        "globaltimer_ticks_per_load": {
+          "initial_priority_effect": {
+            "max": 194.0625,
+            "median": 194.0625,
+            "min": 194.0625,
+            "n": 2
+          },
+          "warm_cold_span": {
+            "max": 194.03125,
+            "median": 193.625,
+            "min": 193.21875,
+            "n": 2
+          }
+        }
+      }
+    },
+    {
+      "allocated_bytes": 135790616,
+      "block_estimates": {
+        "clock64_cycles_per_load": [
+          {
+            "controls": {
+              "last_no_replay": 340.75,
+              "normal_no_replay": 884.5107421875,
+              "pressured_first": 885.4892578125,
+              "warm_reference": 340.681640625
+            },
+            "initial_priority_effect": 543.7607421875,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": 0.03515625,
+                "async_minus_ldg_normal": -3.46875,
+                "async_minus_ldg_priority_effect": -3.50390625,
+                "paths": {
+                  "async": {
+                    "last": 340.7587890625,
+                    "normal": 883.92578125,
+                    "priority_effect": 543.1669921875
+                  },
+                  "ldg": {
+                    "last": 340.7236328125,
+                    "normal": 887.39453125,
+                    "priority_effect": 546.6708984375
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": -459.408203125,
+                "async_minus_ldg_normal": 4.3359375,
+                "async_minus_ldg_priority_effect": 463.744140625,
+                "paths": {
+                  "async": {
+                    "last": 857.07421875,
+                    "normal": 889.39453125,
+                    "priority_effect": 32.3203125
+                  },
+                  "ldg": {
+                    "last": 1316.482421875,
+                    "normal": 885.05859375,
+                    "priority_effect": -431.423828125
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": 481.8740234375,
+                "async_minus_ldg_normal": -371.4072265625,
+                "async_minus_ldg_priority_effect": -853.28125,
+                "paths": {
+                  "async": {
+                    "last": 822.662109375,
+                    "normal": 886.1689453125,
+                    "priority_effect": 63.5068359375
+                  },
+                  "ldg": {
+                    "last": 340.7880859375,
+                    "normal": 1257.576171875,
+                    "priority_effect": 916.7880859375
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 544.8076171875
+          },
+          {
+            "controls": {
+              "last_no_replay": 340.7919921875,
+              "normal_no_replay": 1270.85546875,
+              "pressured_first": 886.0693359375,
+              "warm_reference": 340.7041015625
+            },
+            "initial_priority_effect": 930.0634765625,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": 0.064453125,
+                "async_minus_ldg_normal": -2.0068359375,
+                "async_minus_ldg_priority_effect": -2.0712890625,
+                "paths": {
+                  "async": {
+                    "last": 340.779296875,
+                    "normal": 891.2822265625,
+                    "priority_effect": 550.5029296875
+                  },
+                  "ldg": {
+                    "last": 340.71484375,
+                    "normal": 893.2890625,
+                    "priority_effect": 552.57421875
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": 619.5361328125,
+                "async_minus_ldg_normal": 0.11328125,
+                "async_minus_ldg_priority_effect": -619.4228515625,
+                "paths": {
+                  "async": {
+                    "last": 1503.7470703125,
+                    "normal": 885.70703125,
+                    "priority_effect": -618.0400390625
+                  },
+                  "ldg": {
+                    "last": 884.2109375,
+                    "normal": 885.59375,
+                    "priority_effect": 1.3828125
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": 0.1083984375,
+                "async_minus_ldg_normal": 0.9736328125,
+                "async_minus_ldg_priority_effect": 0.865234375,
+                "paths": {
+                  "async": {
+                    "last": 340.75,
+                    "normal": 884.7490234375,
+                    "priority_effect": 543.9990234375
+                  },
+                  "ldg": {
+                    "last": 340.6416015625,
+                    "normal": 883.775390625,
+                    "priority_effect": 543.1337890625
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 545.365234375
+          },
+          {
+            "controls": {
+              "last_no_replay": 340.7470703125,
+              "normal_no_replay": 892.181640625,
+              "pressured_first": 824.966796875,
+              "warm_reference": 340.7265625
+            },
+            "initial_priority_effect": 551.4345703125,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": -509.703125,
+                "async_minus_ldg_normal": -700.099609375,
+                "async_minus_ldg_priority_effect": -190.396484375,
+                "paths": {
+                  "async": {
+                    "last": 340.814453125,
+                    "normal": 885.703125,
+                    "priority_effect": 544.888671875
+                  },
+                  "ldg": {
+                    "last": 850.517578125,
+                    "normal": 1585.802734375,
+                    "priority_effect": 735.28515625
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": 9.7119140625,
+                "async_minus_ldg_normal": -723.5283203125,
+                "async_minus_ldg_priority_effect": -733.240234375,
+                "paths": {
+                  "async": {
+                    "last": 894.4638671875,
+                    "normal": 886.466796875,
+                    "priority_effect": -7.9970703125
+                  },
+                  "ldg": {
+                    "last": 884.751953125,
+                    "normal": 1609.9951171875,
+                    "priority_effect": 725.2431640625
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": 919.205078125,
+                "async_minus_ldg_normal": -324.9072265625,
+                "async_minus_ldg_priority_effect": -1244.1123046875,
+                "paths": {
+                  "async": {
+                    "last": 1259.9482421875,
+                    "normal": 884.0703125,
+                    "priority_effect": -375.8779296875
+                  },
+                  "ldg": {
+                    "last": 340.7431640625,
+                    "normal": 1208.9775390625,
+                    "priority_effect": 868.234375
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 484.240234375
+          },
+          {
+            "controls": {
+              "last_no_replay": 340.73828125,
+              "normal_no_replay": 886.693359375,
+              "pressured_first": 1555.5166015625,
+              "warm_reference": 340.8408203125
+            },
+            "initial_priority_effect": 545.955078125,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": 0.1015625,
+                "async_minus_ldg_normal": -232.1611328125,
+                "async_minus_ldg_priority_effect": -232.2626953125,
+                "paths": {
+                  "async": {
+                    "last": 340.76171875,
+                    "normal": 1347.30859375,
+                    "priority_effect": 1006.546875
+                  },
+                  "ldg": {
+                    "last": 340.66015625,
+                    "normal": 1579.4697265625,
+                    "priority_effect": 1238.8095703125
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": 349.7763671875,
+                "async_minus_ldg_normal": 0.115234375,
+                "async_minus_ldg_priority_effect": -349.6611328125,
+                "paths": {
+                  "async": {
+                    "last": 1235.646484375,
+                    "normal": 886.3515625,
+                    "priority_effect": -349.294921875
+                  },
+                  "ldg": {
+                    "last": 885.8701171875,
+                    "normal": 886.236328125,
+                    "priority_effect": 0.3662109375
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": 2302.1650390625,
+                "async_minus_ldg_normal": -1828.6005859375,
+                "async_minus_ldg_priority_effect": -4130.765625,
+                "paths": {
+                  "async": {
+                    "last": 3254.90234375,
+                    "normal": 885.1142578125,
+                    "priority_effect": -2369.7880859375
+                  },
+                  "ldg": {
+                    "last": 952.7373046875,
+                    "normal": 2713.71484375,
+                    "priority_effect": 1760.9775390625
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 1214.67578125
+          }
+        ],
+        "globaltimer_ticks_per_load": [
+          {
+            "controls": {
+              "last_no_replay": 121.15625,
+              "normal_no_replay": 314.53125,
+              "pressured_first": 314.90625,
+              "warm_reference": 121.34375
+            },
+            "initial_priority_effect": 193.375,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": 0.0,
+                "async_minus_ldg_normal": -1.125,
+                "async_minus_ldg_priority_effect": -1.125,
+                "paths": {
+                  "async": {
+                    "last": 121.15625,
+                    "normal": 314.40625,
+                    "priority_effect": 193.25
+                  },
+                  "ldg": {
+                    "last": 121.15625,
+                    "normal": 315.53125,
+                    "priority_effect": 194.375
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": -163.6875,
+                "async_minus_ldg_normal": 1.5625,
+                "async_minus_ldg_priority_effect": 165.25,
+                "paths": {
+                  "async": {
+                    "last": 304.96875,
+                    "normal": 316.3125,
+                    "priority_effect": 11.34375
+                  },
+                  "ldg": {
+                    "last": 468.65625,
+                    "normal": 314.75,
+                    "priority_effect": -153.90625
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": 171.46875,
+                "async_minus_ldg_normal": -132.03125,
+                "async_minus_ldg_priority_effect": -303.5,
+                "paths": {
+                  "async": {
+                    "last": 292.65625,
+                    "normal": 315.25,
+                    "priority_effect": 22.59375
+                  },
+                  "ldg": {
+                    "last": 121.1875,
+                    "normal": 447.28125,
+                    "priority_effect": 326.09375
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 193.5625
+          },
+          {
+            "controls": {
+              "last_no_replay": 121.21875,
+              "normal_no_replay": 452.125,
+              "pressured_first": 315.125,
+              "warm_reference": 121.25
+            },
+            "initial_priority_effect": 330.90625,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": 0.0625,
+                "async_minus_ldg_normal": -0.9375,
+                "async_minus_ldg_priority_effect": -1.0,
+                "paths": {
+                  "async": {
+                    "last": 121.1875,
+                    "normal": 316.9375,
+                    "priority_effect": 195.75
+                  },
+                  "ldg": {
+                    "last": 121.125,
+                    "normal": 317.875,
+                    "priority_effect": 196.75
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": 221.34375,
+                "async_minus_ldg_normal": 0.09375,
+                "async_minus_ldg_priority_effect": -221.25,
+                "paths": {
+                  "async": {
+                    "last": 536.0625,
+                    "normal": 315.03125,
+                    "priority_effect": -221.03125
+                  },
+                  "ldg": {
+                    "last": 314.71875,
+                    "normal": 314.9375,
+                    "priority_effect": 0.21875
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": -0.03125,
+                "async_minus_ldg_normal": 0.21875,
+                "async_minus_ldg_priority_effect": 0.25,
+                "paths": {
+                  "async": {
+                    "last": 121.15625,
+                    "normal": 314.5625,
+                    "priority_effect": 193.40625
+                  },
+                  "ldg": {
+                    "last": 121.1875,
+                    "normal": 314.34375,
+                    "priority_effect": 193.15625
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 193.875
+          },
+          {
+            "controls": {
+              "last_no_replay": 121.1875,
+              "normal_no_replay": 317.34375,
+              "pressured_first": 293.5,
+              "warm_reference": 121.3125
+            },
+            "initial_priority_effect": 196.15625,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": -181.53125,
+                "async_minus_ldg_normal": -441.9375,
+                "async_minus_ldg_priority_effect": -260.40625,
+                "paths": {
+                  "async": {
+                    "last": 121.21875,
+                    "normal": 315.0,
+                    "priority_effect": 193.78125
+                  },
+                  "ldg": {
+                    "last": 302.75,
+                    "normal": 756.9375,
+                    "priority_effect": 454.1875
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": 3.46875,
+                "async_minus_ldg_normal": -503.5625,
+                "async_minus_ldg_priority_effect": -507.03125,
+                "paths": {
+                  "async": {
+                    "last": 318.0625,
+                    "normal": 315.25,
+                    "priority_effect": -2.8125
+                  },
+                  "ldg": {
+                    "last": 314.59375,
+                    "normal": 818.8125,
+                    "priority_effect": 504.21875
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": 327.09375,
+                "async_minus_ldg_normal": -115.4375,
+                "async_minus_ldg_priority_effect": -442.53125,
+                "paths": {
+                  "async": {
+                    "last": 448.375,
+                    "normal": 314.40625,
+                    "priority_effect": -133.96875
+                  },
+                  "ldg": {
+                    "last": 121.28125,
+                    "normal": 429.84375,
+                    "priority_effect": 308.5625
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 172.1875
+          },
+          {
+            "controls": {
+              "last_no_replay": 121.1875,
+              "normal_no_replay": 315.34375,
+              "pressured_first": 556.09375,
+              "warm_reference": 121.25
+            },
+            "initial_priority_effect": 194.15625,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": -0.0625,
+                "async_minus_ldg_normal": -360.46875,
+                "async_minus_ldg_priority_effect": -360.40625,
+                "paths": {
+                  "async": {
+                    "last": 121.1875,
+                    "normal": 479.15625,
+                    "priority_effect": 357.96875
+                  },
+                  "ldg": {
+                    "last": 121.25,
+                    "normal": 839.625,
+                    "priority_effect": 718.375
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": 124.40625,
+                "async_minus_ldg_normal": 0.125,
+                "async_minus_ldg_priority_effect": -124.28125,
+                "paths": {
+                  "async": {
+                    "last": 439.40625,
+                    "normal": 315.25,
+                    "priority_effect": -124.15625
+                  },
+                  "ldg": {
+                    "last": 315.0,
+                    "normal": 315.125,
+                    "priority_effect": 0.125
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": 1101.46875,
+                "async_minus_ldg_normal": -650.84375,
+                "async_minus_ldg_priority_effect": -1752.3125,
+                "paths": {
+                  "async": {
+                    "last": 1440.28125,
+                    "normal": 314.71875,
+                    "priority_effect": -1125.5625
+                  },
+                  "ldg": {
+                    "last": 338.8125,
+                    "normal": 965.5625,
+                    "priority_effect": 626.75
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 434.84375
+          }
+        ]
+      },
+      "clock64_cycles_per_globaltimer_tick": {
+        "max": 2.8129192466460267,
+        "median": 2.811631203624903,
+        "min": 1.8811609070269466,
+        "n": 64
+      },
+      "files_sha256": {
+        "m1-replay-01.jsonl": "7da64c9c5aede4d277d10ae84496820ac19d33decc6299895d1cf941133e53c3",
+        "reset-monitor-m1-replay-01.json": "97218d7ddf230c4c4b70edc5fc18b2dc86b8d526ea082b168535b79cbc3e9d87",
+        "watchdog-m1-replay-01.json": "9b58677147815ac619e0a813a90b875b5d4d3f6a4d79b030e418280c5ddbd19e"
+      },
+      "hot_bytes": 1048576,
+      "hot_offset": 0,
+      "l2_bytes": 33554432,
+      "pressure_quarters": 5,
+      "profile": "replay",
+      "ptx_sha256": "d1c59ddf6b09b0e2966a432f5452c197bd0655c164017c018663802078b16792",
+      "run": "m1-replay-01.jsonl",
+      "seed": 41001,
+      "smids": {
+        "0": 64
+      },
+      "supervision": {
+        "hardware_window_s": 5.984,
+        "samples": 15,
+        "started_utc": "2026-12-16T19:41:04.994507+00:00",
+        "temperature_c": [
+          50,
+          51
+        ]
+      },
+      "trial_host_wall_seconds": {
+        "max": 0.01683259999845177,
+        "median": 0.009848000008787494,
+        "min": 0.0031180999940261245,
+        "n": 64
+      },
+      "trials": 64,
+      "within_process": {
+        "clock64_cycles_per_load": {
+          "initial_priority_effect": {
+            "max": 930.0634765625,
+            "median": 548.69482421875,
+            "min": 543.7607421875,
+            "n": 4
+          },
+          "interactions": {
+            "default": {
+              "max": -2.0712890625,
+              "median": -96.9501953125,
+              "min": -232.2626953125,
+              "n": 4
+            },
+            "normal": {
+              "max": 463.744140625,
+              "median": -484.5419921875,
+              "min": -733.240234375,
+              "n": 4
+            },
+            "unchanged": {
+              "max": 0.865234375,
+              "median": -1048.69677734375,
+              "min": -4130.765625,
+              "n": 4
+            }
+          },
+          "warm_cold_span": {
+            "max": 1214.67578125,
+            "median": 545.08642578125,
+            "min": 484.240234375,
+            "n": 4
+          }
+        },
+        "globaltimer_ticks_per_load": {
+          "initial_priority_effect": {
+            "max": 330.90625,
+            "median": 195.15625,
+            "min": 193.375,
+            "n": 4
+          },
+          "interactions": {
+            "default": {
+              "max": -1.0,
+              "median": -130.765625,
+              "min": -360.40625,
+              "n": 4
+            },
+            "normal": {
+              "max": 165.25,
+              "median": -172.765625,
+              "min": -507.03125,
+              "n": 4
+            },
+            "unchanged": {
+              "max": 0.25,
+              "median": -373.015625,
+              "min": -1752.3125,
+              "n": 4
+            }
+          },
+          "warm_cold_span": {
+            "max": 434.84375,
+            "median": 193.71875,
+            "min": 172.1875,
+            "n": 4
+          }
+        }
+      }
+    },
+    {
+      "allocated_bytes": 135794712,
+      "block_estimates": {
+        "clock64_cycles_per_load": [
+          {
+            "controls": {
+              "last_no_replay": 341.2060546875,
+              "normal_no_replay": 885.5751953125,
+              "pressured_first": 885.4580078125,
+              "warm_reference": 341.1669921875
+            },
+            "initial_priority_effect": 544.369140625,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": 0.0126953125,
+                "async_minus_ldg_normal": -2.0615234375,
+                "async_minus_ldg_priority_effect": -2.07421875,
+                "paths": {
+                  "async": {
+                    "last": 341.181640625,
+                    "normal": 883.861328125,
+                    "priority_effect": 542.6796875
+                  },
+                  "ldg": {
+                    "last": 341.1689453125,
+                    "normal": 885.9228515625,
+                    "priority_effect": 544.75390625
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": 0.19921875,
+                "async_minus_ldg_normal": -4.548828125,
+                "async_minus_ldg_priority_effect": -4.748046875,
+                "paths": {
+                  "async": {
+                    "last": 885.921875,
+                    "normal": 885.0595703125,
+                    "priority_effect": -0.8623046875
+                  },
+                  "ldg": {
+                    "last": 885.72265625,
+                    "normal": 889.6083984375,
+                    "priority_effect": 3.8857421875
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": 397.2919921875,
+                "async_minus_ldg_normal": -754.64453125,
+                "async_minus_ldg_priority_effect": -1151.9365234375,
+                "paths": {
+                  "async": {
+                    "last": 738.5283203125,
+                    "normal": 888.45703125,
+                    "priority_effect": 149.9287109375
+                  },
+                  "ldg": {
+                    "last": 341.236328125,
+                    "normal": 1643.1015625,
+                    "priority_effect": 1301.865234375
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 544.291015625
+          },
+          {
+            "controls": {
+              "last_no_replay": 341.150390625,
+              "normal_no_replay": 885.751953125,
+              "pressured_first": 1517.3681640625,
+              "warm_reference": 341.22265625
+            },
+            "initial_priority_effect": 544.6015625,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": 482.4873046875,
+                "async_minus_ldg_normal": -0.6083984375,
+                "async_minus_ldg_priority_effect": -483.095703125,
+                "paths": {
+                  "async": {
+                    "last": 823.9345703125,
+                    "normal": 888.046875,
+                    "priority_effect": 64.1123046875
+                  },
+                  "ldg": {
+                    "last": 341.447265625,
+                    "normal": 888.6552734375,
+                    "priority_effect": 547.2080078125
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": -5.2099609375,
+                "async_minus_ldg_normal": 4.5205078125,
+                "async_minus_ldg_priority_effect": 9.73046875,
+                "paths": {
+                  "async": {
+                    "last": 884.552734375,
+                    "normal": 889.7255859375,
+                    "priority_effect": 5.1728515625
+                  },
+                  "ldg": {
+                    "last": 889.7626953125,
+                    "normal": 885.205078125,
+                    "priority_effect": -4.5576171875
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": 0.11328125,
+                "async_minus_ldg_normal": -1338.2705078125,
+                "async_minus_ldg_priority_effect": -1338.3837890625,
+                "paths": {
+                  "async": {
+                    "last": 341.2978515625,
+                    "normal": 1247.837890625,
+                    "priority_effect": 906.5400390625
+                  },
+                  "ldg": {
+                    "last": 341.1845703125,
+                    "normal": 2586.1083984375,
+                    "priority_effect": 2244.923828125
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 1176.1455078125
+          },
+          {
+            "controls": {
+              "last_no_replay": 341.1982421875,
+              "normal_no_replay": 884.7412109375,
+              "pressured_first": 885.4833984375,
+              "warm_reference": 341.2353515625
+            },
+            "initial_priority_effect": 543.54296875,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": -1725.3095703125,
+                "async_minus_ldg_normal": 17.505859375,
+                "async_minus_ldg_priority_effect": 1742.8154296875,
+                "paths": {
+                  "async": {
+                    "last": 341.16796875,
+                    "normal": 883.8876953125,
+                    "priority_effect": 542.7197265625
+                  },
+                  "ldg": {
+                    "last": 2066.4775390625,
+                    "normal": 866.3818359375,
+                    "priority_effect": -1200.095703125
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": 1.0546875,
+                "async_minus_ldg_normal": -762.25390625,
+                "async_minus_ldg_priority_effect": -763.30859375,
+                "paths": {
+                  "async": {
+                    "last": 885.4599609375,
+                    "normal": 1581.72265625,
+                    "priority_effect": 696.2626953125
+                  },
+                  "ldg": {
+                    "last": 884.4052734375,
+                    "normal": 2343.9765625,
+                    "priority_effect": 1459.5712890625
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": 0.03515625,
+                "async_minus_ldg_normal": -692.7783203125,
+                "async_minus_ldg_priority_effect": -692.8134765625,
+                "paths": {
+                  "async": {
+                    "last": 341.22265625,
+                    "normal": 887.390625,
+                    "priority_effect": 546.16796875
+                  },
+                  "ldg": {
+                    "last": 341.1875,
+                    "normal": 1580.1689453125,
+                    "priority_effect": 1238.9814453125
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 544.248046875
+          },
+          {
+            "controls": {
+              "last_no_replay": 341.2294921875,
+              "normal_no_replay": 1364.1611328125,
+              "pressured_first": 885.4599609375,
+              "warm_reference": 341.1923828125
+            },
+            "initial_priority_effect": 1022.931640625,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": -0.072265625,
+                "async_minus_ldg_normal": 729.044921875,
+                "async_minus_ldg_priority_effect": 729.1171875,
+                "paths": {
+                  "async": {
+                    "last": 341.1552734375,
+                    "normal": 1614.1904296875,
+                    "priority_effect": 1273.03515625
+                  },
+                  "ldg": {
+                    "last": 341.2275390625,
+                    "normal": 885.1455078125,
+                    "priority_effect": 543.91796875
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": 18.173828125,
+                "async_minus_ldg_normal": -714.7802734375,
+                "async_minus_ldg_priority_effect": -732.9541015625,
+                "paths": {
+                  "async": {
+                    "last": 903.0703125,
+                    "normal": 885.41796875,
+                    "priority_effect": -17.65234375
+                  },
+                  "ldg": {
+                    "last": 884.896484375,
+                    "normal": 1600.1982421875,
+                    "priority_effect": 715.3017578125
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": -0.0185546875,
+                "async_minus_ldg_normal": -4.099609375,
+                "async_minus_ldg_priority_effect": -4.0810546875,
+                "paths": {
+                  "async": {
+                    "last": 341.2470703125,
+                    "normal": 885.384765625,
+                    "priority_effect": 544.1376953125
+                  },
+                  "ldg": {
+                    "last": 341.265625,
+                    "normal": 889.484375,
+                    "priority_effect": 548.21875
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 544.267578125
+          }
+        ],
+        "globaltimer_ticks_per_load": [
+          {
+            "controls": {
+              "last_no_replay": 121.3125,
+              "normal_no_replay": 315.0,
+              "pressured_first": 314.90625,
+              "warm_reference": 121.4375
+            },
+            "initial_priority_effect": 193.6875,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": -0.09375,
+                "async_minus_ldg_normal": -0.75,
+                "async_minus_ldg_priority_effect": -0.65625,
+                "paths": {
+                  "async": {
+                    "last": 121.34375,
+                    "normal": 314.28125,
+                    "priority_effect": 192.9375
+                  },
+                  "ldg": {
+                    "last": 121.4375,
+                    "normal": 315.03125,
+                    "priority_effect": 193.59375
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": 0.03125,
+                "async_minus_ldg_normal": -1.40625,
+                "async_minus_ldg_priority_effect": -1.4375,
+                "paths": {
+                  "async": {
+                    "last": 315.03125,
+                    "normal": 314.9375,
+                    "priority_effect": -0.09375
+                  },
+                  "ldg": {
+                    "last": 315.0,
+                    "normal": 316.34375,
+                    "priority_effect": 1.34375
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": 141.25,
+                "async_minus_ldg_normal": -271.21875,
+                "async_minus_ldg_priority_effect": -412.46875,
+                "paths": {
+                  "async": {
+                    "last": 262.625,
+                    "normal": 316.0625,
+                    "priority_effect": 53.4375
+                  },
+                  "ldg": {
+                    "last": 121.375,
+                    "normal": 587.28125,
+                    "priority_effect": 465.90625
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 193.46875
+          },
+          {
+            "controls": {
+              "last_no_replay": 121.3125,
+              "normal_no_replay": 315.0,
+              "pressured_first": 542.90625,
+              "warm_reference": 121.34375
+            },
+            "initial_priority_effect": 193.6875,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": 311.78125,
+                "async_minus_ldg_normal": -0.21875,
+                "async_minus_ldg_priority_effect": -312.0,
+                "paths": {
+                  "async": {
+                    "last": 433.21875,
+                    "normal": 315.78125,
+                    "priority_effect": -117.4375
+                  },
+                  "ldg": {
+                    "last": 121.4375,
+                    "normal": 316.0,
+                    "priority_effect": 194.5625
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": -1.53125,
+                "async_minus_ldg_normal": 1.625,
+                "async_minus_ldg_priority_effect": 3.15625,
+                "paths": {
+                  "async": {
+                    "last": 314.90625,
+                    "normal": 316.46875,
+                    "priority_effect": 1.5625
+                  },
+                  "ldg": {
+                    "last": 316.4375,
+                    "normal": 314.84375,
+                    "priority_effect": -1.59375
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": 0.03125,
+                "async_minus_ldg_normal": -636.15625,
+                "async_minus_ldg_priority_effect": -636.1875,
+                "paths": {
+                  "async": {
+                    "last": 121.375,
+                    "normal": 629.0,
+                    "priority_effect": 507.625
+                  },
+                  "ldg": {
+                    "last": 121.34375,
+                    "normal": 1265.15625,
+                    "priority_effect": 1143.8125
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 421.5625
+          },
+          {
+            "controls": {
+              "last_no_replay": 121.3125,
+              "normal_no_replay": 314.6875,
+              "pressured_first": 314.875,
+              "warm_reference": 121.34375
+            },
+            "initial_priority_effect": 193.375,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": -613.46875,
+                "async_minus_ldg_normal": 6.4375,
+                "async_minus_ldg_priority_effect": 619.90625,
+                "paths": {
+                  "async": {
+                    "last": 121.34375,
+                    "normal": 314.5625,
+                    "priority_effect": 193.21875
+                  },
+                  "ldg": {
+                    "last": 734.8125,
+                    "normal": 308.125,
+                    "priority_effect": -426.6875
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": 0.1875,
+                "async_minus_ldg_normal": -590.09375,
+                "async_minus_ldg_priority_effect": -590.28125,
+                "paths": {
+                  "async": {
+                    "last": 314.90625,
+                    "normal": 564.09375,
+                    "priority_effect": 249.1875
+                  },
+                  "ldg": {
+                    "last": 314.71875,
+                    "normal": 1154.1875,
+                    "priority_effect": 839.46875
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": -0.09375,
+                "async_minus_ldg_normal": -248.6875,
+                "async_minus_ldg_priority_effect": -248.59375,
+                "paths": {
+                  "async": {
+                    "last": 121.3125,
+                    "normal": 315.59375,
+                    "priority_effect": 194.28125
+                  },
+                  "ldg": {
+                    "last": 121.40625,
+                    "normal": 564.28125,
+                    "priority_effect": 442.875
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 193.53125
+          },
+          {
+            "controls": {
+              "last_no_replay": 121.375,
+              "normal_no_replay": 590.8125,
+              "pressured_first": 314.84375,
+              "warm_reference": 121.53125
+            },
+            "initial_priority_effect": 469.4375,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": 0.03125,
+                "async_minus_ldg_normal": 441.875,
+                "async_minus_ldg_priority_effect": 441.84375,
+                "paths": {
+                  "async": {
+                    "last": 121.34375,
+                    "normal": 756.8125,
+                    "priority_effect": 635.46875
+                  },
+                  "ldg": {
+                    "last": 121.3125,
+                    "normal": 314.9375,
+                    "priority_effect": 193.625
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": 6.5,
+                "async_minus_ldg_normal": -339.875,
+                "async_minus_ldg_priority_effect": -346.375,
+                "paths": {
+                  "async": {
+                    "last": 321.34375,
+                    "normal": 314.8125,
+                    "priority_effect": -6.53125
+                  },
+                  "ldg": {
+                    "last": 314.84375,
+                    "normal": 654.6875,
+                    "priority_effect": 339.84375
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": 0.03125,
+                "async_minus_ldg_normal": -1.40625,
+                "async_minus_ldg_priority_effect": -1.4375,
+                "paths": {
+                  "async": {
+                    "last": 121.375,
+                    "normal": 314.84375,
+                    "priority_effect": 193.46875
+                  },
+                  "ldg": {
+                    "last": 121.34375,
+                    "normal": 316.25,
+                    "priority_effect": 194.90625
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 193.3125
+          }
+        ]
+      },
+      "clock64_cycles_per_globaltimer_tick": {
+        "max": 2.8127978490468832,
+        "median": 2.811638874581509,
+        "min": 1.9018903736564956,
+        "n": 64
+      },
+      "files_sha256": {
+        "m1-replay-02.jsonl": "efd4cec1a8e633d11b04cf2f023116a6db1601d9ab8c92f3a8fb9cf7504ddd8a",
+        "reset-monitor-m1-replay-02.json": "fe3129fac88d1c164c3dc0387545ff3392247eb02ae769a0e57085423e5a7dcc",
+        "watchdog-m1-replay-02.json": "d388af7a2f3c7e05ba08830d76d89b67da88873c37191f0a4dab7d84cde2504d"
+      },
+      "hot_bytes": 1048576,
+      "hot_offset": 4096,
+      "l2_bytes": 33554432,
+      "pressure_quarters": 5,
+      "profile": "replay",
+      "ptx_sha256": "d1c59ddf6b09b0e2966a432f5452c197bd0655c164017c018663802078b16792",
+      "run": "m1-replay-02.jsonl",
+      "seed": 41002,
+      "smids": {
+        "0": 64
+      },
+      "supervision": {
+        "hardware_window_s": 4.938,
+        "samples": 13,
+        "started_utc": "2026-12-16T19:41:12.666446+00:00",
+        "temperature_c": [
+          51,
+          52
+        ]
+      },
+      "trial_host_wall_seconds": {
+        "max": 0.011086400001659058,
+        "median": 0.0077381500086630695,
+        "min": 0.002831799996783957,
+        "n": 64
+      },
+      "trials": 64,
+      "within_process": {
+        "clock64_cycles_per_load": {
+          "initial_priority_effect": {
+            "max": 1022.931640625,
+            "median": 544.4853515625,
+            "min": 543.54296875,
+            "n": 4
+          },
+          "interactions": {
+            "default": {
+              "max": 1742.8154296875,
+              "median": 363.521484375,
+              "min": -483.095703125,
+              "n": 4
+            },
+            "normal": {
+              "max": 9.73046875,
+              "median": -368.85107421875,
+              "min": -763.30859375,
+              "n": 4
+            },
+            "unchanged": {
+              "max": -4.0810546875,
+              "median": -922.375,
+              "min": -1338.3837890625,
+              "n": 4
+            }
+          },
+          "warm_cold_span": {
+            "max": 1176.1455078125,
+            "median": 544.279296875,
+            "min": 544.248046875,
+            "n": 4
+          }
+        },
+        "globaltimer_ticks_per_load": {
+          "initial_priority_effect": {
+            "max": 469.4375,
+            "median": 193.6875,
+            "min": 193.375,
+            "n": 4
+          },
+          "interactions": {
+            "default": {
+              "max": 619.90625,
+              "median": 220.59375,
+              "min": -312.0,
+              "n": 4
+            },
+            "normal": {
+              "max": 3.15625,
+              "median": -173.90625,
+              "min": -590.28125,
+              "n": 4
+            },
+            "unchanged": {
+              "max": -1.4375,
+              "median": -330.53125,
+              "min": -636.1875,
+              "n": 4
+            }
+          },
+          "warm_cold_span": {
+            "max": 421.5625,
+            "median": 193.5,
+            "min": 193.3125,
+            "n": 4
+          }
+        }
+      }
+    },
+    {
+      "allocated_bytes": 135807000,
+      "block_estimates": {
+        "clock64_cycles_per_load": [
+          {
+            "controls": {
+              "last_no_replay": 341.119140625,
+              "normal_no_replay": 2412.8349609375,
+              "pressured_first": 894.0439453125,
+              "warm_reference": 340.9384765625
+            },
+            "initial_priority_effect": 2071.7158203125,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": -0.1064453125,
+                "async_minus_ldg_normal": 2.6044921875,
+                "async_minus_ldg_priority_effect": 2.7109375,
+                "paths": {
+                  "async": {
+                    "last": 341.0498046875,
+                    "normal": 886.9072265625,
+                    "priority_effect": 545.857421875
+                  },
+                  "ldg": {
+                    "last": 341.15625,
+                    "normal": 884.302734375,
+                    "priority_effect": 543.146484375
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": -8.224609375,
+                "async_minus_ldg_normal": -618.9365234375,
+                "async_minus_ldg_priority_effect": -610.7119140625,
+                "paths": {
+                  "async": {
+                    "last": 884.2685546875,
+                    "normal": 884.564453125,
+                    "priority_effect": 0.2958984375
+                  },
+                  "ldg": {
+                    "last": 892.4931640625,
+                    "normal": 1503.5009765625,
+                    "priority_effect": 611.0078125
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": -0.005859375,
+                "async_minus_ldg_normal": 4.6484375,
+                "async_minus_ldg_priority_effect": 4.654296875,
+                "paths": {
+                  "async": {
+                    "last": 341.083984375,
+                    "normal": 889.185546875,
+                    "priority_effect": 548.1015625
+                  },
+                  "ldg": {
+                    "last": 341.08984375,
+                    "normal": 884.537109375,
+                    "priority_effect": 543.447265625
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 553.10546875
+          },
+          {
+            "controls": {
+              "last_no_replay": 341.17578125,
+              "normal_no_replay": 885.419921875,
+              "pressured_first": 884.9560546875,
+              "warm_reference": 340.8935546875
+            },
+            "initial_priority_effect": 544.244140625,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": -641.05859375,
+                "async_minus_ldg_normal": 6.7099609375,
+                "async_minus_ldg_priority_effect": 647.7685546875,
+                "paths": {
+                  "async": {
+                    "last": 341.1005859375,
+                    "normal": 890.7021484375,
+                    "priority_effect": 549.6015625
+                  },
+                  "ldg": {
+                    "last": 982.1591796875,
+                    "normal": 883.9921875,
+                    "priority_effect": -98.1669921875
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": 2.1748046875,
+                "async_minus_ldg_normal": 0.7373046875,
+                "async_minus_ldg_priority_effect": -1.4375,
+                "paths": {
+                  "async": {
+                    "last": 887.0810546875,
+                    "normal": 884.8525390625,
+                    "priority_effect": -2.228515625
+                  },
+                  "ldg": {
+                    "last": 884.90625,
+                    "normal": 884.115234375,
+                    "priority_effect": -0.791015625
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": 0.0078125,
+                "async_minus_ldg_normal": 805.1181640625,
+                "async_minus_ldg_priority_effect": 805.1103515625,
+                "paths": {
+                  "async": {
+                    "last": 341.11328125,
+                    "normal": 1690.005859375,
+                    "priority_effect": 1348.892578125
+                  },
+                  "ldg": {
+                    "last": 341.10546875,
+                    "normal": 884.8876953125,
+                    "priority_effect": 543.7822265625
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 544.0625
+          },
+          {
+            "controls": {
+              "last_no_replay": 341.1357421875,
+              "normal_no_replay": 885.09765625,
+              "pressured_first": 884.884765625,
+              "warm_reference": 341.1044921875
+            },
+            "initial_priority_effect": 543.9619140625,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": -0.009765625,
+                "async_minus_ldg_normal": -19.30078125,
+                "async_minus_ldg_priority_effect": -19.291015625,
+                "paths": {
+                  "async": {
+                    "last": 341.095703125,
+                    "normal": 884.052734375,
+                    "priority_effect": 542.95703125
+                  },
+                  "ldg": {
+                    "last": 341.10546875,
+                    "normal": 903.353515625,
+                    "priority_effect": 562.248046875
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": -4.1201171875,
+                "async_minus_ldg_normal": -8.1953125,
+                "async_minus_ldg_priority_effect": -4.0751953125,
+                "paths": {
+                  "async": {
+                    "last": 885.017578125,
+                    "normal": 884.23828125,
+                    "priority_effect": -0.779296875
+                  },
+                  "ldg": {
+                    "last": 889.1376953125,
+                    "normal": 892.43359375,
+                    "priority_effect": 3.2958984375
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": 349.2900390625,
+                "async_minus_ldg_normal": 2.0322265625,
+                "async_minus_ldg_priority_effect": -347.2578125,
+                "paths": {
+                  "async": {
+                    "last": 690.396484375,
+                    "normal": 886.6396484375,
+                    "priority_effect": 196.2431640625
+                  },
+                  "ldg": {
+                    "last": 341.1064453125,
+                    "normal": 884.607421875,
+                    "priority_effect": 543.5009765625
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 543.7802734375
+          },
+          {
+            "controls": {
+              "last_no_replay": 341.087890625,
+              "normal_no_replay": 1740.1982421875,
+              "pressured_first": 885.2666015625,
+              "warm_reference": 340.9599609375
+            },
+            "initial_priority_effect": 1399.1103515625,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": 611.4091796875,
+                "async_minus_ldg_normal": -0.986328125,
+                "async_minus_ldg_priority_effect": -612.3955078125,
+                "paths": {
+                  "async": {
+                    "last": 952.509765625,
+                    "normal": 884.3017578125,
+                    "priority_effect": -68.2080078125
+                  },
+                  "ldg": {
+                    "last": 341.1005859375,
+                    "normal": 885.2880859375,
+                    "priority_effect": 544.1875
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": 1.009765625,
+                "async_minus_ldg_normal": -440.2880859375,
+                "async_minus_ldg_priority_effect": -441.2978515625,
+                "paths": {
+                  "async": {
+                    "last": 885.240234375,
+                    "normal": 884.994140625,
+                    "priority_effect": -0.24609375
+                  },
+                  "ldg": {
+                    "last": 884.23046875,
+                    "normal": 1325.2822265625,
+                    "priority_effect": 441.0517578125
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": -0.1328125,
+                "async_minus_ldg_normal": -0.0087890625,
+                "async_minus_ldg_priority_effect": 0.1240234375,
+                "paths": {
+                  "async": {
+                    "last": 341.109375,
+                    "normal": 885.357421875,
+                    "priority_effect": 544.248046875
+                  },
+                  "ldg": {
+                    "last": 341.2421875,
+                    "normal": 885.3662109375,
+                    "priority_effect": 544.1240234375
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 544.306640625
+          }
+        ],
+        "globaltimer_ticks_per_load": [
+          {
+            "controls": {
+              "last_no_replay": 121.34375,
+              "normal_no_replay": 858.28125,
+              "pressured_first": 317.90625,
+              "warm_reference": 121.40625
+            },
+            "initial_priority_effect": 736.9375,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": -0.21875,
+                "async_minus_ldg_normal": 0.71875,
+                "async_minus_ldg_priority_effect": 0.9375,
+                "paths": {
+                  "async": {
+                    "last": 121.3125,
+                    "normal": 315.375,
+                    "priority_effect": 194.0625
+                  },
+                  "ldg": {
+                    "last": 121.53125,
+                    "normal": 314.65625,
+                    "priority_effect": 193.125
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": -2.6875,
+                "async_minus_ldg_normal": -500.40625,
+                "async_minus_ldg_priority_effect": -497.71875,
+                "paths": {
+                  "async": {
+                    "last": 314.65625,
+                    "normal": 314.5625,
+                    "priority_effect": -0.09375
+                  },
+                  "ldg": {
+                    "last": 317.34375,
+                    "normal": 814.96875,
+                    "priority_effect": 497.625
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": 0.0,
+                "async_minus_ldg_normal": 1.65625,
+                "async_minus_ldg_priority_effect": 1.65625,
+                "paths": {
+                  "async": {
+                    "last": 121.28125,
+                    "normal": 316.25,
+                    "priority_effect": 194.96875
+                  },
+                  "ldg": {
+                    "last": 121.28125,
+                    "normal": 314.59375,
+                    "priority_effect": 193.3125
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 196.5
+          },
+          {
+            "controls": {
+              "last_no_replay": 121.3125,
+              "normal_no_replay": 314.875,
+              "pressured_first": 314.6875,
+              "warm_reference": 121.5
+            },
+            "initial_priority_effect": 193.5625,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": -229.8125,
+                "async_minus_ldg_normal": 2.34375,
+                "async_minus_ldg_priority_effect": 232.15625,
+                "paths": {
+                  "async": {
+                    "last": 121.28125,
+                    "normal": 316.75,
+                    "priority_effect": 195.46875
+                  },
+                  "ldg": {
+                    "last": 351.09375,
+                    "normal": 314.40625,
+                    "priority_effect": -36.6875
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": 0.65625,
+                "async_minus_ldg_normal": 0.1875,
+                "async_minus_ldg_priority_effect": -0.46875,
+                "paths": {
+                  "async": {
+                    "last": 315.40625,
+                    "normal": 314.8125,
+                    "priority_effect": -0.59375
+                  },
+                  "ldg": {
+                    "last": 314.75,
+                    "normal": 314.625,
+                    "priority_effect": -0.125
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": 0.03125,
+                "async_minus_ldg_normal": 618.375,
+                "async_minus_ldg_priority_effect": 618.34375,
+                "paths": {
+                  "async": {
+                    "last": 121.28125,
+                    "normal": 933.03125,
+                    "priority_effect": 811.75
+                  },
+                  "ldg": {
+                    "last": 121.25,
+                    "normal": 314.65625,
+                    "priority_effect": 193.40625
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 193.1875
+          },
+          {
+            "controls": {
+              "last_no_replay": 121.34375,
+              "normal_no_replay": 314.75,
+              "pressured_first": 314.90625,
+              "warm_reference": 121.6875
+            },
+            "initial_priority_effect": 193.40625,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": -0.0625,
+                "async_minus_ldg_normal": -6.96875,
+                "async_minus_ldg_priority_effect": -6.90625,
+                "paths": {
+                  "async": {
+                    "last": 121.25,
+                    "normal": 314.3125,
+                    "priority_effect": 193.0625
+                  },
+                  "ldg": {
+                    "last": 121.3125,
+                    "normal": 321.28125,
+                    "priority_effect": 199.96875
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": -1.625,
+                "async_minus_ldg_normal": -2.78125,
+                "async_minus_ldg_priority_effect": -1.15625,
+                "paths": {
+                  "async": {
+                    "last": 314.71875,
+                    "normal": 314.53125,
+                    "priority_effect": -0.1875
+                  },
+                  "ldg": {
+                    "last": 316.34375,
+                    "normal": 317.3125,
+                    "priority_effect": 0.96875
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": 124.3125,
+                "async_minus_ldg_normal": 0.625,
+                "async_minus_ldg_priority_effect": -123.6875,
+                "paths": {
+                  "async": {
+                    "last": 245.59375,
+                    "normal": 315.25,
+                    "priority_effect": 69.65625
+                  },
+                  "ldg": {
+                    "last": 121.28125,
+                    "normal": 314.625,
+                    "priority_effect": 193.34375
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 193.21875
+          },
+          {
+            "controls": {
+              "last_no_replay": 121.28125,
+              "normal_no_replay": 984.59375,
+              "pressured_first": 314.875,
+              "warm_reference": 121.4375
+            },
+            "initial_priority_effect": 863.3125,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": 219.03125,
+                "async_minus_ldg_normal": -0.4375,
+                "async_minus_ldg_priority_effect": -219.46875,
+                "paths": {
+                  "async": {
+                    "last": 340.3125,
+                    "normal": 314.46875,
+                    "priority_effect": -25.84375
+                  },
+                  "ldg": {
+                    "last": 121.28125,
+                    "normal": 314.90625,
+                    "priority_effect": 193.625
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": 0.34375,
+                "async_minus_ldg_normal": -157.34375,
+                "async_minus_ldg_priority_effect": -157.6875,
+                "paths": {
+                  "async": {
+                    "last": 314.78125,
+                    "normal": 314.6875,
+                    "priority_effect": -0.09375
+                  },
+                  "ldg": {
+                    "last": 314.4375,
+                    "normal": 472.03125,
+                    "priority_effect": 157.59375
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": -0.0625,
+                "async_minus_ldg_normal": 0.0,
+                "async_minus_ldg_priority_effect": 0.0625,
+                "paths": {
+                  "async": {
+                    "last": 121.3125,
+                    "normal": 314.84375,
+                    "priority_effect": 193.53125
+                  },
+                  "ldg": {
+                    "last": 121.375,
+                    "normal": 314.84375,
+                    "priority_effect": 193.46875
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 193.4375
+          }
+        ]
+      },
+      "clock64_cycles_per_globaltimer_tick": {
+        "max": 2.8132409793814435,
+        "median": 2.811756733922076,
+        "min": 1.767427674802425,
+        "n": 64
+      },
+      "files_sha256": {
+        "m1-replay-03.jsonl": "4c7e21659b16b7acae72461079a56a379ac2d51accb21dd54c0c9e049b06b924",
+        "reset-monitor-m1-replay-03.json": "94e7e8d1822d2ec8a3e0c23590e567e4218c9c9eb1a123eb0fedf1033e531501",
+        "watchdog-m1-replay-03.json": "15739838f330ec0650fccf9bff151267359baff2bf7a978758aa74da42f261b8"
+      },
+      "hot_bytes": 1048576,
+      "hot_offset": 16384,
+      "l2_bytes": 33554432,
+      "pressure_quarters": 5,
+      "profile": "replay",
+      "ptx_sha256": "d1c59ddf6b09b0e2966a432f5452c197bd0655c164017c018663802078b16792",
+      "run": "m1-replay-03.jsonl",
+      "seed": 41003,
+      "smids": {
+        "0": 64
+      },
+      "supervision": {
+        "hardware_window_s": 5.5,
+        "samples": 14,
+        "started_utc": "2026-12-16T19:41:19.143590+00:00",
+        "temperature_c": [
+          51,
+          52
+        ]
+      },
+      "trial_host_wall_seconds": {
+        "max": 0.013320400001248345,
+        "median": 0.007894399997894652,
+        "min": 0.0026993999927071854,
+        "n": 64
+      },
+      "trials": 64,
+      "within_process": {
+        "clock64_cycles_per_load": {
+          "initial_priority_effect": {
+            "max": 2071.7158203125,
+            "median": 971.67724609375,
+            "min": 543.9619140625,
+            "n": 4
+          },
+          "interactions": {
+            "default": {
+              "max": 647.7685546875,
+              "median": -8.2900390625,
+              "min": -612.3955078125,
+              "n": 4
+            },
+            "normal": {
+              "max": -1.4375,
+              "median": -222.6865234375,
+              "min": -610.7119140625,
+              "n": 4
+            },
+            "unchanged": {
+              "max": 805.1103515625,
+              "median": 2.38916015625,
+              "min": -347.2578125,
+              "n": 4
+            }
+          },
+          "warm_cold_span": {
+            "max": 553.10546875,
+            "median": 544.1845703125,
+            "min": 543.7802734375,
+            "n": 4
+          }
+        },
+        "globaltimer_ticks_per_load": {
+          "initial_priority_effect": {
+            "max": 863.3125,
+            "median": 465.25,
+            "min": 193.40625,
+            "n": 4
+          },
+          "interactions": {
+            "default": {
+              "max": 232.15625,
+              "median": -2.984375,
+              "min": -219.46875,
+              "n": 4
+            },
+            "normal": {
+              "max": -0.46875,
+              "median": -79.421875,
+              "min": -497.71875,
+              "n": 4
+            },
+            "unchanged": {
+              "max": 618.34375,
+              "median": 0.859375,
+              "min": -123.6875,
+              "n": 4
+            }
+          },
+          "warm_cold_span": {
+            "max": 196.5,
+            "median": 193.328125,
+            "min": 193.1875,
+            "n": 4
+          }
+        }
+      }
+    },
+    {
+      "allocated_bytes": 137891864,
+      "block_estimates": {
+        "clock64_cycles_per_load": [
+          {
+            "controls": {
+              "last_no_replay": 750.1025390625,
+              "normal_no_replay": 886.08203125,
+              "pressured_first": 884.966796875,
+              "warm_reference": 341.0263671875
+            },
+            "initial_priority_effect": 135.9794921875,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": -0.056640625,
+                "async_minus_ldg_normal": 1.1982421875,
+                "async_minus_ldg_priority_effect": 1.2548828125,
+                "paths": {
+                  "async": {
+                    "last": 340.9541015625,
+                    "normal": 885.0302734375,
+                    "priority_effect": 544.076171875
+                  },
+                  "ldg": {
+                    "last": 341.0107421875,
+                    "normal": 883.83203125,
+                    "priority_effect": 542.8212890625
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": 806.783203125,
+                "async_minus_ldg_normal": 445.306640625,
+                "async_minus_ldg_priority_effect": -361.4765625,
+                "paths": {
+                  "async": {
+                    "last": 1692.1181640625,
+                    "normal": 1330.5107421875,
+                    "priority_effect": -361.607421875
+                  },
+                  "ldg": {
+                    "last": 885.3349609375,
+                    "normal": 885.2041015625,
+                    "priority_effect": -0.130859375
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": -0.0458984375,
+                "async_minus_ldg_normal": 0.263671875,
+                "async_minus_ldg_priority_effect": 0.3095703125,
+                "paths": {
+                  "async": {
+                    "last": 341.0263671875,
+                    "normal": 886.017578125,
+                    "priority_effect": 544.9912109375
+                  },
+                  "ldg": {
+                    "last": 341.072265625,
+                    "normal": 885.75390625,
+                    "priority_effect": 544.681640625
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 543.9404296875
+          },
+          {
+            "controls": {
+              "last_no_replay": 340.9794921875,
+              "normal_no_replay": 885.30078125,
+              "pressured_first": 885.76953125,
+              "warm_reference": 340.7734375
+            },
+            "initial_priority_effect": 544.3212890625,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": -508.720703125,
+                "async_minus_ldg_normal": -430.4326171875,
+                "async_minus_ldg_priority_effect": 78.2880859375,
+                "paths": {
+                  "async": {
+                    "last": 341.0771484375,
+                    "normal": 885.67578125,
+                    "priority_effect": 544.5986328125
+                  },
+                  "ldg": {
+                    "last": 849.7978515625,
+                    "normal": 1316.1083984375,
+                    "priority_effect": 466.310546875
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": -1.9111328125,
+                "async_minus_ldg_normal": -394.2626953125,
+                "async_minus_ldg_priority_effect": -392.3515625,
+                "paths": {
+                  "async": {
+                    "last": 883.248046875,
+                    "normal": 884.91796875,
+                    "priority_effect": 1.669921875
+                  },
+                  "ldg": {
+                    "last": 885.1591796875,
+                    "normal": 1279.1806640625,
+                    "priority_effect": 394.021484375
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": -767.0693359375,
+                "async_minus_ldg_normal": -6.658203125,
+                "async_minus_ldg_priority_effect": 760.4111328125,
+                "paths": {
+                  "async": {
+                    "last": 341.0107421875,
+                    "normal": 885.6708984375,
+                    "priority_effect": 544.66015625
+                  },
+                  "ldg": {
+                    "last": 1108.080078125,
+                    "normal": 892.3291015625,
+                    "priority_effect": -215.7509765625
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 544.99609375
+          },
+          {
+            "controls": {
+              "last_no_replay": 340.982421875,
+              "normal_no_replay": 1592.8623046875,
+              "pressured_first": 885.3740234375,
+              "warm_reference": 340.953125
+            },
+            "initial_priority_effect": 1251.8798828125,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": -0.0341796875,
+                "async_minus_ldg_normal": 3.0244140625,
+                "async_minus_ldg_priority_effect": 3.05859375,
+                "paths": {
+                  "async": {
+                    "last": 340.984375,
+                    "normal": 887.05859375,
+                    "priority_effect": 546.07421875
+                  },
+                  "ldg": {
+                    "last": 341.0185546875,
+                    "normal": 884.0341796875,
+                    "priority_effect": 543.015625
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": 14.1044921875,
+                "async_minus_ldg_normal": -0.2314453125,
+                "async_minus_ldg_priority_effect": -14.3359375,
+                "paths": {
+                  "async": {
+                    "last": 859.4765625,
+                    "normal": 885.4873046875,
+                    "priority_effect": 26.0107421875
+                  },
+                  "ldg": {
+                    "last": 845.3720703125,
+                    "normal": 885.71875,
+                    "priority_effect": 40.3466796875
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": -1455.0283203125,
+                "async_minus_ldg_normal": 5.064453125,
+                "async_minus_ldg_priority_effect": 1460.0927734375,
+                "paths": {
+                  "async": {
+                    "last": 1024.2177734375,
+                    "normal": 887.287109375,
+                    "priority_effect": -136.9306640625
+                  },
+                  "ldg": {
+                    "last": 2479.24609375,
+                    "normal": 882.22265625,
+                    "priority_effect": -1597.0234375
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 544.4208984375
+          },
+          {
+            "controls": {
+              "last_no_replay": 341.1201171875,
+              "normal_no_replay": 885.1669921875,
+              "pressured_first": 885.58203125,
+              "warm_reference": 341.0244140625
+            },
+            "initial_priority_effect": 544.046875,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": -93.5634765625,
+                "async_minus_ldg_normal": 478.2939453125,
+                "async_minus_ldg_priority_effect": 571.857421875,
+                "paths": {
+                  "async": {
+                    "last": 886.0263671875,
+                    "normal": 1368.2255859375,
+                    "priority_effect": 482.19921875
+                  },
+                  "ldg": {
+                    "last": 979.58984375,
+                    "normal": 889.931640625,
+                    "priority_effect": -89.658203125
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": -1.4921875,
+                "async_minus_ldg_normal": 699.16015625,
+                "async_minus_ldg_priority_effect": 700.65234375,
+                "paths": {
+                  "async": {
+                    "last": 885.279296875,
+                    "normal": 1583.69921875,
+                    "priority_effect": 698.419921875
+                  },
+                  "ldg": {
+                    "last": 886.771484375,
+                    "normal": 884.5390625,
+                    "priority_effect": -2.232421875
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": 85.3857421875,
+                "async_minus_ldg_normal": -914.8720703125,
+                "async_minus_ldg_priority_effect": -1000.2578125,
+                "paths": {
+                  "async": {
+                    "last": 985.0283203125,
+                    "normal": 885.1396484375,
+                    "priority_effect": -99.888671875
+                  },
+                  "ldg": {
+                    "last": 899.642578125,
+                    "normal": 1800.01171875,
+                    "priority_effect": 900.369140625
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 544.5576171875
+          }
+        ],
+        "globaltimer_ticks_per_load": [
+          {
+            "controls": {
+              "last_no_replay": 266.75,
+              "normal_no_replay": 315.0625,
+              "pressured_first": 314.71875,
+              "warm_reference": 121.25
+            },
+            "initial_priority_effect": 48.3125,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": 0.09375,
+                "async_minus_ldg_normal": 0.375,
+                "async_minus_ldg_priority_effect": 0.28125,
+                "paths": {
+                  "async": {
+                    "last": 121.34375,
+                    "normal": 314.90625,
+                    "priority_effect": 193.5625
+                  },
+                  "ldg": {
+                    "last": 121.25,
+                    "normal": 314.53125,
+                    "priority_effect": 193.28125
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": 617.59375,
+                "async_minus_ldg_normal": 160.0,
+                "async_minus_ldg_priority_effect": -457.59375,
+                "paths": {
+                  "async": {
+                    "last": 932.40625,
+                    "normal": 474.78125,
+                    "priority_effect": -457.625
+                  },
+                  "ldg": {
+                    "last": 314.8125,
+                    "normal": 314.78125,
+                    "priority_effect": -0.03125
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": -0.03125,
+                "async_minus_ldg_normal": 0.1875,
+                "async_minus_ldg_priority_effect": 0.21875,
+                "paths": {
+                  "async": {
+                    "last": 121.25,
+                    "normal": 315.1875,
+                    "priority_effect": 193.9375
+                  },
+                  "ldg": {
+                    "last": 121.28125,
+                    "normal": 315.0,
+                    "priority_effect": 193.71875
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 193.46875
+          },
+          {
+            "controls": {
+              "last_no_replay": 121.28125,
+              "normal_no_replay": 314.84375,
+              "pressured_first": 314.96875,
+              "warm_reference": 121.375
+            },
+            "initial_priority_effect": 193.5625,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": -180.90625,
+                "async_minus_ldg_normal": -153.03125,
+                "async_minus_ldg_priority_effect": 27.875,
+                "paths": {
+                  "async": {
+                    "last": 121.3125,
+                    "normal": 315.0,
+                    "priority_effect": 193.6875
+                  },
+                  "ldg": {
+                    "last": 302.21875,
+                    "normal": 468.03125,
+                    "priority_effect": 165.8125
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": -0.28125,
+                "async_minus_ldg_normal": -140.28125,
+                "async_minus_ldg_priority_effect": -140.0,
+                "paths": {
+                  "async": {
+                    "last": 314.5,
+                    "normal": 314.6875,
+                    "priority_effect": 0.1875
+                  },
+                  "ldg": {
+                    "last": 314.78125,
+                    "normal": 454.96875,
+                    "priority_effect": 140.1875
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": -509.46875,
+                "async_minus_ldg_normal": -2.46875,
+                "async_minus_ldg_priority_effect": 507.0,
+                "paths": {
+                  "async": {
+                    "last": 121.25,
+                    "normal": 314.9375,
+                    "priority_effect": 193.6875
+                  },
+                  "ldg": {
+                    "last": 630.71875,
+                    "normal": 317.40625,
+                    "priority_effect": -313.3125
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 193.59375
+          },
+          {
+            "controls": {
+              "last_no_replay": 121.25,
+              "normal_no_replay": 773.90625,
+              "pressured_first": 314.875,
+              "warm_reference": 121.21875
+            },
+            "initial_priority_effect": 652.65625,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": 0.0,
+                "async_minus_ldg_normal": 0.65625,
+                "async_minus_ldg_priority_effect": 0.65625,
+                "paths": {
+                  "async": {
+                    "last": 121.28125,
+                    "normal": 315.4375,
+                    "priority_effect": 194.15625
+                  },
+                  "ldg": {
+                    "last": 121.28125,
+                    "normal": 314.78125,
+                    "priority_effect": 193.5
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": 5.375,
+                "async_minus_ldg_normal": 0.03125,
+                "async_minus_ldg_priority_effect": -5.34375,
+                "paths": {
+                  "async": {
+                    "last": 306.0,
+                    "normal": 315.0,
+                    "priority_effect": 9.0
+                  },
+                  "ldg": {
+                    "last": 300.625,
+                    "normal": 314.96875,
+                    "priority_effect": 14.34375
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": -516.09375,
+                "async_minus_ldg_normal": 1.53125,
+                "async_minus_ldg_priority_effect": 517.625,
+                "paths": {
+                  "async": {
+                    "last": 366.125,
+                    "normal": 315.5,
+                    "priority_effect": -50.625
+                  },
+                  "ldg": {
+                    "last": 882.21875,
+                    "normal": 313.96875,
+                    "priority_effect": -568.25
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 193.65625
+          },
+          {
+            "controls": {
+              "last_no_replay": 121.34375,
+              "normal_no_replay": 314.84375,
+              "pressured_first": 314.84375,
+              "warm_reference": 121.21875
+            },
+            "initial_priority_effect": 193.5,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": -34.78125,
+                "async_minus_ldg_normal": 171.78125,
+                "async_minus_ldg_priority_effect": 206.5625,
+                "paths": {
+                  "async": {
+                    "last": 315.0625,
+                    "normal": 488.3125,
+                    "priority_effect": 173.25
+                  },
+                  "ldg": {
+                    "last": 349.84375,
+                    "normal": 316.53125,
+                    "priority_effect": -33.3125
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": -0.53125,
+                "async_minus_ldg_normal": 453.125,
+                "async_minus_ldg_priority_effect": 453.65625,
+                "paths": {
+                  "async": {
+                    "last": 314.8125,
+                    "normal": 767.65625,
+                    "priority_effect": 452.84375
+                  },
+                  "ldg": {
+                    "last": 315.34375,
+                    "normal": 314.53125,
+                    "priority_effect": -0.8125
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": -101.65625,
+                "async_minus_ldg_normal": -327.84375,
+                "async_minus_ldg_priority_effect": -226.1875,
+                "paths": {
+                  "async": {
+                    "last": 350.875,
+                    "normal": 314.84375,
+                    "priority_effect": -36.03125
+                  },
+                  "ldg": {
+                    "last": 452.53125,
+                    "normal": 642.6875,
+                    "priority_effect": 190.15625
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 193.625
+          }
+        ]
+      },
+      "clock64_cycles_per_globaltimer_tick": {
+        "max": 2.8132975638051043,
+        "median": 2.8117343093055096,
+        "min": 1.7568529207749095,
+        "n": 64
+      },
+      "files_sha256": {
+        "m1-replay-04.jsonl": "6fba8af90c86a389cc24cf591a42ea724ea83436fa151dec5f5a2b905653d6b2",
+        "reset-monitor-m1-replay-04.json": "e86442fa970cea8195506990dc1335fd2e1172c0ec54a22c72e1db6fcf883bce",
+        "watchdog-m1-replay-04.json": "3011a86a7e45b6b1620dbfb7dea5050071e280865f52375eb72a254a28f8d726"
+      },
+      "hot_bytes": 3145728,
+      "hot_offset": 4096,
+      "l2_bytes": 33554432,
+      "pressure_quarters": 5,
+      "profile": "replay",
+      "ptx_sha256": "d1c59ddf6b09b0e2966a432f5452c197bd0655c164017c018663802078b16792",
+      "run": "m1-replay-04.jsonl",
+      "seed": 41004,
+      "smids": {
+        "0": 64
+      },
+      "supervision": {
+        "hardware_window_s": 5.969,
+        "samples": 15,
+        "started_utc": "2026-12-16T19:41:26.162498+00:00",
+        "temperature_c": [
+          51,
+          52
+        ]
+      },
+      "trial_host_wall_seconds": {
+        "max": 0.010849300000700168,
+        "median": 0.008538900008716155,
+        "min": 0.002754000001004897,
+        "n": 64
+      },
+      "trials": 64,
+      "within_process": {
+        "clock64_cycles_per_load": {
+          "initial_priority_effect": {
+            "max": 1251.8798828125,
+            "median": 544.18408203125,
+            "min": 135.9794921875,
+            "n": 4
+          },
+          "interactions": {
+            "default": {
+              "max": 571.857421875,
+              "median": 40.67333984375,
+              "min": 1.2548828125,
+              "n": 4
+            },
+            "normal": {
+              "max": 700.65234375,
+              "median": -187.90625,
+              "min": -392.3515625,
+              "n": 4
+            },
+            "unchanged": {
+              "max": 1460.0927734375,
+              "median": 380.3603515625,
+              "min": -1000.2578125,
+              "n": 4
+            }
+          },
+          "warm_cold_span": {
+            "max": 544.99609375,
+            "median": 544.4892578125,
+            "min": 543.9404296875,
+            "n": 4
+          }
+        },
+        "globaltimer_ticks_per_load": {
+          "initial_priority_effect": {
+            "max": 652.65625,
+            "median": 193.53125,
+            "min": 48.3125,
+            "n": 4
+          },
+          "interactions": {
+            "default": {
+              "max": 206.5625,
+              "median": 14.265625,
+              "min": 0.28125,
+              "n": 4
+            },
+            "normal": {
+              "max": 453.65625,
+              "median": -72.671875,
+              "min": -457.59375,
+              "n": 4
+            },
+            "unchanged": {
+              "max": 517.625,
+              "median": 253.609375,
+              "min": -226.1875,
+              "n": 4
+            }
+          },
+          "warm_cold_span": {
+            "max": 193.65625,
+            "median": 193.609375,
+            "min": 193.46875,
+            "n": 4
+          }
+        }
+      }
+    },
+    {
+      "allocated_bytes": 135790616,
+      "block_estimates": {
+        "clock64_cycles_per_load": [
+          {
+            "controls": {
+              "last_no_replay": 340.71875,
+              "normal_no_replay": 884.8916015625,
+              "pressured_first": 884.970703125,
+              "warm_reference": 340.658203125
+            },
+            "initial_priority_effect": 544.1728515625,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": -0.19140625,
+                "async_minus_ldg_normal": 0.287109375,
+                "async_minus_ldg_priority_effect": 0.478515625,
+                "paths": {
+                  "async": {
+                    "last": 340.568359375,
+                    "normal": 884.8955078125,
+                    "priority_effect": 544.3271484375
+                  },
+                  "ldg": {
+                    "last": 340.759765625,
+                    "normal": 884.6083984375,
+                    "priority_effect": 543.8486328125
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": -63.267578125,
+                "async_minus_ldg_normal": -0.4091796875,
+                "async_minus_ldg_priority_effect": 62.8583984375,
+                "paths": {
+                  "async": {
+                    "last": 822.0703125,
+                    "normal": 884.71875,
+                    "priority_effect": 62.6484375
+                  },
+                  "ldg": {
+                    "last": 885.337890625,
+                    "normal": 885.1279296875,
+                    "priority_effect": -0.2099609375
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": 0.19140625,
+                "async_minus_ldg_normal": 0.4638671875,
+                "async_minus_ldg_priority_effect": 0.2724609375,
+                "paths": {
+                  "async": {
+                    "last": 340.802734375,
+                    "normal": 885.2568359375,
+                    "priority_effect": 544.4541015625
+                  },
+                  "ldg": {
+                    "last": 340.611328125,
+                    "normal": 884.79296875,
+                    "priority_effect": 544.181640625
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 544.3125
+          }
+        ],
+        "globaltimer_ticks_per_load": [
+          {
+            "controls": {
+              "last_no_replay": 121.21875,
+              "normal_no_replay": 314.9375,
+              "pressured_first": 315.0,
+              "warm_reference": 121.28125
+            },
+            "initial_priority_effect": 193.71875,
+            "replay": {
+              "default": {
+                "async_minus_ldg_last": 0.0,
+                "async_minus_ldg_normal": 0.09375,
+                "async_minus_ldg_priority_effect": 0.09375,
+                "paths": {
+                  "async": {
+                    "last": 121.15625,
+                    "normal": 314.84375,
+                    "priority_effect": 193.6875
+                  },
+                  "ldg": {
+                    "last": 121.15625,
+                    "normal": 314.75,
+                    "priority_effect": 193.59375
+                  }
+                }
+              },
+              "normal": {
+                "async_minus_ldg_last": -22.5625,
+                "async_minus_ldg_normal": -0.03125,
+                "async_minus_ldg_priority_effect": 22.53125,
+                "paths": {
+                  "async": {
+                    "last": 292.28125,
+                    "normal": 314.71875,
+                    "priority_effect": 22.4375
+                  },
+                  "ldg": {
+                    "last": 314.84375,
+                    "normal": 314.75,
+                    "priority_effect": -0.09375
+                  }
+                }
+              },
+              "unchanged": {
+                "async_minus_ldg_last": 0.0,
+                "async_minus_ldg_normal": 0.3125,
+                "async_minus_ldg_priority_effect": 0.3125,
+                "paths": {
+                  "async": {
+                    "last": 121.15625,
+                    "normal": 315.0,
+                    "priority_effect": 193.84375
+                  },
+                  "ldg": {
+                    "last": 121.15625,
+                    "normal": 314.6875,
+                    "priority_effect": 193.53125
+                  }
+                }
+              }
+            },
+            "warm_cold_span": 193.71875
+          }
+        ]
+      },
+      "clock64_cycles_per_globaltimer_tick": {
+        "max": 2.8129191385091565,
+        "median": 2.811062776347515,
+        "min": 2.8088282659108477,
+        "n": 16
+      },
+      "files_sha256": {
+        "m1-replay-pilot.jsonl": "91bad7a58999d70c4300bf1f599f4fde30e265a2ff647af10dc0475be5494ad5",
+        "reset-monitor-m1-replay-pilot.json": "97218d7ddf230c4c4b70edc5fc18b2dc86b8d526ea082b168535b79cbc3e9d87",
+        "watchdog-m1-replay-pilot.json": "1781205d062d52a29a4ff14c5f5ae83aa01c1f744fd0a1c701e779aee17909a5"
+      },
+      "hot_bytes": 1048576,
+      "hot_offset": 0,
+      "l2_bytes": 33554432,
+      "pressure_quarters": 5,
+      "profile": "replay",
+      "ptx_sha256": "d1c59ddf6b09b0e2966a432f5452c197bd0655c164017c018663802078b16792",
+      "run": "m1-replay-pilot.jsonl",
+      "seed": 31217,
+      "smids": {
+        "0": 16
+      },
+      "supervision": {
+        "hardware_window_s": 5.047,
+        "samples": 13,
+        "started_utc": "2026-12-16T19:39:58.978612+00:00",
+        "temperature_c": [
+          49,
+          50
+        ]
+      },
+      "trial_host_wall_seconds": {
+        "max": 0.013876500001060776,
+        "median": 0.009133349994954187,
+        "min": 0.002551199999288656,
+        "n": 16
+      },
+      "trials": 16,
+      "within_process": {
+        "clock64_cycles_per_load": {
+          "initial_priority_effect": {
+            "max": 544.1728515625,
+            "median": 544.1728515625,
+            "min": 544.1728515625,
+            "n": 1
+          },
+          "interactions": {
+            "default": {
+              "max": 0.478515625,
+              "median": 0.478515625,
+              "min": 0.478515625,
+              "n": 1
+            },
+            "normal": {
+              "max": 62.8583984375,
+              "median": 62.8583984375,
+              "min": 62.8583984375,
+              "n": 1
+            },
+            "unchanged": {
+              "max": 0.2724609375,
+              "median": 0.2724609375,
+              "min": 0.2724609375,
+              "n": 1
+            }
+          },
+          "warm_cold_span": {
+            "max": 544.3125,
+            "median": 544.3125,
+            "min": 544.3125,
+            "n": 1
+          }
+        },
+        "globaltimer_ticks_per_load": {
+          "initial_priority_effect": {
+            "max": 193.71875,
+            "median": 193.71875,
+            "min": 193.71875,
+            "n": 1
+          },
+          "interactions": {
+            "default": {
+              "max": 0.09375,
+              "median": 0.09375,
+              "min": 0.09375,
+              "n": 1
+            },
+            "normal": {
+              "max": 22.53125,
+              "median": 22.53125,
+              "min": 22.53125,
+              "n": 1
+            },
+            "unchanged": {
+              "max": 0.3125,
+              "median": 0.3125,
+              "min": 0.3125,
+              "n": 1
+            }
+          },
+          "warm_cold_span": {
+            "max": 193.71875,
+            "median": 193.71875,
+            "min": 193.71875,
+            "n": 1
+          }
+        }
+      }
+    },
+    {
+      "allocated_bytes": 655384,
+      "clock64_cycles_per_globaltimer_tick": {
+        "max": 2.8287706611570247,
+        "median": 2.8278990185950414,
+        "min": 1.9281837916063675,
+        "n": 6
+      },
+      "files_sha256": {
+        "m1-smoke-01.jsonl": "2f4b7a3d39eac9ff9d9feec42ece7dff575e2e1d9bcf0cc5006628798aa8b335",
+        "reset-monitor-m1-smoke-01.json": "40885b6ee86f2eb3d228b22ea37957a69492aff4b9452a1bbe31d4d6abb70d71",
+        "watchdog-m1-smoke-01.json": "f00fd1b3a68a74a25a60cddb87d746ea2595a4810404c88e9d18a7bef47b84c5"
+      },
+      "hot_bytes": 131072,
+      "hot_offset": 0,
+      "l2_bytes": 33554432,
+      "pressure_quarters": 5,
+      "profile": "smoke",
+      "ptx_sha256": "d1c59ddf6b09b0e2966a432f5452c197bd0655c164017c018663802078b16792",
+      "run": "m1-smoke-01.jsonl",
+      "seed": 20261216,
+      "smids": {
+        "0": 6
+      },
+      "supervision": {
+        "hardware_window_s": 1.953,
+        "samples": 7,
+        "started_utc": "2026-12-16T16:16:00.554877+00:00",
+        "temperature_c": [
+          42,
+          42
+        ]
+      },
+      "trial_host_wall_seconds": {
+        "max": 0.0011889000015798956,
+        "median": 0.0008740000048419461,
+        "min": 0.0008344000088982284,
+        "n": 6
+      },
+      "trials": 6
+    }
+  ]
+}

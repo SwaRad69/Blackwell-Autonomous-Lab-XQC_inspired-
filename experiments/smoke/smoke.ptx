@@ -1,0 +1,14 @@
+.version 7.0
+.target sm_80
+.address_size 64
+
+.visible .entry add_one(.param .u64 input, .param .u64 output) {
+    .reg .b64 %src, %dst;
+    .reg .b32 %value;
+    ld.param.u64 %src, [input];
+    ld.param.u64 %dst, [output];
+    ld.global.u32 %value, [%src];
+    add.u32 %value, %value, 1;
+    st.global.u32 [%dst], %value;
+    ret;
+}

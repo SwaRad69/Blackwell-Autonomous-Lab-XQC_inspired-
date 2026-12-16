@@ -1,0 +1,249 @@
+{
+  "mixed_tiles": 96,
+  "exact_controls": 4,
+  "sparse_compact_disagreements": [],
+  "numeric_exact_counts": {
+    "sparse": 0,
+    "compact": 0,
+    "lo_hi": 16,
+    "hi_lo": 0
+  },
+  "maximum_absolute_error": {
+    "sparse": "511/33554432",
+    "compact": "511/33554432",
+    "lo_hi": "4194815/33554432",
+    "hi_lo": "4194815/33554432"
+  },
+  "nonuniform_repeated_output_tiles": [],
+  "within_axis_differences": {
+    "permutation": {
+      "groups": 24,
+      "different": {
+        "sparse": [],
+        "compact": [],
+        "lo_hi": [
+          [
+            "single-tail",
+            "01",
+            "0"
+          ],
+          [
+            "single-tail",
+            "13",
+            "0"
+          ],
+          [
+            "opposed-tails",
+            "01",
+            "0"
+          ],
+          [
+            "opposed-tails",
+            "13",
+            "0"
+          ],
+          [
+            "unit-minus-tail",
+            "01",
+            "0"
+          ],
+          [
+            "unit-minus-tail",
+            "13",
+            "0"
+          ],
+          [
+            "large-canceled-by-c",
+            "01",
+            "0"
+          ],
+          [
+            "large-canceled-by-c",
+            "13",
+            "0"
+          ],
+          [
+            "fractional-mantissas",
+            "01",
+            "0"
+          ],
+          [
+            "fractional-mantissas",
+            "13",
+            "0"
+          ],
+          [
+            "nonmonotonic",
+            "01",
+            "0"
+          ],
+          [
+            "nonmonotonic",
+            "13",
+            "0"
+          ],
+          [
+            "single-tail",
+            "01",
+            "1"
+          ],
+          [
+            "single-tail",
+            "13",
+            "1"
+          ],
+          [
+            "opposed-tails",
+            "01",
+            "1"
+          ],
+          [
+            "opposed-tails",
+            "13",
+            "1"
+          ],
+          [
+            "unit-minus-tail",
+            "01",
+            "1"
+          ],
+          [
+            "unit-minus-tail",
+            "13",
+            "1"
+          ],
+          [
+            "large-canceled-by-c",
+            "01",
+            "1"
+          ],
+          [
+            "large-canceled-by-c",
+            "13",
+            "1"
+          ],
+          [
+            "fractional-mantissas",
+            "01",
+            "1"
+          ],
+          [
+            "fractional-mantissas",
+            "13",
+            "1"
+          ],
+          [
+            "nonmonotonic",
+            "01",
+            "1"
+          ],
+          [
+            "nonmonotonic",
+            "13",
+            "1"
+          ]
+        ],
+        "hi_lo": [
+          [
+            "single-tail",
+            "01",
+            "0"
+          ],
+          [
+            "single-tail",
+            "13",
+            "0"
+          ],
+          [
+            "opposed-tails",
+            "01",
+            "0"
+          ],
+          [
+            "opposed-tails",
+            "13",
+            "0"
+          ],
+          [
+            "unit-minus-tail",
+            "01",
+            "0"
+          ],
+          [
+            "unit-minus-tail",
+            "13",
+            "0"
+          ],
+          [
+            "fractional-mantissas",
+            "01",
+            "0"
+          ],
+          [
+            "fractional-mantissas",
+            "13",
+            "0"
+          ],
+          [
+            "single-tail",
+            "01",
+            "1"
+          ],
+          [
+            "single-tail",
+            "13",
+            "1"
+          ],
+          [
+            "opposed-tails",
+            "01",
+            "1"
+          ],
+          [
+            "opposed-tails",
+            "13",
+            "1"
+          ],
+          [
+            "unit-minus-tail",
+            "01",
+            "1"
+          ],
+          [
+            "unit-minus-tail",
+            "13",
+            "1"
+          ],
+          [
+            "fractional-mantissas",
+            "01",
+            "1"
+          ],
+          [
+            "fractional-mantissas",
+            "13",
+            "1"
+          ]
+        ]
+      }
+    },
+    "mask": {
+      "groups": 48,
+      "different": {
+        "sparse": [],
+        "compact": [],
+        "lo_hi": [],
+        "hi_lo": []
+      }
+    },
+    "selector": {
+      "groups": 48,
+      "different": {
+        "sparse": [],
+        "compact": [],
+        "lo_hi": [],
+        "hi_lo": []
+      }
+    }
+  }
+}

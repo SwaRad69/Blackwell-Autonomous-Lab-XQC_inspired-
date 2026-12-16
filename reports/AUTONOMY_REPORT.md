@@ -1,0 +1,31 @@
+# Autonomy report
+
+The user provided the research charter, laptop, repository and permission boundaries. The AI team selected the questions, reviewed prior art, wrote the experiments and safety instrumentation, ran the authorized workload queue, evaluated the outcomes and produced the evidence package. The user gave two physical-attendance confirmations and requested a resume after the session interruption. No user intervention selected an opcode, parameter, baseline, experiment or interpretation. Stage 00's earlier setup and Git authorizations remain recorded in the project history. [Intervention log](../state/interventions.csv)
+
+## Timeline
+
+| Local date and time, UTC+05:30 | Observable milestone |
+| --- | --- |
+| Dec 16, by 21:30 | Stage 01 was active with six discovery and readiness threads. The constrained runtime confirmed idle RTX 5060 telemetry. |
+| Dec 16, by 21:37 | Stage 02 CPU preparation began. Independent novelty review ranked sparse FP16 cancellation above cache replay and idle-copy latency. |
+| Dec 16, 21:41–21:46 | The attended adapter instrumentation check, one-thread CUDA smoke, sparse smoke and pilot, two held-out runs, cache smoke and first cache calibration completed. |
+| Dec 17, 01:07 | The user resumed the task and confirmed attendance again. The coordinator recovered from the completed raw evidence even though the status page lagged those live runs. |
+| Dec 17, 01:08–01:13 | The team finished the cache pressure scan and four seeded replay processes, ran the exploratory mixed-term extension twice and closed the hardware queue. |
+| Dec 17, after the last GPU job | Independent CPU-only review checked source hashes, raw words, timestamps and outcomes. The coordinator assembled the technical report, data and reproducibility instructions. |
+
+The exact turn start and elapsed active model time were unavailable. The clock gap across sessions is wall time. [State and assignments](../state/STATUS.md) · [Stage decisions](../research/DECISIONS.md)
+
+## Collaboration and decisions
+
+Six initial specialist threads worked in parallel. The memory scout located same-die benchmark overlap and proposed an asynchronous-vs-ordinary cache experiment. The compute scout proposed a finite sparse MMA cancellation assay and wrote its exact oracle and PTX. The copy and media scout identified a compiler-free latency fallback and direct evidence of prior idle-copy effects. The independent novelty reviewer found close dense cancellation and sparse timing work, then identified the need to vary mask and selector separately at the same compact ordering. A separate verifier decoded the packed lane layout and recomputed numerical counts from raw words. The readiness auditor and watchdog engineer independently probed safety and containment. The auditor implemented the separately guarded D3D11 observer after the Windows System-log approach failed. The coordinator integrated the common driver host and smoke test and controlled every accelerator job. [Discovery evidence](../research/EVIDENCE.md) · [Independent checks](verification.md)
+
+Three additional specialist launches followed the session interruption. They completed the mixed-term extension protocol, implemented the deterministic cache analysis, and audited arithmetic and cache claims from original artifacts. There were nine observed agent launches across the two research sessions, plus assignments to existing agents. Tool-level token counts, billed usage, exact model and reasoning settings, search coverage metrics, and per-agent compute time were unavailable. The coordinator alone launched all 18 CUDA jobs and one D3D device-only preflight. No agent ran an experiment independently. The local artifacts preserve commands and hardware evidence. [Assignment log](../state/TASKS.md) · [Raw evidence](../results/README.md)
+
+## Failures and changes in direction
+
+- The CUDA toolkit, supported host compiler and disassembler were not discoverable. The team switched to the installed NVIDIA driver and handwritten PTX. The driver accepted the smoke, sparse arithmetic and cache kernels. Exact machine lowering remains unverified.
+- The restricted session denied the Windows System-log reset feed. Three read or subscription routes failed. The strict preflight stopped with no enrolled experiment. Independent Job Object and simulated fault checks then qualified an exact-adapter D3D11 observer for an attended device-only test. ACPI temperature access was denied. The successful supervision used available GPU thermometry and the attendee's display observation. [Restricted preflight](../experiments/watchdog/preflight-restricted.json) · [Final safeguards](../experiments/watchdog/validation.md)
+- Initial CPU harness work exposed different process census behavior under the Windows sandbox and isolated Python sibling-import failures. Process identities were verified using the opened dummy handles, and script imports were made explicit before hardware runs. The staged workspace includes the passing fixes.
+- Generic cache hierarchies, throughput sweeps, scale relocation, and idle-copy latency lost priority after close prior art and timing confounds were found. The public search could not inspect the absent `references/prior-work` checkout. The team kept the memory replay experiment because it asked a distinct interaction question. [Discovery decisions](../research/DECISIONS.md)
+- The apparent explicit-normal cache interaction reversed across all fresh process medians. The independent review kept every trial and treated the positive prediction as contradicted and the default comparison as inconclusive. The numerical experiment had a reproducible result on its tested corpus. Its scope was narrowed to empirical numerical agreement rather than a unique circuit or broad architectural equivalence. [Technical results](TECHNICAL_REPORT.md)
+- The destination matched the authorized GitHub repository, but the managed session denied `.git/index.lock` creation. No research commit or push was made. The working tree, frozen source hashes, and content manifest are the recoverable checkpoint. The Git baseline is `c8aea1a7a4cd7a3f253815f9b84308055984d1d9`. [Manifest](../results/MANIFEST.sha256)

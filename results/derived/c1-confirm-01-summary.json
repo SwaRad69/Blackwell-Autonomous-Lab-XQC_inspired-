@@ -1,0 +1,447 @@
+{
+  "mode": "confirm",
+  "cases": 98,
+  "exact_controls": 4,
+  "cancellation_cases": 94,
+  "sparse_matches": {
+    "compact": 94,
+    "lo_hi": 75,
+    "hi_lo": 75,
+    "exact": 74
+  },
+  "reference_disagreement_cases": 46,
+  "matches_on_reference_disagreement": {
+    "compact": 46,
+    "lo_hi": 27,
+    "hi_lo": 27,
+    "exact": 26
+  },
+  "matched_sparse_controls": {
+    "selector": {
+      "matched_groups": 12,
+      "differing_groups": []
+    },
+    "mask": {
+      "matched_groups": 12,
+      "differing_groups": []
+    }
+  },
+  "dense_model_failures": [],
+  "nonuniform_cancellation_tiles": [],
+  "informative_cases": [
+    {
+      "id": "mask02-small4-large26-p24-pos-m1-sel0",
+      "matches": {
+        "compact": true,
+        "lo_hi": false,
+        "hi_lo": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "mask02-small4-large26-p24-neg-m1-sel0",
+      "matches": {
+        "compact": true,
+        "lo_hi": false,
+        "hi_lo": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "mask02-small26-large4-p24-pos-m1-sel0",
+      "matches": {
+        "compact": true,
+        "lo_hi": true,
+        "hi_lo": false,
+        "exact": true
+      }
+    },
+    {
+      "id": "mask02-small26-large4-p24-neg-m1-sel0",
+      "matches": {
+        "compact": true,
+        "lo_hi": true,
+        "hi_lo": false,
+        "exact": true
+      }
+    },
+    {
+      "id": "mask02-small4-large26-p25-pos-m1-sel0",
+      "matches": {
+        "compact": true,
+        "lo_hi": false,
+        "hi_lo": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "mask02-small4-large26-p25-neg-m1-sel0",
+      "matches": {
+        "compact": true,
+        "lo_hi": false,
+        "hi_lo": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "mask02-small26-large4-p25-pos-m1-sel0",
+      "matches": {
+        "compact": true,
+        "lo_hi": true,
+        "hi_lo": false,
+        "exact": true
+      }
+    },
+    {
+      "id": "mask02-small26-large4-p25-neg-m1-sel0",
+      "matches": {
+        "compact": true,
+        "lo_hi": true,
+        "hi_lo": false,
+        "exact": true
+      }
+    },
+    {
+      "id": "mask02-small4-large26-p27-pos-m1-sel0",
+      "matches": {
+        "compact": true,
+        "lo_hi": true,
+        "hi_lo": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "mask02-small4-large26-p27-neg-m1-sel0",
+      "matches": {
+        "compact": true,
+        "lo_hi": true,
+        "hi_lo": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "mask02-small26-large4-p27-pos-m1-sel0",
+      "matches": {
+        "compact": true,
+        "lo_hi": false,
+        "hi_lo": true,
+        "exact": false
+      }
+    },
+    {
+      "id": "mask02-small26-large4-p27-neg-m1-sel0",
+      "matches": {
+        "compact": true,
+        "lo_hi": false,
+        "hi_lo": true,
+        "exact": false
+      }
+    },
+    {
+      "id": "mask02-small6-large12-p27-pos-m1-sel0",
+      "matches": {
+        "compact": true,
+        "lo_hi": true,
+        "hi_lo": true,
+        "exact": false
+      }
+    },
+    {
+      "id": "mask02-small6-large12-p27-neg-m1-sel0",
+      "matches": {
+        "compact": true,
+        "lo_hi": true,
+        "hi_lo": true,
+        "exact": false
+      }
+    },
+    {
+      "id": "mask02-small12-large6-p27-pos-m1-sel0",
+      "matches": {
+        "compact": true,
+        "lo_hi": true,
+        "hi_lo": true,
+        "exact": false
+      }
+    },
+    {
+      "id": "mask02-small12-large6-p27-neg-m1-sel0",
+      "matches": {
+        "compact": true,
+        "lo_hi": true,
+        "hi_lo": true,
+        "exact": false
+      }
+    },
+    {
+      "id": "mask02-small4-large26-p25-pos-m3-sel0",
+      "matches": {
+        "compact": true,
+        "lo_hi": false,
+        "hi_lo": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "mask02-small26-large4-p25-pos-m3-sel0",
+      "matches": {
+        "compact": true,
+        "lo_hi": true,
+        "hi_lo": false,
+        "exact": true
+      }
+    },
+    {
+      "id": "mask13-small5-large27-p24-pos-m1-sel0",
+      "matches": {
+        "compact": true,
+        "lo_hi": false,
+        "hi_lo": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "mask13-small27-large5-p24-pos-m1-sel0",
+      "matches": {
+        "compact": true,
+        "lo_hi": true,
+        "hi_lo": false,
+        "exact": true
+      }
+    },
+    {
+      "id": "mask13-small5-large27-p25-pos-m1-sel0",
+      "matches": {
+        "compact": true,
+        "lo_hi": false,
+        "hi_lo": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "mask13-small27-large5-p25-pos-m1-sel0",
+      "matches": {
+        "compact": true,
+        "lo_hi": true,
+        "hi_lo": false,
+        "exact": true
+      }
+    },
+    {
+      "id": "mask13-small5-large27-p27-pos-m1-sel0",
+      "matches": {
+        "compact": true,
+        "lo_hi": true,
+        "hi_lo": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "mask13-small27-large5-p27-pos-m1-sel0",
+      "matches": {
+        "compact": true,
+        "lo_hi": false,
+        "hi_lo": true,
+        "exact": false
+      }
+    },
+    {
+      "id": "mask13-small27-large5-p24-pos-m1-sel1",
+      "matches": {
+        "compact": true,
+        "lo_hi": true,
+        "hi_lo": false,
+        "exact": true
+      }
+    },
+    {
+      "id": "mask13-small27-large5-p24-neg-m1-sel1",
+      "matches": {
+        "compact": true,
+        "lo_hi": true,
+        "hi_lo": false,
+        "exact": true
+      }
+    },
+    {
+      "id": "mask13-small5-large27-p24-pos-m1-sel1",
+      "matches": {
+        "compact": true,
+        "lo_hi": false,
+        "hi_lo": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "mask13-small5-large27-p24-neg-m1-sel1",
+      "matches": {
+        "compact": true,
+        "lo_hi": false,
+        "hi_lo": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "mask13-small27-large5-p25-pos-m1-sel1",
+      "matches": {
+        "compact": true,
+        "lo_hi": true,
+        "hi_lo": false,
+        "exact": true
+      }
+    },
+    {
+      "id": "mask13-small27-large5-p25-neg-m1-sel1",
+      "matches": {
+        "compact": true,
+        "lo_hi": true,
+        "hi_lo": false,
+        "exact": true
+      }
+    },
+    {
+      "id": "mask13-small5-large27-p25-pos-m1-sel1",
+      "matches": {
+        "compact": true,
+        "lo_hi": false,
+        "hi_lo": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "mask13-small5-large27-p25-neg-m1-sel1",
+      "matches": {
+        "compact": true,
+        "lo_hi": false,
+        "hi_lo": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "mask13-small27-large5-p27-pos-m1-sel1",
+      "matches": {
+        "compact": true,
+        "lo_hi": false,
+        "hi_lo": true,
+        "exact": false
+      }
+    },
+    {
+      "id": "mask13-small27-large5-p27-neg-m1-sel1",
+      "matches": {
+        "compact": true,
+        "lo_hi": false,
+        "hi_lo": true,
+        "exact": false
+      }
+    },
+    {
+      "id": "mask13-small5-large27-p27-pos-m1-sel1",
+      "matches": {
+        "compact": true,
+        "lo_hi": true,
+        "hi_lo": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "mask13-small5-large27-p27-neg-m1-sel1",
+      "matches": {
+        "compact": true,
+        "lo_hi": true,
+        "hi_lo": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "mask13-small25-large19-p27-pos-m1-sel1",
+      "matches": {
+        "compact": true,
+        "lo_hi": true,
+        "hi_lo": true,
+        "exact": false
+      }
+    },
+    {
+      "id": "mask13-small25-large19-p27-neg-m1-sel1",
+      "matches": {
+        "compact": true,
+        "lo_hi": true,
+        "hi_lo": true,
+        "exact": false
+      }
+    },
+    {
+      "id": "mask13-small19-large25-p27-pos-m1-sel1",
+      "matches": {
+        "compact": true,
+        "lo_hi": true,
+        "hi_lo": true,
+        "exact": false
+      }
+    },
+    {
+      "id": "mask13-small19-large25-p27-neg-m1-sel1",
+      "matches": {
+        "compact": true,
+        "lo_hi": true,
+        "hi_lo": true,
+        "exact": false
+      }
+    },
+    {
+      "id": "mask02-small4-large26-p24-pos-m1-sel1",
+      "matches": {
+        "compact": true,
+        "lo_hi": false,
+        "hi_lo": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "mask02-small26-large4-p24-pos-m1-sel1",
+      "matches": {
+        "compact": true,
+        "lo_hi": true,
+        "hi_lo": false,
+        "exact": true
+      }
+    },
+    {
+      "id": "mask02-small4-large26-p25-pos-m1-sel1",
+      "matches": {
+        "compact": true,
+        "lo_hi": false,
+        "hi_lo": true,
+        "exact": true
+      }
+    },
+    {
+      "id": "mask02-small26-large4-p25-pos-m1-sel1",
+      "matches": {
+        "compact": true,
+        "lo_hi": true,
+        "hi_lo": false,
+        "exact": true
+      }
+    },
+    {
+      "id": "mask02-small4-large26-p27-pos-m1-sel1",
+      "matches": {
+        "compact": true,
+        "lo_hi": true,
+        "hi_lo": false,
+        "exact": false
+      }
+    },
+    {
+      "id": "mask02-small26-large4-p27-pos-m1-sel1",
+      "matches": {
+        "compact": true,
+        "lo_hi": false,
+        "hi_lo": true,
+        "exact": false
+      }
+    }
+  ]
+}

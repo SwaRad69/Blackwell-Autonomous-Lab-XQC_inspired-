@@ -1,0 +1,20 @@
+{
+  "device": {
+    "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "compute_capability": [
+      12,
+      0
+    ],
+    "driver_api_version": 13040,
+    "l2_bytes": 33554432,
+    "multiprocessor_count": 26,
+    "device_free_bytes_at_start": 7385120768,
+    "device_total_bytes": 8518041600,
+    "device_allocation_limit_bytes": 268435456,
+    "adapter_luid_bytes": "2e4b010000000000"
+  },
+  "ptx_sha256": "c84a13dcfa69a8090a31ba75df4b704a54697f753bae7b6e798b55a09d88b5ea",
+  "expected": 42,
+  "actual": 42,
+  "status": "passed"
+}

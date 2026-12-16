@@ -1,0 +1,2 @@
+timestamp,device,driver,compute_capability,temperature_c,thermal_margin_c,memory_total_mib,memory_free_mib,utilization_pct,graphics_mhz,memory_mhz,pstate,power_w,recovery,sw_thermal,hw_thermal,sw_thermal_us,hw_thermal_us
+2026-12-16T21:38:07.929+05:30,NVIDIA GeForce RTX 5060 Laptop GPU,617.71,12.0,41,46,8151,4492,0,180,405,P8,3.96,None,Not Active,Not Active,675920,0

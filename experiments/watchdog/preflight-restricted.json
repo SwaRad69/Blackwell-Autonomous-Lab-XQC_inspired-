@@ -1,0 +1,14 @@
+{
+  "started_utc": "2026-12-16T16:05:32.519432+00:00",
+  "mode": "preflight",
+  "wall_time_limit_s": 30,
+  "allocation_declared_mib": 0,
+  "gpu_limit_c": 80,
+  "cpu_limit_c": null,
+  "outcome": "aborted",
+  "samples": [],
+  "process_count": null,
+  "exit_code": null,
+  "reason": "telemetry read failed: [WinError 5] Access is denied.",
+  "elapsed_s": 0.031
+}

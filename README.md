@@ -1,5 +1,7 @@
 # Blackwell Autonomous Lab — starter kit
 
+The first research cycle is complete. The [technical report](reports/TECHNICAL_REPORT.md) covers sparse FP16 MMA cancellation and the cache-replay replication. The [evidence index](results/README.md) links the raw measurements and reproducible commands. See [independent verification](reports/verification.md), the [autonomy report](reports/AUTONOMY_REPORT.md), and [current state](state/STATUS.md).
+
 This is a separate project for a largely agent-directed research study on a Windows RTX 5060 Laptop GPU (8 GB). No technical hypothesis is predetermined. The previous project is context, not a task list. The starter kit does not execute any experiments or change system settings.
 
 ## Setup (PowerShell, non-administrator)

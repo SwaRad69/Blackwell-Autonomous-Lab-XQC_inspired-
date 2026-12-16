@@ -1,0 +1,16 @@
+# Decision log
+
+| Date | Decision | Rationale |
+| --- | --- | --- |
+| 2026-12-16 | Open Stage 01 with six threads | Separate architecture and literature coverage from novelty review, while independently investigating tooling and hardware containment. |
+| 2026-12-16 | Deprioritize generic same-SM cache and instruction sweeps | A public RTX 5060 Ti measurement suite already covers basic TMA, cache, instruction, and co-issue behavior. Published studies also cover RTX 5080 GB203 and datacenter Blackwell. |
+| 2026-12-16 | Prefer arithmetic fingerprints as the initial finalist | Sparse MMA cancellation can probe a gap in reported numerical work using a finite, exact binary oracle and very small launches. Timing precision and steady-state clocks are secondary for this outcome. |
+| 2026-12-16 | Prepare an SDK-free Driver API route | The NVIDIA driver and Python are installed. NVIDIA's documented PTX JIT can provide compilation inside the guarded process without installing tools. Disable the CUDA JIT disk cache for research processes. |
+| 2026-12-16 | Retain L2 cross-path and first-after-idle candidates | L2 priority survival extends earlier cache work with an interaction and controls. First-after-idle copy is feasible without custom kernels but is sensitive to Windows batching, scheduling and measurement perturbation. |
+| 2026-12-16 | Select C1 and begin Stage 02 CPU preparation | Independent novelty review ranked C1 first. Stage 02 can build the exact oracle, smoke test and sparse/dense comparisons while the hardware gate remains closed. M1 is a bounded fallback. Public idle-copy reports weaken E1 as a novelty direction. |
+| 2026-12-16 | Evaluate a documented reset-notification route | Three System-log query/subscription methods failed under the active sandbox. Assess a supervised no-draw DXGI/D3D11 monitor for adapter loss, with explicit CUDA failure checks covering the experimental context. Keep the live gate closed until coverage and process containment are verified. |
+| 2026-12-16 | Qualify the separate D3D11 observer and run C1 | The guard passed dummy tests, a device-only preflight matched the independent adapter identity, and the exact one-thread CUDA smoke passed. The user attended the hardware runs. |
+| 2026-12-16 | Freeze and repeat the C1 confirmation | The pilot matched compact dense on all 80 cancellation tiles. Two separate confirmation processes used the identical frozen corpus and reproduced every observed word. |
+| 2026-12-17 | Resume with a multi-term boundary test and M1 replay | The mixed-scale extension stressed all selected product positions and the retained candidate had a strong pressure control. Fresh processes reproduced the extension and the cache calibration. |
+| 2026-12-17 | Close GPU execution and reject the positive replay inference | The replay pilot interaction reversed in all four fresh process medians and there were large timing excursions in controls. The default interaction remained inconclusive. Preserve all trials. |
+| 2026-12-17 | Complete the independent verification and evidence package | The numerical reproduction and skeptical checks establish a scoped research outcome. The managed Git lock denial leaves the checkpoint in the workspace. |
