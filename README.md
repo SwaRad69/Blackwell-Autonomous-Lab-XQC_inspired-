@@ -1,30 +1,30 @@
-# Blackwell Autonomous Lab — starter kit
+# Blackwell Autonomous Lab
 
-The first research cycle is complete. The [technical report](reports/TECHNICAL_REPORT.md) covers sparse FP16 MMA cancellation and the cache-replay replication. The [evidence index](results/README.md) links the raw measurements and reproducible commands. See [independent verification](reports/verification.md), the [autonomy report](reports/AUTONOMY_REPORT.md), and [current state](state/STATUS.md).
+Two completed research cycles characterize CUDA Graph scheduling, sparse FP16 MMA, FP32 asynchronous bulk reduction, and L2 replay on a stock RTX 5060 Laptop GPU running Windows WDDM and driver 617.71. The original acquisitions and analyses are archived at research checkpoint `00b245c`.
 
-This is a separate project for a largely agent-directed research study on a Windows RTX 5060 Laptop GPU (8 GB). No technical hypothesis is predetermined. The previous project is context, not a task list. The starter kit does not execute any experiments or change system settings.
+The final assessment recommends a **technical report and reproducible benchmark artifact**. Its main result is a measured CUDA Graph port effect. On a short synthetic graph, launch-order reduced the device-marker span by 9.01–9.91% across four fresh processes versus the tested explicit programmatic trigger. A prespecified new shape gave 8.77% on that comparison. The effect varied with workload geometry, and host timing did not consistently improve.
 
-## Setup (PowerShell, non-administrator)
-1. Extract the archive to a new local directory outside OneDrive, e.g. `C:\Research\blackwell-autonomous-lab` (choose a directory you can write to). Open that folder in local Codex, not a hosted cloud workspace.
-2. Use the project checkout configured for `https://github.com/SwaRad69/Xqc_inspired_research`. From the root, clone `https://github.com/SwaRad69/blackwell-gemm-research.git` into `references/prior-work` manually, or copy an existing local clone there. Keep the prior checkout unchanged. Follow the Git checkpoint policy in `AGENTS.md` for commits and pushes.
-3. Verify `.codex/config.toml` and `.agents/skills/` exist. Trust only this project if prompted after reviewing its files. Restart the local client if skill or agent discovery fails. Select GPT-6.2 Sol High if your account and client expose it; the config does not force a model ID.
-4. Use the workspace sandbox, no automatic escalation, no admin privileges, and indexed built-in search. Verify the effective permission profile, model, and reasoning effort in the client before starting research. In the CLI, `/status` shows the active session settings and `/debug-config` shows the configuration layers. If an installed CUDA compiler, telemetry utility or dependency cannot run in the sandbox, record the blocker; do not disable the sandbox. Review and approve specific changes yourself if needed.
-5. Paste `prompts/00-setup.txt` into Codex. It only checks setup and performs a no-load GPU preflight. Do not start research until the report is reviewed. Later use the other three prompts in order (new sessions if appropriate).
+- [Consolidated technical report and publication verdict](reports/CONSOLIDATED_TECHNICAL_REPORT.md)
+- [Consolidated autonomy report](reports/CONSOLIDATED_AUTONOMY_REPORT.md)
+- [Current checkpoint and provenance](state/STATUS.md)
 
-CLI alternative (from root): `codex --sandbox workspace-write --ask-for-approval never`.
-Use `/goal` with a stage prompt if your client/model supports Goal mode. `never` disables permission prompts and escalation, not the sandbox. The shell has no outbound network in this preset; indexed web search is a separate capability. If indexed search cannot access a source, record it or retrieve it manually. Do not grant blanket network access to downloaded code.
+## Archived cycles
 
-## Scope and caveats
-The config and policy are conservative defaults. Stage 00 must check the effective configuration, write boundaries, and telemetry. Before the first GPU workload, implement and validate a watchdog with process-tree termination and fail-closed telemetry. All GPU jobs must be serialized. No firmware/driver/system modifications, privilege escalation, or unattended stress tests. Do not treat a 24-hour overall research budget as permission for 24 hours of continuous GPU load.
+| Cycle | Technical scope | Reports and evidence |
+| --- | --- | --- |
+| 1 | Bitwise sparse versus compact dense MMA and a negative L2 replay replication | [Technical report](reports/TECHNICAL_REPORT.md) · [Independent scientific review](reports/INDEPENDENT_REVIEW.md) · [Verification](reports/verification.md) · [Autonomy](reports/AUTONOMY_REPORT.md) · [Evidence and commands](results/README.md) |
+| 2 | CUDA Graph PDL port comparison and FP32 subnormal behavior across PTX source versions | [Technical report](reports/cycle2/TECHNICAL_REPORT.md) · [PDL review](research/cycle2/pdl_review.md) · [Autonomy](reports/cycle2/AUTONOMY_REPORT.md) · [Evidence and commands](results/raw/cycle2/README.md) |
 
-## Files
-- `AGENTS.md` mandatory project policy and workflow
-- `.agents/skills/` seven reusable workflows
-- `.codex/agents/` six specialist definitions
-- `.codex/config.toml` project-local defaults
-- `prompts/` four stage prompts
-- `state/` checkpoint and intervention log templates
-- `research/` literature, hypotheses, and experiment records
-- `experiments/`, `results/`, `reports/` future work
+## Reproduce the archive analysis
 
-Official documentation: https://learn.chatgpt.com/docs/build-skills ; https://learn.chatgpt.com/docs/agent-configuration/subagents ; https://learn.chatgpt.com/docs/agent-approvals-security ; https://learn.chatgpt.com/docs/long-running-work
+With Python 3.12, run these commands from the repository root. They use the saved data without loading CUDA.
+
+```powershell
+python -I -B experiments/cycle2/verify_archive.py
+python -I -B experiments/sparse_mma_review/check_layout.py
+python -I -B experiments/sparse_mma_review/check_raw.py
+```
+
+The evidence indexes contain additional analysis and hardware reproduction commands. GPU runs require the policy and live supervision specified in [AGENTS.md](AGENTS.md) and the [watchdog procedure](experiments/watchdog/README.md). The four [stage prompts](prompts/) and the [readiness report](reports/setup.md) document the original workflow.
+
+The [Cycle 1 manifest](results/MANIFEST.sha256) and [Cycle 2 manifest](results/cycle2-MANIFEST.sha256) record hashes of the original working-tree files. Git stores some of those text files with normalized line endings. The publication assessment retains the original manifests and raw data. Use `00b245c` to inspect the historical copies of the updated review and state files.
