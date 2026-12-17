@@ -1,0 +1,55 @@
+# CUDA Graph dependency ports and FP32 bulk reduction on RTX 5060 Laptop
+
+**Cycle 2 technical report · December 2026**
+
+The launch-order edge without an explicit producer trigger shortened the measured device window of the short two-wave CUDA Graph by **9.01–9.91%** versus ordinary programmatic launch with a trigger, and **25.74–26.61%** versus ordinary programmatic launch without one. The frozen criterion passed in all four fresh processes. One prespecified new shape cleared both timing margins, with five of six wins per baseline. The result is shape-dependent and applies to a window measured with in-kernel device markers.
+
+The unqualified FP32 asynchronous bulk reduction on the same GPU and driver preserved subnormal operands and results under PTX **8.7, 9.3 and 9.4**. Distinct inputs and reversed loading order reproduced it. Plain scalar global reduction flushed subnormals, and explicit `.noftz` preserved them. These measurements establish source compatibility behavior for the installed JIT.
+
+## S2. CUDA Graph dependency ports
+
+The consumer runs a bounded independent prefix, waits with `griddepcontrol.wait`, then reads an exact producer signature. One two-node graph per condition crosses full completion, ordinary programmatic, and launch-order ports with an explicit producer `griddepcontrol.launch_dependents` present or absent. Every upstream CTA finishes independently of the consumer. CUDA readback verifies the configured edge and a CPU oracle verifies the exact recurrence for every CTA. The primary metric is the elapsed device-marker ticks from earliest producer start to final consumer completion. CTA records also permit reconstruction of consumer start, producer span and overlap. [Protocol](../../experiments/cycle2/pdl/PROTOCOL.md) · [Frozen criteria](../../research/cycle2/PDL_CONFIRMATION.md)
+
+The theoretical standalone residency was three producer CTAs per SM, 78 CTAs across the observed 26 SMs. The primary launch used 156 producer CTAs and 13 consumer CTAs. Each producer completed 64 prefix and 256 tail steps of a seeded integer recurrence. Each consumer completed 512 independent steps before waiting. Four fresh processes used the same shape and binaries with separate order seeds. Each provided six paired randomized rounds, with warmups excluded by design. The table shows medians of within-round paired savings.
+
+| Seed | Versus explicit trigger | Versus no trigger | Minimum overlap |
+| ---: | ---: | ---: | ---: |
+| 362601 | 336 ticks / 9.50% | 1152 ticks / 26.47% | 800 ticks |
+| 362602 | 592 ticks / 9.73% | 2048 ticks / 26.61% | 768 ticks |
+| 362603 | 320 ticks / 9.01% | 1120 ticks / 25.74% | 768 ticks |
+| 362604 | 352 ticks / 9.91% | 1152 ticks / 26.47% | 800 ticks |
+
+The jointly required thresholds were more than 5% and 64 ticks versus each baseline in every process. The measured marker lattice was 32 ticks. All four cleared the thresholds, the spare-long overlap control was positive, and full-completion controls showed no overlap. Launch-order/no-trigger won 23 of 24 short rounds versus the triggered baseline and 22 of 24 versus the no-trigger baseline. Rounds are nested within process and share the device and driver. The process medians and their ranges describe repeatability on this setup. The design provides no population interval for other GPUs or workloads. [Raw evidence](../../results/raw/cycle2/README.md) · [Derived paired results](../../results/derived/cycle2/pdl-assessment.json)
+
+The separate held-out shape used 117 producer CTAs and 13 consumer CTAs, with 96/320 producer and 768 consumer steps. It changes occupancy relative to a theoretical producer wave and changes the prefix-to-tail ratio. The median savings were **400 ticks / 8.77%** versus explicit trigger and **1360 ticks / 24.64%** versus no trigger. Both comparisons had five wins in six rounds. The earliest consumer marker was ahead of the triggered baseline in five rounds, with median advance 416 ticks and one reversal of 608 ticks. That reversal included a 1728-tick longer launch-order producer span. The numeric margins cleared. The original admission condition used qualitative wording, so the count and exception are reported explicitly. The result supports limited transfer to this one additional shape and process. [Holdout protocol](../../experiments/cycle2/pdl/HOLDOUT.md) · [Holdout trace](../../results/raw/cycle2/pdl-holdout-01.json)
+
+### Explanation and limitations
+
+In the short shape, the launch-order/no-trigger arm advanced median paired earliest consumer starts by 320–592 ticks relative to the triggered baseline. Triggering under the full-completion control changed median paired producer spans by −64 to −32 ticks. The pilot's triggered and untriggered launch-order arms reached similar early markers. These checks support the documented eligibility difference moving consumer work onto the producer's tail. They give no evidence that removing an explicit trigger eliminated a positive dispatch penalty. The marker records contain software execution points, with timing potentially affected by scheduling, memory and clock variation.
+
+The launch-order arm was **2.23–2.44% slower** than the triggered baseline in the spare-long shape across the four fresh processes. In that shape both overlapped and the longer producer dominated much of the span. The two-wave-long effects versus the same baseline ranged from **−46.83% to +13.67%**. For the primary shape, the median paired host launch-plus-synchronization savings against the triggered baseline ranged from −4.85 to +2.90 μs. The evidence supports a device window improvement in the short synthetic schedule. Application performance and portability across devices or driver versions remain open. [Paired analysis](../../results/derived/cycle2/pdl-assessment.json) · [Independent audit](../../research/cycle2/pdl_review.md)
+
+### Novelty
+
+NVIDIA documents both early graph ports, their eligibility rules and opportunistic overlap. PyTorch Inductor already reports explicit-trigger regressions on GB200 and H100 and proposes alternative triggering strategies. Qiang et al. study occupancy and overlap as confounders in H100 scheduling. The OpenTallas RTX PRO 6000 notes measure empty dependency paths. The distinct observation here is a matched, randomized comparison of the two documented ports under the same recurrence and resource geometry, with preserved exact results, earlier consumer markers, a replicated improvement and a practical boundary at other shapes. Indexed searches did not locate that matched result. It supports a scoped performance note and a reusable experiment. [CUDA PDL guide](https://docs.nvidia.com/cuda/cuda-programming-guide/04-special-topics/programmatic-dependent-launch.html) · [PyTorch #203751](https://github.com/pytorch/pytorch/issues/203751) · [Qiang et al.](https://arxiv.org/abs/2611.00495) · [Prior-art and novelty audit](../../research/cycle2/novelty.md)
+
+## D2. FP32 asynchronous bulk reduction
+
+The standalone modules use the same `sm_120` target and byte-identical bodies except for the PTX language version directive. A separate 9.4 module repeats the default operation to test compilation context. It also includes explicit `.noftz`, scalar ALU and scalar global `red` controls. A one-thread CTA stages up to 64 bytes of input, publishes the shared-memory writes to the async proxy, and commits and fully waits for one bulk update. Aligned buffers, sentinels, immutable source checks and exact rounding oracles constrain alternative data-flow explanations. Sixteen pilot and 16 distinct confirmation pairs each separate the eight combinations of source flushing, destination flushing and result flushing. The confirmation reverses version load order. [Protocol](../../experiments/cycle2/reduction_semantics/PROTOCOL.md) · [Confirmation decision](../../research/cycle2/D2_CONFIRMATION.md)
+
+| Instruction or control | Pilot and confirmation |
+| --- | --- |
+| Bare bulk FP32 add, PTX 8.7 / 9.3 / 9.4 | All match gradual underflow |
+| Bare bulk in 9.4 control module and explicit bulk `.noftz` | Both match gradual underflow |
+| Plain ALU add and scalar global `red.add.noftz.f32` | Both match gradual underflow |
+| ALU `.ftz` and plain global `red.add.f32` | Both match operand and result flushing |
+
+Opposing normal held-out inputs generate exactly representable `0x00000831` and `0x80000831` in the signed positive and negative tests for all bulk forms. Plain scalar global reduction produces `0x00000000` and `0x80000000`. The separate source-only and destination-only subnormal cases both give a normal result of `0x00db2110` with bulk, versus `0x00980005` with plain scalar global reduction. Result flushing alone could not produce those differences. [Pilot words](../../results/raw/cycle2/d2-pilot.json) · [Confirmation words](../../results/raw/cycle2/d2-confirm.json) · [Independent exact oracle](../../results/derived/cycle2/d2-assessment.json)
+
+PTX 9.3 describes the then-current bulk FP32 implementation as flushing subnormals. PTX 9.4 specifies gradual underflow as the default and adds the explicit spelling. The 9.4 behavior itself is documented. The empirical contribution is that legacy-version source adopts the same preservation profile when re-JITed here. The archived implementation wording does not establish a version-locked compatibility guarantee. Prior public bulk application and correctness tests located by the review use ordinary finite or small integer-valued inputs. Older drivers and binaries, other GPUs, tensor-descriptor operations and exact machine-code lowering remain untested. [PTX 9.3](https://docs.nvidia.com/cuda/archive/13.3.0/parallel-thread-execution/index.html#data-movement-and-conversion-instructions-cp-reduce-async-bulk) · [PTX 9.4](https://docs.nvidia.com/cuda/archive/13.4.2/parallel-thread-execution/index.html#data-movement-and-conversion-instructions-cp-reduce-async-bulk) · [Prior-art audit](../../research/cycle2/novelty.md)
+
+## Environment and scope
+
+The platform was Windows build 26320, Python 3.12.7, RTX 5060 Laptop CC 12.0 and driver 617.71 with CUDA Driver API 13.4. Ten guarded CUDA jobs completed. Whole-watchdog elapsed times were 3.094–3.781 seconds per job, including preflight and cleanup, with GPU temperature sampled at 40–47 °C. Two device-only preflights matched the CUDA and DXGI adapter without launching compute kernels. The workloads ran at stock settings with the original watchdog, concurrent adapter-reset observation, AC and thermal checks. CPU thermometry was unavailable. GPU jobs were serial. [Archive and reproduction commands](../../results/raw/cycle2/README.md) · [Autonomy record](AUTONOMY_REPORT.md)
+
+The established contributions are the scoped graph-port measurement and the current-driver compatibility result. The tested data do not establish architectural uniqueness or a publishable new physical mechanism. A counterexample at another platform or a matched real kernel pipeline would address the remaining scope more directly than more repetitions of these inputs. The cycle stops with the qualified observations and negative conditions preserved.

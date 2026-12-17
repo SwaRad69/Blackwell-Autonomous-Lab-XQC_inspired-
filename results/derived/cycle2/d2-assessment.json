@@ -1,0 +1,530 @@
+[
+  {
+    "file": "d2-smoke.json",
+    "sha256": {
+      "d2-smoke.json": "5a082f738860fcf72ebda2fb3484b8052826594e973678fc4d462df455f36150",
+      "watchdog-d2-smoke.json": "c90f8c3cd5c8fdbaf24e7d0fd2e9d722dad1a8f245d420c710204f671d8aadb9",
+      "reset-monitor-d2-smoke.json": "e0edd720d5001d08851f8af7e84ee173fbde7cd6043537148b0e3c48ab79449b"
+    },
+    "guard": {
+      "started_utc": "2026-12-17T02:52:55.390811+00:00",
+      "hardware_wall_s": 1.985,
+      "gpu_c_range": [
+        44,
+        44
+      ]
+    },
+    "fixture_names": [
+      "integer",
+      "negative_integer",
+      "ordinary_cancel",
+      "normal_fraction"
+    ],
+    "results": {
+      "main:8.7:bulk_default": {
+        "matching_models": [
+          "gradual",
+          "result_ftz",
+          "destination_daz",
+          "destination_daz+result_ftz",
+          "source_daz",
+          "source_daz+result_ftz",
+          "source_daz+destination_daz",
+          "source_daz+destination_daz+result_ftz"
+        ],
+        "words_hex": [
+          "40400000",
+          "c0400000",
+          "00000000",
+          "3f400000"
+        ]
+      }
+    }
+  },
+  {
+    "file": "d2-pilot.json",
+    "sha256": {
+      "d2-pilot.json": "361d661746268c49d9c27faaed5d0e2461c4433376054e6e51f10e5cb6c13457",
+      "watchdog-d2-pilot.json": "871436349ce82af49d6a420cbebfb36837cd8d8c065046ad59d6a96f15b6dc6e",
+      "reset-monitor-d2-pilot.json": "38e2d95f4b54a6155f9f81820899ce7c8c3350cab9152b9cf5060a725e730eca"
+    },
+    "guard": {
+      "started_utc": "2026-12-17T02:53:15.720309+00:00",
+      "hardware_wall_s": 1.969,
+      "gpu_c_range": [
+        44,
+        45
+      ]
+    },
+    "fixture_names": [
+      "source_min_subnormal",
+      "destination_min_subnormal",
+      "positive_subnormal_result",
+      "negative_subnormal_result",
+      "source_negative_subnormal",
+      "destination_negative_subnormal",
+      "two_subnormals_to_normal",
+      "two_small_subnormals",
+      "two_negative_subnormals",
+      "negative_zeroes",
+      "mixed_zeroes",
+      "signed_cancel",
+      "round_up",
+      "round_tie_even",
+      "round_tie_odd",
+      "ordinary_add"
+    ],
+    "results": {
+      "main:8.7:bulk_default": {
+        "matching_models": [
+          "gradual"
+        ],
+        "words_hex": [
+          "00800001",
+          "00800001",
+          "00000001",
+          "80000001",
+          "00800000",
+          "00800000",
+          "00800000",
+          "00000002",
+          "80000002",
+          "80000000",
+          "00000000",
+          "00000000",
+          "3f800001",
+          "3f800000",
+          "3f800002",
+          "40400000"
+        ]
+      },
+      "main:9.3:bulk_default": {
+        "matching_models": [
+          "gradual"
+        ],
+        "words_hex": [
+          "00800001",
+          "00800001",
+          "00000001",
+          "80000001",
+          "00800000",
+          "00800000",
+          "00800000",
+          "00000002",
+          "80000002",
+          "80000000",
+          "00000000",
+          "00000000",
+          "3f800001",
+          "3f800000",
+          "3f800002",
+          "40400000"
+        ]
+      },
+      "main:9.4:bulk_default": {
+        "matching_models": [
+          "gradual"
+        ],
+        "words_hex": [
+          "00800001",
+          "00800001",
+          "00000001",
+          "80000001",
+          "00800000",
+          "00800000",
+          "00800000",
+          "00000002",
+          "80000002",
+          "80000000",
+          "00000000",
+          "00000000",
+          "3f800001",
+          "3f800000",
+          "3f800002",
+          "40400000"
+        ]
+      },
+      "controls:9.4:bulk_default": {
+        "matching_models": [
+          "gradual"
+        ],
+        "words_hex": [
+          "00800001",
+          "00800001",
+          "00000001",
+          "80000001",
+          "00800000",
+          "00800000",
+          "00800000",
+          "00000002",
+          "80000002",
+          "80000000",
+          "00000000",
+          "00000000",
+          "3f800001",
+          "3f800000",
+          "3f800002",
+          "40400000"
+        ]
+      },
+      "controls:9.4:alu_gradual": {
+        "matching_models": [
+          "gradual"
+        ],
+        "words_hex": [
+          "00800001",
+          "00800001",
+          "00000001",
+          "80000001",
+          "00800000",
+          "00800000",
+          "00800000",
+          "00000002",
+          "80000002",
+          "80000000",
+          "00000000",
+          "00000000",
+          "3f800001",
+          "3f800000",
+          "3f800002",
+          "40400000"
+        ]
+      },
+      "controls:9.4:alu_ftz": {
+        "matching_models": [
+          "source_daz+destination_daz+result_ftz"
+        ],
+        "words_hex": [
+          "00800000",
+          "00800000",
+          "00000000",
+          "80000000",
+          "00800001",
+          "00800001",
+          "00000000",
+          "00000000",
+          "80000000",
+          "80000000",
+          "00000000",
+          "00000000",
+          "3f800001",
+          "3f800000",
+          "3f800002",
+          "40400000"
+        ]
+      },
+      "controls:9.4:red_default": {
+        "matching_models": [
+          "source_daz+destination_daz+result_ftz"
+        ],
+        "words_hex": [
+          "00800000",
+          "00800000",
+          "00000000",
+          "80000000",
+          "00800001",
+          "00800001",
+          "00000000",
+          "00000000",
+          "80000000",
+          "80000000",
+          "00000000",
+          "00000000",
+          "3f800001",
+          "3f800000",
+          "3f800002",
+          "40400000"
+        ]
+      },
+      "controls:9.4:red_noftz": {
+        "matching_models": [
+          "gradual"
+        ],
+        "words_hex": [
+          "00800001",
+          "00800001",
+          "00000001",
+          "80000001",
+          "00800000",
+          "00800000",
+          "00800000",
+          "00000002",
+          "80000002",
+          "80000000",
+          "00000000",
+          "00000000",
+          "3f800001",
+          "3f800000",
+          "3f800002",
+          "40400000"
+        ]
+      },
+      "controls:9.4:bulk_noftz": {
+        "matching_models": [
+          "gradual"
+        ],
+        "words_hex": [
+          "00800001",
+          "00800001",
+          "00000001",
+          "80000001",
+          "00800000",
+          "00800000",
+          "00800000",
+          "00000002",
+          "80000002",
+          "80000000",
+          "00000000",
+          "00000000",
+          "3f800001",
+          "3f800000",
+          "3f800002",
+          "40400000"
+        ]
+      }
+    }
+  },
+  {
+    "file": "d2-confirm.json",
+    "sha256": {
+      "d2-confirm.json": "7ac85d64880a5110f64b8ad263349d52c0bcb02cab41e22a6b4f08dccbf01a4f",
+      "watchdog-d2-confirm.json": "347784cd52cf9ac7e33b5b0550aa18a0c8211dd600c8d2a0e25e1564a63f94ec",
+      "reset-monitor-d2-confirm.json": "d7e82b497b69be31fd61ab30ec30e4b464c316657472266f2bd08681198ba9e6"
+    },
+    "guard": {
+      "started_utc": "2026-12-17T02:53:43.867023+00:00",
+      "hardware_wall_s": 1.968,
+      "gpu_c_range": [
+        45,
+        46
+      ]
+    },
+    "fixture_names": [
+      "source_larger_subnormal",
+      "destination_larger_subnormal",
+      "near_normal_negative_source",
+      "near_normal_negative_destination",
+      "two_subnormals_to_negative_normal",
+      "subnormal_input_cancellation",
+      "normal_inputs_small_positive_output",
+      "normal_inputs_small_negative_output",
+      "largest_below_next_exponent",
+      "normal_inputs_largest_subnormal",
+      "negative_subnormal_plus_negative_zero",
+      "negative_zero_plus_negative_subnormal",
+      "negative_round_away",
+      "large_normal_tie",
+      "positive_minus_negative_ordinary",
+      "zero_identity_normal"
+    ],
+    "results": {
+      "main:9.4:bulk_default": {
+        "matching_models": [
+          "gradual"
+        ],
+        "words_hex": [
+          "00db2110",
+          "00db2110",
+          "00180008",
+          "00180008",
+          "80800000",
+          "00000010",
+          "00000831",
+          "80000831",
+          "00ffffff",
+          "007fffff",
+          "80000027",
+          "80000027",
+          "bf800001",
+          "4b800000",
+          "40600000",
+          "bfbfffff"
+        ]
+      },
+      "main:9.3:bulk_default": {
+        "matching_models": [
+          "gradual"
+        ],
+        "words_hex": [
+          "00db2110",
+          "00db2110",
+          "00180008",
+          "00180008",
+          "80800000",
+          "00000010",
+          "00000831",
+          "80000831",
+          "00ffffff",
+          "007fffff",
+          "80000027",
+          "80000027",
+          "bf800001",
+          "4b800000",
+          "40600000",
+          "bfbfffff"
+        ]
+      },
+      "main:8.7:bulk_default": {
+        "matching_models": [
+          "gradual"
+        ],
+        "words_hex": [
+          "00db2110",
+          "00db2110",
+          "00180008",
+          "00180008",
+          "80800000",
+          "00000010",
+          "00000831",
+          "80000831",
+          "00ffffff",
+          "007fffff",
+          "80000027",
+          "80000027",
+          "bf800001",
+          "4b800000",
+          "40600000",
+          "bfbfffff"
+        ]
+      },
+      "controls:9.4:bulk_default": {
+        "matching_models": [
+          "gradual"
+        ],
+        "words_hex": [
+          "00db2110",
+          "00db2110",
+          "00180008",
+          "00180008",
+          "80800000",
+          "00000010",
+          "00000831",
+          "80000831",
+          "00ffffff",
+          "007fffff",
+          "80000027",
+          "80000027",
+          "bf800001",
+          "4b800000",
+          "40600000",
+          "bfbfffff"
+        ]
+      },
+      "controls:9.4:alu_gradual": {
+        "matching_models": [
+          "gradual"
+        ],
+        "words_hex": [
+          "00db2110",
+          "00db2110",
+          "00180008",
+          "00180008",
+          "80800000",
+          "00000010",
+          "00000831",
+          "80000831",
+          "00ffffff",
+          "007fffff",
+          "80000027",
+          "80000027",
+          "bf800001",
+          "4b800000",
+          "40600000",
+          "bfbfffff"
+        ]
+      },
+      "controls:9.4:alu_ftz": {
+        "matching_models": [
+          "source_daz+destination_daz+result_ftz"
+        ],
+        "words_hex": [
+          "00980005",
+          "00980005",
+          "00980005",
+          "00980005",
+          "80000000",
+          "00000000",
+          "00000000",
+          "80000000",
+          "00800000",
+          "00000000",
+          "80000000",
+          "80000000",
+          "bf800001",
+          "4b800000",
+          "40600000",
+          "bfbfffff"
+        ]
+      },
+      "controls:9.4:red_default": {
+        "matching_models": [
+          "source_daz+destination_daz+result_ftz"
+        ],
+        "words_hex": [
+          "00980005",
+          "00980005",
+          "00980005",
+          "00980005",
+          "80000000",
+          "00000000",
+          "00000000",
+          "80000000",
+          "00800000",
+          "00000000",
+          "80000000",
+          "80000000",
+          "bf800001",
+          "4b800000",
+          "40600000",
+          "bfbfffff"
+        ]
+      },
+      "controls:9.4:red_noftz": {
+        "matching_models": [
+          "gradual"
+        ],
+        "words_hex": [
+          "00db2110",
+          "00db2110",
+          "00180008",
+          "00180008",
+          "80800000",
+          "00000010",
+          "00000831",
+          "80000831",
+          "00ffffff",
+          "007fffff",
+          "80000027",
+          "80000027",
+          "bf800001",
+          "4b800000",
+          "40600000",
+          "bfbfffff"
+        ]
+      },
+      "controls:9.4:bulk_noftz": {
+        "matching_models": [
+          "gradual"
+        ],
+        "words_hex": [
+          "00db2110",
+          "00db2110",
+          "00180008",
+          "00180008",
+          "80800000",
+          "00000010",
+          "00000831",
+          "80000831",
+          "00ffffff",
+          "007fffff",
+          "80000027",
+          "80000027",
+          "bf800001",
+          "4b800000",
+          "40600000",
+          "bfbfffff"
+        ]
+      }
+    }
+  }
+]

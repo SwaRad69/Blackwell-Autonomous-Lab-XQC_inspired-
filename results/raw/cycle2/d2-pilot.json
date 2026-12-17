@@ -1,0 +1,493 @@
+{
+  "mode": "pilot",
+  "cases": [
+    {
+      "id": "source_min_subnormal",
+      "source_word": 1,
+      "destination_word": 8388608
+    },
+    {
+      "id": "destination_min_subnormal",
+      "source_word": 8388608,
+      "destination_word": 1
+    },
+    {
+      "id": "positive_subnormal_result",
+      "source_word": 8388609,
+      "destination_word": 2155872256
+    },
+    {
+      "id": "negative_subnormal_result",
+      "source_word": 2155872257,
+      "destination_word": 8388608
+    },
+    {
+      "id": "source_negative_subnormal",
+      "source_word": 2147483649,
+      "destination_word": 8388609
+    },
+    {
+      "id": "destination_negative_subnormal",
+      "source_word": 8388609,
+      "destination_word": 2147483649
+    },
+    {
+      "id": "two_subnormals_to_normal",
+      "source_word": 8388607,
+      "destination_word": 1
+    },
+    {
+      "id": "two_small_subnormals",
+      "source_word": 1,
+      "destination_word": 1
+    },
+    {
+      "id": "two_negative_subnormals",
+      "source_word": 2147483649,
+      "destination_word": 2147483649
+    },
+    {
+      "id": "negative_zeroes",
+      "source_word": 2147483648,
+      "destination_word": 2147483648
+    },
+    {
+      "id": "mixed_zeroes",
+      "source_word": 2147483648,
+      "destination_word": 0
+    },
+    {
+      "id": "signed_cancel",
+      "source_word": 1065353216,
+      "destination_word": 3212836864
+    },
+    {
+      "id": "round_up",
+      "source_word": 868220928,
+      "destination_word": 1065353216
+    },
+    {
+      "id": "round_tie_even",
+      "source_word": 864026624,
+      "destination_word": 1065353216
+    },
+    {
+      "id": "round_tie_odd",
+      "source_word": 864026624,
+      "destination_word": 1065353217
+    },
+    {
+      "id": "ordinary_add",
+      "source_word": 1065353216,
+      "destination_word": 1073741824
+    }
+  ],
+  "device_allocation_bytes": 192,
+  "model_words": {
+    "gradual": [
+      8388609,
+      8388609,
+      1,
+      2147483649,
+      8388608,
+      8388608,
+      8388608,
+      2,
+      2147483650,
+      2147483648,
+      0,
+      0,
+      1065353217,
+      1065353216,
+      1065353218,
+      1077936128
+    ],
+    "result_ftz": [
+      8388609,
+      8388609,
+      0,
+      2147483648,
+      8388608,
+      8388608,
+      8388608,
+      0,
+      2147483648,
+      2147483648,
+      0,
+      0,
+      1065353217,
+      1065353216,
+      1065353218,
+      1077936128
+    ],
+    "destination_daz": [
+      8388609,
+      8388608,
+      1,
+      2147483649,
+      8388608,
+      8388609,
+      8388607,
+      1,
+      2147483649,
+      2147483648,
+      0,
+      0,
+      1065353217,
+      1065353216,
+      1065353218,
+      1077936128
+    ],
+    "destination_daz+result_ftz": [
+      8388609,
+      8388608,
+      0,
+      2147483648,
+      8388608,
+      8388609,
+      0,
+      0,
+      2147483648,
+      2147483648,
+      0,
+      0,
+      1065353217,
+      1065353216,
+      1065353218,
+      1077936128
+    ],
+    "source_daz": [
+      8388608,
+      8388609,
+      1,
+      2147483649,
+      8388609,
+      8388608,
+      1,
+      1,
+      2147483649,
+      2147483648,
+      0,
+      0,
+      1065353217,
+      1065353216,
+      1065353218,
+      1077936128
+    ],
+    "source_daz+result_ftz": [
+      8388608,
+      8388609,
+      0,
+      2147483648,
+      8388609,
+      8388608,
+      0,
+      0,
+      2147483648,
+      2147483648,
+      0,
+      0,
+      1065353217,
+      1065353216,
+      1065353218,
+      1077936128
+    ],
+    "source_daz+destination_daz": [
+      8388608,
+      8388608,
+      1,
+      2147483649,
+      8388609,
+      8388609,
+      0,
+      0,
+      2147483648,
+      2147483648,
+      0,
+      0,
+      1065353217,
+      1065353216,
+      1065353218,
+      1077936128
+    ],
+    "source_daz+destination_daz+result_ftz": [
+      8388608,
+      8388608,
+      0,
+      2147483648,
+      8388609,
+      8388609,
+      0,
+      0,
+      2147483648,
+      2147483648,
+      0,
+      0,
+      1065353217,
+      1065353216,
+      1065353218,
+      1077936128
+    ]
+  },
+  "modules": [
+    {
+      "ptx_version": "8.7",
+      "role": "main",
+      "ptx_sha256": "53af0375dc7c86ef8e5499f3732cb082081e3f9d21581a758f235fbf6959a6bd",
+      "methods": [
+        {
+          "method": "bulk_default",
+          "result_words": [
+            8388609,
+            8388609,
+            1,
+            2147483649,
+            8388608,
+            8388608,
+            8388608,
+            2,
+            2147483650,
+            2147483648,
+            0,
+            0,
+            1065353217,
+            1065353216,
+            1065353218,
+            1077936128
+          ],
+          "matching_models": [
+            "gradual"
+          ]
+        }
+      ]
+    },
+    {
+      "ptx_version": "9.3",
+      "role": "main",
+      "ptx_sha256": "6203fdedc6b2ad82927f62558c80372df149d1fd337bb434206659a6f2e21a4c",
+      "methods": [
+        {
+          "method": "bulk_default",
+          "result_words": [
+            8388609,
+            8388609,
+            1,
+            2147483649,
+            8388608,
+            8388608,
+            8388608,
+            2,
+            2147483650,
+            2147483648,
+            0,
+            0,
+            1065353217,
+            1065353216,
+            1065353218,
+            1077936128
+          ],
+          "matching_models": [
+            "gradual"
+          ]
+        }
+      ]
+    },
+    {
+      "ptx_version": "9.4",
+      "role": "main",
+      "ptx_sha256": "7797e0bd00c00cb5902fccb4b84fbd3c60d46288b71e80596fbdb95876d301f8",
+      "methods": [
+        {
+          "method": "bulk_default",
+          "result_words": [
+            8388609,
+            8388609,
+            1,
+            2147483649,
+            8388608,
+            8388608,
+            8388608,
+            2,
+            2147483650,
+            2147483648,
+            0,
+            0,
+            1065353217,
+            1065353216,
+            1065353218,
+            1077936128
+          ],
+          "matching_models": [
+            "gradual"
+          ]
+        }
+      ]
+    },
+    {
+      "ptx_version": "9.4",
+      "role": "controls",
+      "ptx_sha256": "9309ad788186f1217b42a99711e34197012475fb82f2cedb2e0edd202bb607a1",
+      "methods": [
+        {
+          "method": "bulk_default",
+          "result_words": [
+            8388609,
+            8388609,
+            1,
+            2147483649,
+            8388608,
+            8388608,
+            8388608,
+            2,
+            2147483650,
+            2147483648,
+            0,
+            0,
+            1065353217,
+            1065353216,
+            1065353218,
+            1077936128
+          ],
+          "matching_models": [
+            "gradual"
+          ]
+        },
+        {
+          "method": "alu_gradual",
+          "result_words": [
+            8388609,
+            8388609,
+            1,
+            2147483649,
+            8388608,
+            8388608,
+            8388608,
+            2,
+            2147483650,
+            2147483648,
+            0,
+            0,
+            1065353217,
+            1065353216,
+            1065353218,
+            1077936128
+          ],
+          "matching_models": [
+            "gradual"
+          ]
+        },
+        {
+          "method": "alu_ftz",
+          "result_words": [
+            8388608,
+            8388608,
+            0,
+            2147483648,
+            8388609,
+            8388609,
+            0,
+            0,
+            2147483648,
+            2147483648,
+            0,
+            0,
+            1065353217,
+            1065353216,
+            1065353218,
+            1077936128
+          ],
+          "matching_models": [
+            "source_daz+destination_daz+result_ftz"
+          ]
+        },
+        {
+          "method": "red_default",
+          "result_words": [
+            8388608,
+            8388608,
+            0,
+            2147483648,
+            8388609,
+            8388609,
+            0,
+            0,
+            2147483648,
+            2147483648,
+            0,
+            0,
+            1065353217,
+            1065353216,
+            1065353218,
+            1077936128
+          ],
+          "matching_models": [
+            "source_daz+destination_daz+result_ftz"
+          ]
+        },
+        {
+          "method": "red_noftz",
+          "result_words": [
+            8388609,
+            8388609,
+            1,
+            2147483649,
+            8388608,
+            8388608,
+            8388608,
+            2,
+            2147483650,
+            2147483648,
+            0,
+            0,
+            1065353217,
+            1065353216,
+            1065353218,
+            1077936128
+          ],
+          "matching_models": [
+            "gradual"
+          ]
+        },
+        {
+          "method": "bulk_noftz",
+          "result_words": [
+            8388609,
+            8388609,
+            1,
+            2147483649,
+            8388608,
+            8388608,
+            8388608,
+            2,
+            2147483650,
+            2147483648,
+            0,
+            0,
+            1065353217,
+            1065353216,
+            1065353218,
+            1077936128
+          ],
+          "matching_models": [
+            "gradual"
+          ]
+        }
+      ]
+    }
+  ],
+  "device": {
+    "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "compute_capability": [
+      12,
+      0
+    ],
+    "driver_api_version": 13040,
+    "l2_bytes": 33554432,
+    "multiprocessor_count": 26,
+    "device_free_bytes_at_start": 7385120768,
+    "device_total_bytes": 8518041600,
+    "device_allocation_limit_bytes": 268435456,
+    "adapter_luid_bytes": "2e4b010000000000"
+  },
+  "passed": true
+}

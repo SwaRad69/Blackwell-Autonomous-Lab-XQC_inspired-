@@ -1,0 +1,119 @@
+{
+  "mode": "smoke",
+  "cases": [
+    {
+      "id": "integer",
+      "source_word": 1065353216,
+      "destination_word": 1073741824
+    },
+    {
+      "id": "negative_integer",
+      "source_word": 3229614080,
+      "destination_word": 1065353216
+    },
+    {
+      "id": "ordinary_cancel",
+      "source_word": 1065353216,
+      "destination_word": 3212836864
+    },
+    {
+      "id": "normal_fraction",
+      "source_word": 1048576000,
+      "destination_word": 1056964608
+    }
+  ],
+  "device_allocation_bytes": 96,
+  "model_words": {
+    "gradual": [
+      1077936128,
+      3225419776,
+      0,
+      1061158912
+    ],
+    "result_ftz": [
+      1077936128,
+      3225419776,
+      0,
+      1061158912
+    ],
+    "destination_daz": [
+      1077936128,
+      3225419776,
+      0,
+      1061158912
+    ],
+    "destination_daz+result_ftz": [
+      1077936128,
+      3225419776,
+      0,
+      1061158912
+    ],
+    "source_daz": [
+      1077936128,
+      3225419776,
+      0,
+      1061158912
+    ],
+    "source_daz+result_ftz": [
+      1077936128,
+      3225419776,
+      0,
+      1061158912
+    ],
+    "source_daz+destination_daz": [
+      1077936128,
+      3225419776,
+      0,
+      1061158912
+    ],
+    "source_daz+destination_daz+result_ftz": [
+      1077936128,
+      3225419776,
+      0,
+      1061158912
+    ]
+  },
+  "modules": [
+    {
+      "ptx_version": "8.7",
+      "role": "main",
+      "ptx_sha256": "4f0f57a7a79ff483acf0eb5913ce176c314c03b8b61507921b62b612d9acd7d5",
+      "methods": [
+        {
+          "method": "bulk_default",
+          "result_words": [
+            1077936128,
+            3225419776,
+            0,
+            1061158912
+          ],
+          "matching_models": [
+            "gradual",
+            "result_ftz",
+            "destination_daz",
+            "destination_daz+result_ftz",
+            "source_daz",
+            "source_daz+result_ftz",
+            "source_daz+destination_daz",
+            "source_daz+destination_daz+result_ftz"
+          ]
+        }
+      ]
+    }
+  ],
+  "device": {
+    "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "compute_capability": [
+      12,
+      0
+    ],
+    "driver_api_version": 13040,
+    "l2_bytes": 33554432,
+    "multiprocessor_count": 26,
+    "device_free_bytes_at_start": 7385120768,
+    "device_total_bytes": 8518041600,
+    "device_allocation_limit_bytes": 268435456,
+    "adapter_luid_bytes": "2e4b010000000000"
+  },
+  "passed": true
+}

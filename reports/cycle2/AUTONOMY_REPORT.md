@@ -1,0 +1,26 @@
+# Cycle 2 autonomy record
+
+The user directed a second discovery cycle, supplied the laptop and existing repository, and retained the first cycle's hardware and permission boundaries. The AI team recovered prior work, selected the candidates, designed and implemented the probes, operated the serialized queue, recomputed the evidence and wrote the reports. The user requested continuation after both usage interruptions and confirmed physical attendance for the morning hardware session and the afternoon holdout. The recorded user turns contain no choice of hypothesis, opcode, timing margin, seed, baseline or interpretation. [Interventions](../../state/cycle2/interventions.csv) · [Assignments](../../state/cycle2/TASKS.md)
+
+## Timeline and handoffs
+
+| Local time on 2026-12-17 | Observable milestone |
+| --- | --- |
+| About 01:30 | The coordinator opened discovery with five independent branches. Researchers reused the prior cycle's artifact audit and screened overlap across scheduling, data movement, graphics, compute and novelty. |
+| About 01:35 | Usage errors interrupted the agent turns. Scheduling, graphics and compute notes survived on disk. The other leads survived in agent messages. No CUDA workload had run. |
+| 08:18 onward | The user requested resume. Four existing specialists were reactivated. The coordinator chose D2 and kept PDL as the second branch. Both code paths passed CPU preparation. |
+| About 08:20–08:27 | Attended device preflight, D2 smoke and two cohorts, PDL smoke and pilot, and all four frozen fresh-process repetitions completed. The coordinator saved the freeze before replication. |
+| Before 14:00 | Another usage interruption stopped integration and the independent PDL audit. The optional holdout protocol and source, all frozen repeats, and both D2 cohorts survived. |
+| 14:00 onward | The user requested recovery of the completed confirmation. The existing novelty reviewer was reactivated. CPU analysis applied the unchanged thresholds. After refreshed attendance, one prespecified new PDL shape ran through a fresh guard. CPU-only independent checks and final packaging followed. |
+
+Five original specialists were launched. The data-movement scout proposed the PTX version contrast and implemented its fixtures and harness. The compute scout checked the ISA boundary, pruned generic atomic optimizations, and wrote an independent exact rational oracle. The scheduling scout researched the graph ports and implemented the timed harness and separate holdout, then challenged the producer-overhead hypothesis from raw timing. The novelty reviewer checked close counterexamples and independently decoded the PDL marker rows and D2 output words. The graphics and media scout researched texture handle diversity and tested its feasibility on paper. The coordinator integrated sources and artifacts, wrote the analysis and freezes, and launched every supervised workload. Specialist tasks reused existing threads after interruption. [Discovery record](../../research/cycle2/DECISIONS.md) · [Independent verification](../../research/cycle2/pdl_review.md)
+
+## Measured work and constraints
+
+- The raw record contains ten completed guarded CUDA processes and two separate successful device-only preflights. Those jobs include 19 single-thread D2 launches and 684 PDL graph launches including warmups. The cumulative watchdog elapsed time was 33.017 seconds across the CUDA processes. It measures supervised envelopes, including startup and cleanup. Token use, exact model and effort settings, billed cost, active labor and off-transcript activity were unavailable.
+- Both research confirmations ran on one stock laptop and reused the already validated watchdog and D3D11 monitor. The attendee supported physical display observation. The research depended on user-provided hardware, initial policy and authorization, environmental setup and human availability at the safety gate.
+- The primary technical pivot was from a possible version-gated bulk semantic change to a same-driver compatibility observation after both cohorts preserved subnormals. The PDL pivot was from a possible removed-trigger penalty to earlier consumer execution for short shapes. Sparse cancellation and the previous L2 replay were left intact. Atomics timing, descriptor reuse and texture hypotheses were deferred on feasibility, known overlap or limited marginal evidence.
+- Both usage interruptions are recorded. The second left the status page behind the raw data, so the coordinator verified the four completed runs against the saved seeds before taking any further action. No frozen confirmation or D2 experiment was rerun after recovery.
+- Git baseline `84f52c8` contains the first-cycle review and prior history. The normal discovery checkpoint failed because managed permissions denied creating `.git/index.lock`. New work is kept in cycle-specific paths and the authorized remote was verified. The cycle-two content manifest records the final recoverable package. [Cycle-two manifest](../../results/cycle2-MANIFEST.sha256)
+
+This is an auditable case of AI-led research with human supervision and resumption. It gives no comparative productivity estimate because the project collected no human-only baseline or complete usage telemetry.

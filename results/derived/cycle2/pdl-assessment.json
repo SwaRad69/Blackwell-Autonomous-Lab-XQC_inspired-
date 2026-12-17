@@ -1,0 +1,1915 @@
+{
+  "passes_frozen_short_shape_rule": true,
+  "runs": [
+    {
+      "run": "pdl-holdout-01.json",
+      "seed": 2300101,
+      "marker_lattice_ticks": 32,
+      "producer_blocks_per_sm": [
+        3,
+        3
+      ],
+      "shapes": {
+        "partial-second-wave-mixed-ratio": {
+          "shape": {
+            "name": "partial-second-wave-mixed-ratio",
+            "producers": 117,
+            "consumers": 13,
+            "first": 96,
+            "tail": 320,
+            "prefix": 768
+          },
+          "rounds": 6,
+          "minimum_primary_overlap_ticks": 1024,
+          "maximum_serial_overlap_ticks": -416,
+          "full_edge_trigger_minus_plain_producer_span_median_ticks": -64.0,
+          "explicit": {
+            "rounds": [
+              {
+                "ticks_saved": 416,
+                "percent_saved": 9.090909090909092,
+                "earliest_consumer_start_advance_ticks": 416,
+                "host_time_saved_ns": -2400
+              },
+              {
+                "ticks_saved": 384,
+                "percent_saved": 8.450704225352112,
+                "earliest_consumer_start_advance_ticks": 416,
+                "host_time_saved_ns": 25900
+              },
+              {
+                "ticks_saved": 896,
+                "percent_saved": 10.9375,
+                "earliest_consumer_start_advance_ticks": 768,
+                "host_time_saved_ns": 142400
+              },
+              {
+                "ticks_saved": 896,
+                "percent_saved": 10.687022900763358,
+                "earliest_consumer_start_advance_ticks": 800,
+                "host_time_saved_ns": 1000
+              },
+              {
+                "ticks_saved": -2112,
+                "percent_saved": -46.15384615384615,
+                "earliest_consumer_start_advance_ticks": -608,
+                "host_time_saved_ns": 78400
+              },
+              {
+                "ticks_saved": 384,
+                "percent_saved": 8.450704225352112,
+                "earliest_consumer_start_advance_ticks": 416,
+                "host_time_saved_ns": 4300
+              }
+            ],
+            "medians": {
+              "ticks_saved": 400.0,
+              "percent_saved": 8.770806658130603,
+              "earliest_consumer_start_advance_ticks": 416.0,
+              "host_time_saved_ns": 15100.0
+            }
+          },
+          "implicit": {
+            "rounds": [
+              {
+                "ticks_saved": 1376,
+                "percent_saved": 24.85549132947977,
+                "earliest_consumer_start_advance_ticks": 1376,
+                "host_time_saved_ns": 2600
+              },
+              {
+                "ticks_saved": 1344,
+                "percent_saved": 24.41860465116279,
+                "earliest_consumer_start_advance_ticks": 1344,
+                "host_time_saved_ns": 1100
+              },
+              {
+                "ticks_saved": 64,
+                "percent_saved": 0.8695652173913043,
+                "earliest_consumer_start_advance_ticks": 1088,
+                "host_time_saved_ns": -9500
+              },
+              {
+                "ticks_saved": -1952,
+                "percent_saved": -35.26011560693642,
+                "earliest_consumer_start_advance_ticks": 0,
+                "host_time_saved_ns": 5800
+              },
+              {
+                "ticks_saved": 3200,
+                "percent_saved": 32.362459546925564,
+                "earliest_consumer_start_advance_ticks": 2784,
+                "host_time_saved_ns": 38500
+              },
+              {
+                "ticks_saved": 1376,
+                "percent_saved": 24.85549132947977,
+                "earliest_consumer_start_advance_ticks": 1376,
+                "host_time_saved_ns": 29300
+              }
+            ],
+            "medians": {
+              "ticks_saved": 1360.0,
+              "percent_saved": 24.63704799032128,
+              "earliest_consumer_start_advance_ticks": 1360.0,
+              "host_time_saved_ns": 4200.0
+            }
+          }
+        }
+      },
+      "guard": {
+        "started_utc": "2026-12-17T08:32:45.886151+00:00",
+        "elapsed_s": 3.781,
+        "temperature_range_c": [
+          40,
+          41
+        ],
+        "digests": {
+          "pdl-holdout-01.json": "a57892f9f361f171d6788ec398b6de85df41a2b9f66dd2611f2f4e66e0418eb7",
+          "watchdog-pdl-holdout-01.json": "9abcb83854976cde74cb1c570e7a7d160877e088359ec614a36e3b73f20eaeeb",
+          "reset-monitor-pdl-holdout-01.json": "d7e82b497b69be31fd61ab30ec30e4b464c316657472266f2bd08681198ba9e6"
+        }
+      }
+    },
+    {
+      "run": "pdl-pilot.json",
+      "seed": 1205060,
+      "marker_lattice_ticks": 32,
+      "producer_blocks_per_sm": [
+        3,
+        3
+      ],
+      "shapes": {
+        "spare-long": {
+          "shape": {
+            "name": "spare-long",
+            "producers": 13,
+            "consumers": 13,
+            "first": 1536,
+            "tail": 4096,
+            "prefix": 2048
+          },
+          "rounds": 6,
+          "minimum_primary_overlap_ticks": 15456,
+          "maximum_serial_overlap_ticks": -416,
+          "full_edge_trigger_minus_plain_producer_span_median_ticks": -384.0,
+          "explicit": {
+            "rounds": [
+              {
+                "ticks_saved": -384,
+                "percent_saved": -2.4390243902439024,
+                "earliest_consumer_start_advance_ticks": 4384,
+                "host_time_saved_ns": 33000
+              },
+              {
+                "ticks_saved": -384,
+                "percent_saved": -2.4390243902439024,
+                "earliest_consumer_start_advance_ticks": 4576,
+                "host_time_saved_ns": -25800
+              },
+              {
+                "ticks_saved": -384,
+                "percent_saved": -2.4390243902439024,
+                "earliest_consumer_start_advance_ticks": 4544,
+                "host_time_saved_ns": 32600
+              },
+              {
+                "ticks_saved": -384,
+                "percent_saved": -2.4390243902439024,
+                "earliest_consumer_start_advance_ticks": 4576,
+                "host_time_saved_ns": 55700
+              },
+              {
+                "ticks_saved": -384,
+                "percent_saved": -2.4340770791075053,
+                "earliest_consumer_start_advance_ticks": 4512,
+                "host_time_saved_ns": -14500
+              },
+              {
+                "ticks_saved": -160,
+                "percent_saved": -1.002004008016032,
+                "earliest_consumer_start_advance_ticks": 4576,
+                "host_time_saved_ns": 8900
+              }
+            ],
+            "medians": {
+              "ticks_saved": -384.0,
+              "percent_saved": -2.4390243902439024,
+              "earliest_consumer_start_advance_ticks": 4560.0,
+              "host_time_saved_ns": 20750.0
+            }
+          },
+          "implicit": {
+            "rounds": [
+              {
+                "ticks_saved": 5920,
+                "percent_saved": 26.850507982583455,
+                "earliest_consumer_start_advance_ticks": 15776,
+                "host_time_saved_ns": 15200
+              },
+              {
+                "ticks_saved": 5888,
+                "percent_saved": 26.74418604651163,
+                "earliest_consumer_start_advance_ticks": 15904,
+                "host_time_saved_ns": -27000
+              },
+              {
+                "ticks_saved": 5920,
+                "percent_saved": 26.850507982583455,
+                "earliest_consumer_start_advance_ticks": 15904,
+                "host_time_saved_ns": 16300
+              },
+              {
+                "ticks_saved": 5888,
+                "percent_saved": 26.74418604651163,
+                "earliest_consumer_start_advance_ticks": 15904,
+                "host_time_saved_ns": -6500
+              },
+              {
+                "ticks_saved": 5856,
+                "percent_saved": 26.598837209302324,
+                "earliest_consumer_start_advance_ticks": 15872,
+                "host_time_saved_ns": -1800
+              },
+              {
+                "ticks_saved": 5952,
+                "percent_saved": 26.956521739130434,
+                "earliest_consumer_start_advance_ticks": 15904,
+                "host_time_saved_ns": 10600
+              }
+            ],
+            "medians": {
+              "ticks_saved": 5904.0,
+              "percent_saved": 26.79734701454754,
+              "earliest_consumer_start_advance_ticks": 15904.0,
+              "host_time_saved_ns": 4400.0
+            }
+          }
+        },
+        "two-wave-short": {
+          "shape": {
+            "name": "two-wave-short",
+            "producers": 156,
+            "consumers": 13,
+            "first": 64,
+            "tail": 256,
+            "prefix": 512
+          },
+          "rounds": 6,
+          "minimum_primary_overlap_ticks": 768,
+          "maximum_serial_overlap_ticks": -416,
+          "full_edge_trigger_minus_plain_producer_span_median_ticks": -48.0,
+          "explicit": {
+            "rounds": [
+              {
+                "ticks_saved": 3296,
+                "percent_saved": 50.73891625615764,
+                "earliest_consumer_start_advance_ticks": 1856,
+                "host_time_saved_ns": 8900
+              },
+              {
+                "ticks_saved": 320,
+                "percent_saved": 9.090909090909092,
+                "earliest_consumer_start_advance_ticks": 320,
+                "host_time_saved_ns": 800
+              },
+              {
+                "ticks_saved": 384,
+                "percent_saved": 10.714285714285714,
+                "earliest_consumer_start_advance_ticks": 352,
+                "host_time_saved_ns": 2700
+              },
+              {
+                "ticks_saved": 576,
+                "percent_saved": 9.090909090909092,
+                "earliest_consumer_start_advance_ticks": 576,
+                "host_time_saved_ns": 5000
+              },
+              {
+                "ticks_saved": 320,
+                "percent_saved": 9.090909090909092,
+                "earliest_consumer_start_advance_ticks": 288,
+                "host_time_saved_ns": -700
+              },
+              {
+                "ticks_saved": 288,
+                "percent_saved": 8.108108108108109,
+                "earliest_consumer_start_advance_ticks": 320,
+                "host_time_saved_ns": -18400
+              }
+            ],
+            "medians": {
+              "ticks_saved": 352.0,
+              "percent_saved": 9.090909090909092,
+              "earliest_consumer_start_advance_ticks": 336.0,
+              "host_time_saved_ns": 1750.0
+            }
+          },
+          "implicit": {
+            "rounds": [
+              {
+                "ticks_saved": 1120,
+                "percent_saved": 25.925925925925927,
+                "earliest_consumer_start_advance_ticks": 1152,
+                "host_time_saved_ns": -4200
+              },
+              {
+                "ticks_saved": 1152,
+                "percent_saved": 26.470588235294116,
+                "earliest_consumer_start_advance_ticks": 1120,
+                "host_time_saved_ns": -1400
+              },
+              {
+                "ticks_saved": 1152,
+                "percent_saved": 26.470588235294116,
+                "earliest_consumer_start_advance_ticks": 1120,
+                "host_time_saved_ns": -2500
+              },
+              {
+                "ticks_saved": -1408,
+                "percent_saved": -32.35294117647059,
+                "earliest_consumer_start_advance_ticks": -32,
+                "host_time_saved_ns": -5200
+              },
+              {
+                "ticks_saved": 1152,
+                "percent_saved": 26.470588235294116,
+                "earliest_consumer_start_advance_ticks": 1120,
+                "host_time_saved_ns": 3700
+              },
+              {
+                "ticks_saved": 1152,
+                "percent_saved": 26.08695652173913,
+                "earliest_consumer_start_advance_ticks": 1152,
+                "host_time_saved_ns": 244200
+              }
+            ],
+            "medians": {
+              "ticks_saved": 1152.0,
+              "percent_saved": 26.27877237851662,
+              "earliest_consumer_start_advance_ticks": 1120.0,
+              "host_time_saved_ns": -1950.0
+            }
+          }
+        },
+        "two-wave-long": {
+          "shape": {
+            "name": "two-wave-long",
+            "producers": 156,
+            "consumers": 13,
+            "first": 1536,
+            "tail": 4096,
+            "prefix": 2048
+          },
+          "rounds": 6,
+          "minimum_primary_overlap_ticks": 15424,
+          "maximum_serial_overlap_ticks": -448,
+          "full_edge_trigger_minus_plain_producer_span_median_ticks": -1840.0,
+          "explicit": {
+            "rounds": [
+              {
+                "ticks_saved": -736,
+                "percent_saved": -2.3565573770491803,
+                "earliest_consumer_start_advance_ticks": 4032,
+                "host_time_saved_ns": -41800
+              },
+              {
+                "ticks_saved": -22752,
+                "percent_saved": -72.84836065573771,
+                "earliest_consumer_start_advance_ticks": -9312,
+                "host_time_saved_ns": 22200
+              },
+              {
+                "ticks_saved": 15520,
+                "percent_saved": 32.681940700808624,
+                "earliest_consumer_start_advance_ticks": 14912,
+                "host_time_saved_ns": 19100
+              },
+              {
+                "ticks_saved": -4480,
+                "percent_saved": -8.690254500310367,
+                "earliest_consumer_start_advance_ticks": 6144,
+                "host_time_saved_ns": -5500
+              },
+              {
+                "ticks_saved": 17088,
+                "percent_saved": 34.833659491193735,
+                "earliest_consumer_start_advance_ticks": 18176,
+                "host_time_saved_ns": -41000
+              },
+              {
+                "ticks_saved": 16000,
+                "percent_saved": 33.266799733865604,
+                "earliest_consumer_start_advance_ticks": 17952,
+                "host_time_saved_ns": 21400
+              }
+            ],
+            "medians": {
+              "ticks_saved": 7392.0,
+              "percent_saved": 15.162691661879721,
+              "earliest_consumer_start_advance_ticks": 10528.0,
+              "host_time_saved_ns": 6800.0
+            }
+          },
+          "implicit": {
+            "rounds": [
+              {
+                "ticks_saved": 5920,
+                "percent_saved": 15.625,
+                "earliest_consumer_start_advance_ticks": 15776,
+                "host_time_saved_ns": -30900
+              },
+              {
+                "ticks_saved": -16064,
+                "percent_saved": -42.36286919831224,
+                "earliest_consumer_start_advance_ticks": 2464,
+                "host_time_saved_ns": -18100
+              },
+              {
+                "ticks_saved": 5952,
+                "percent_saved": 15.69620253164557,
+                "earliest_consumer_start_advance_ticks": 15808,
+                "host_time_saved_ns": -4300
+              },
+              {
+                "ticks_saved": 8640,
+                "percent_saved": 13.359722909450767,
+                "earliest_consumer_start_advance_ticks": 26944,
+                "host_time_saved_ns": 63500
+              },
+              {
+                "ticks_saved": 6144,
+                "percent_saved": 16.120906801007557,
+                "earliest_consumer_start_advance_ticks": 15872,
+                "host_time_saved_ns": -43400
+              },
+              {
+                "ticks_saved": 17056,
+                "percent_saved": 34.700520833333336,
+                "earliest_consumer_start_advance_ticks": 25888,
+                "host_time_saved_ns": 22900
+              }
+            ],
+            "medians": {
+              "ticks_saved": 6048.0,
+              "percent_saved": 15.660601265822784,
+              "earliest_consumer_start_advance_ticks": 15840.0,
+              "host_time_saved_ns": -11200.0
+            }
+          }
+        }
+      },
+      "guard": {
+        "started_utc": "2026-12-17T02:54:33.333706+00:00",
+        "elapsed_s": 3.14,
+        "temperature_range_c": [
+          46,
+          46
+        ],
+        "digests": {
+          "pdl-pilot.json": "8fb536f319ae9023d7e9bdb9dbb4b720cecdd318842a70647fa8bd533144eea3",
+          "watchdog-pdl-pilot.json": "fea8c2b3021eec65d8307874a119e647b6840786143774dd2d00e1e57096798d",
+          "reset-monitor-pdl-pilot.json": "560423fd4a8500502db913936e262668fa1b6e1125e74a90d326007d3713c57f"
+        }
+      }
+    },
+    {
+      "run": "pdl-repeat-01.json",
+      "seed": 362601,
+      "marker_lattice_ticks": 32,
+      "producer_blocks_per_sm": [
+        3,
+        3
+      ],
+      "shapes": {
+        "spare-long": {
+          "shape": {
+            "name": "spare-long",
+            "producers": 13,
+            "consumers": 13,
+            "first": 1536,
+            "tail": 4096,
+            "prefix": 2048
+          },
+          "rounds": 6,
+          "minimum_primary_overlap_ticks": 15424,
+          "maximum_serial_overlap_ticks": -448,
+          "full_edge_trigger_minus_plain_producer_span_median_ticks": -352.0,
+          "explicit": {
+            "rounds": [
+              {
+                "ticks_saved": -384,
+                "percent_saved": -2.4390243902439024,
+                "earliest_consumer_start_advance_ticks": 4416,
+                "host_time_saved_ns": 1000
+              },
+              {
+                "ticks_saved": -384,
+                "percent_saved": -2.4390243902439024,
+                "earliest_consumer_start_advance_ticks": 4544,
+                "host_time_saved_ns": -200
+              },
+              {
+                "ticks_saved": -384,
+                "percent_saved": -2.4340770791075053,
+                "earliest_consumer_start_advance_ticks": 4576,
+                "host_time_saved_ns": -1700
+              },
+              {
+                "ticks_saved": -384,
+                "percent_saved": -2.4390243902439024,
+                "earliest_consumer_start_advance_ticks": 4544,
+                "host_time_saved_ns": -4000
+              },
+              {
+                "ticks_saved": -384,
+                "percent_saved": -2.4390243902439024,
+                "earliest_consumer_start_advance_ticks": 4544,
+                "host_time_saved_ns": -39800
+              },
+              {
+                "ticks_saved": -352,
+                "percent_saved": -2.2357723577235773,
+                "earliest_consumer_start_advance_ticks": 4576,
+                "host_time_saved_ns": -3700
+              }
+            ],
+            "medians": {
+              "ticks_saved": -384.0,
+              "percent_saved": -2.4390243902439024,
+              "earliest_consumer_start_advance_ticks": 4544.0,
+              "host_time_saved_ns": -2700.0
+            }
+          },
+          "implicit": {
+            "rounds": [
+              {
+                "ticks_saved": 5920,
+                "percent_saved": 26.850507982583455,
+                "earliest_consumer_start_advance_ticks": 15776,
+                "host_time_saved_ns": 6200
+              },
+              {
+                "ticks_saved": 5920,
+                "percent_saved": 26.850507982583455,
+                "earliest_consumer_start_advance_ticks": 15904,
+                "host_time_saved_ns": 6300
+              },
+              {
+                "ticks_saved": 5888,
+                "percent_saved": 26.705370101596518,
+                "earliest_consumer_start_advance_ticks": 15936,
+                "host_time_saved_ns": 5100
+              },
+              {
+                "ticks_saved": 5920,
+                "percent_saved": 26.850507982583455,
+                "earliest_consumer_start_advance_ticks": 15904,
+                "host_time_saved_ns": 500
+              },
+              {
+                "ticks_saved": 5888,
+                "percent_saved": 26.74418604651163,
+                "earliest_consumer_start_advance_ticks": 15872,
+                "host_time_saved_ns": -32300
+              },
+              {
+                "ticks_saved": 5952,
+                "percent_saved": 26.99564586357039,
+                "earliest_consumer_start_advance_ticks": 15936,
+                "host_time_saved_ns": -400
+              }
+            ],
+            "medians": {
+              "ticks_saved": 5920.0,
+              "percent_saved": 26.850507982583455,
+              "earliest_consumer_start_advance_ticks": 15904.0,
+              "host_time_saved_ns": 2800.0
+            }
+          }
+        },
+        "two-wave-short": {
+          "shape": {
+            "name": "two-wave-short",
+            "producers": 156,
+            "consumers": 13,
+            "first": 64,
+            "tail": 256,
+            "prefix": 512
+          },
+          "rounds": 6,
+          "minimum_primary_overlap_ticks": 800,
+          "maximum_serial_overlap_ticks": -448,
+          "full_edge_trigger_minus_plain_producer_span_median_ticks": -64.0,
+          "explicit": {
+            "rounds": [
+              {
+                "ticks_saved": 352,
+                "percent_saved": 9.90990990990991,
+                "earliest_consumer_start_advance_ticks": 352,
+                "host_time_saved_ns": -1100
+              },
+              {
+                "ticks_saved": 320,
+                "percent_saved": 9.090909090909092,
+                "earliest_consumer_start_advance_ticks": 320,
+                "host_time_saved_ns": -1900
+              },
+              {
+                "ticks_saved": 320,
+                "percent_saved": 9.090909090909092,
+                "earliest_consumer_start_advance_ticks": 288,
+                "host_time_saved_ns": -800
+              },
+              {
+                "ticks_saved": -2144,
+                "percent_saved": -60.90909090909091,
+                "earliest_consumer_start_advance_ticks": -800,
+                "host_time_saved_ns": -39800
+              },
+              {
+                "ticks_saved": 2816,
+                "percent_saved": 46.808510638297875,
+                "earliest_consumer_start_advance_ticks": 1568,
+                "host_time_saved_ns": 7600
+              },
+              {
+                "ticks_saved": 3104,
+                "percent_saved": 49.23857868020305,
+                "earliest_consumer_start_advance_ticks": 1760,
+                "host_time_saved_ns": 16500
+              }
+            ],
+            "medians": {
+              "ticks_saved": 336.0,
+              "percent_saved": 9.5004095004095,
+              "earliest_consumer_start_advance_ticks": 336.0,
+              "host_time_saved_ns": -950.0
+            }
+          },
+          "implicit": {
+            "rounds": [
+              {
+                "ticks_saved": 1152,
+                "percent_saved": 26.470588235294116,
+                "earliest_consumer_start_advance_ticks": 1152,
+                "host_time_saved_ns": -3100
+              },
+              {
+                "ticks_saved": 1152,
+                "percent_saved": 26.470588235294116,
+                "earliest_consumer_start_advance_ticks": 1152,
+                "host_time_saved_ns": -1200
+              },
+              {
+                "ticks_saved": 4576,
+                "percent_saved": 58.8477366255144,
+                "earliest_consumer_start_advance_ticks": 3168,
+                "host_time_saved_ns": 33200
+              },
+              {
+                "ticks_saved": -1312,
+                "percent_saved": -30.147058823529413,
+                "earliest_consumer_start_advance_ticks": 32,
+                "host_time_saved_ns": -41600
+              },
+              {
+                "ticks_saved": 1152,
+                "percent_saved": 26.470588235294116,
+                "earliest_consumer_start_advance_ticks": 1120,
+                "host_time_saved_ns": -18600
+              },
+              {
+                "ticks_saved": 4192,
+                "percent_saved": 56.70995670995671,
+                "earliest_consumer_start_advance_ticks": 3008,
+                "host_time_saved_ns": 12700
+              }
+            ],
+            "medians": {
+              "ticks_saved": 1152.0,
+              "percent_saved": 26.470588235294116,
+              "earliest_consumer_start_advance_ticks": 1152.0,
+              "host_time_saved_ns": -2150.0
+            }
+          }
+        },
+        "two-wave-long": {
+          "shape": {
+            "name": "two-wave-long",
+            "producers": 156,
+            "consumers": 13,
+            "first": 1536,
+            "tail": 4096,
+            "prefix": 2048
+          },
+          "rounds": 6,
+          "minimum_primary_overlap_ticks": 15424,
+          "maximum_serial_overlap_ticks": -448,
+          "full_edge_trigger_minus_plain_producer_span_median_ticks": -736.0,
+          "explicit": {
+            "rounds": [
+              {
+                "ticks_saved": 15424,
+                "percent_saved": 28.18713450292398,
+                "earliest_consumer_start_advance_ticks": 16544,
+                "host_time_saved_ns": 20600
+              },
+              {
+                "ticks_saved": -800,
+                "percent_saved": -2.5641025641025643,
+                "earliest_consumer_start_advance_ticks": 4000,
+                "host_time_saved_ns": -2000
+              },
+              {
+                "ticks_saved": -12352,
+                "percent_saved": -36.210131332082554,
+                "earliest_consumer_start_advance_ticks": -2368,
+                "host_time_saved_ns": -33400
+              },
+              {
+                "ticks_saved": 15872,
+                "percent_saved": 31.472081218274113,
+                "earliest_consumer_start_advance_ticks": 15744,
+                "host_time_saved_ns": 17300
+              },
+              {
+                "ticks_saved": -15296,
+                "percent_saved": -48.97540983606557,
+                "earliest_consumer_start_advance_ticks": -6592,
+                "host_time_saved_ns": -44700
+              },
+              {
+                "ticks_saved": 9856,
+                "percent_saved": 23.565416985462893,
+                "earliest_consumer_start_advance_ticks": 11136,
+                "host_time_saved_ns": 2400
+              }
+            ],
+            "medians": {
+              "ticks_saved": 4528.0,
+              "percent_saved": 10.500657210680163,
+              "earliest_consumer_start_advance_ticks": 7568.0,
+              "host_time_saved_ns": 200.0
+            }
+          },
+          "implicit": {
+            "rounds": [
+              {
+                "ticks_saved": -1408,
+                "percent_saved": -3.7162162162162162,
+                "earliest_consumer_start_advance_ticks": 12256,
+                "host_time_saved_ns": -2700
+              },
+              {
+                "ticks_saved": 5856,
+                "percent_saved": 15.469146238377007,
+                "earliest_consumer_start_advance_ticks": 15744,
+                "host_time_saved_ns": 3400
+              },
+              {
+                "ticks_saved": -8608,
+                "percent_saved": -22.738799661876584,
+                "earliest_consumer_start_advance_ticks": 7296,
+                "host_time_saved_ns": -29300
+              },
+              {
+                "ticks_saved": 6272,
+                "percent_saved": 15.360501567398119,
+                "earliest_consumer_start_advance_ticks": 16640,
+                "host_time_saved_ns": 18400
+              },
+              {
+                "ticks_saved": 704,
+                "percent_saved": 1.4905149051490514,
+                "earliest_consumer_start_advance_ticks": 13536,
+                "host_time_saved_ns": -22800
+              },
+              {
+                "ticks_saved": 22432,
+                "percent_saved": 41.23529411764706,
+                "earliest_consumer_start_advance_ticks": 31264,
+                "host_time_saved_ns": 261900
+              }
+            ],
+            "medians": {
+              "ticks_saved": 3280.0,
+              "percent_saved": 8.425508236273584,
+              "earliest_consumer_start_advance_ticks": 14640.0,
+              "host_time_saved_ns": 350.0
+            }
+          }
+        }
+      },
+      "guard": {
+        "started_utc": "2026-12-17T02:56:33.250491+00:00",
+        "elapsed_s": 3.157,
+        "temperature_range_c": [
+          45,
+          46
+        ],
+        "digests": {
+          "pdl-repeat-01.json": "e830e71db4d965a8f39e1406f27ad4b24a73dfbf3db38b4c97716d1ee673fc0b",
+          "watchdog-pdl-repeat-01.json": "17ddab45ad76e719f6d50fdf3cd978ffe82bfc5d24e6e139d973e62b43c810fb",
+          "reset-monitor-pdl-repeat-01.json": "38e2d95f4b54a6155f9f81820899ce7c8c3350cab9152b9cf5060a725e730eca"
+        }
+      }
+    },
+    {
+      "run": "pdl-repeat-02.json",
+      "seed": 362602,
+      "marker_lattice_ticks": 32,
+      "producer_blocks_per_sm": [
+        3,
+        3
+      ],
+      "shapes": {
+        "spare-long": {
+          "shape": {
+            "name": "spare-long",
+            "producers": 13,
+            "consumers": 13,
+            "first": 1536,
+            "tail": 4096,
+            "prefix": 2048
+          },
+          "rounds": 6,
+          "minimum_primary_overlap_ticks": 15456,
+          "maximum_serial_overlap_ticks": -448,
+          "full_edge_trigger_minus_plain_producer_span_median_ticks": -368.0,
+          "explicit": {
+            "rounds": [
+              {
+                "ticks_saved": -352,
+                "percent_saved": -2.231237322515213,
+                "earliest_consumer_start_advance_ticks": 4416,
+                "host_time_saved_ns": -3800
+              },
+              {
+                "ticks_saved": -352,
+                "percent_saved": -2.2357723577235773,
+                "earliest_consumer_start_advance_ticks": 4512,
+                "host_time_saved_ns": 1100
+              },
+              {
+                "ticks_saved": -416,
+                "percent_saved": -2.6422764227642275,
+                "earliest_consumer_start_advance_ticks": 4544,
+                "host_time_saved_ns": 4900
+              },
+              {
+                "ticks_saved": -352,
+                "percent_saved": -2.2357723577235773,
+                "earliest_consumer_start_advance_ticks": 4544,
+                "host_time_saved_ns": -5000
+              },
+              {
+                "ticks_saved": -480,
+                "percent_saved": -3.0425963488843815,
+                "earliest_consumer_start_advance_ticks": 4576,
+                "host_time_saved_ns": -21800
+              },
+              {
+                "ticks_saved": -352,
+                "percent_saved": -2.2357723577235773,
+                "earliest_consumer_start_advance_ticks": 4576,
+                "host_time_saved_ns": 1400
+              }
+            ],
+            "medians": {
+              "ticks_saved": -352.0,
+              "percent_saved": -2.2357723577235773,
+              "earliest_consumer_start_advance_ticks": 4544.0,
+              "host_time_saved_ns": -1350.0
+            }
+          },
+          "implicit": {
+            "rounds": [
+              {
+                "ticks_saved": 5920,
+                "percent_saved": 26.850507982583455,
+                "earliest_consumer_start_advance_ticks": 15776,
+                "host_time_saved_ns": 10300
+              },
+              {
+                "ticks_saved": 5952,
+                "percent_saved": 26.99564586357039,
+                "earliest_consumer_start_advance_ticks": 15904,
+                "host_time_saved_ns": 6700
+              },
+              {
+                "ticks_saved": 5856,
+                "percent_saved": 26.598837209302324,
+                "earliest_consumer_start_advance_ticks": 15872,
+                "host_time_saved_ns": 6100
+              },
+              {
+                "ticks_saved": 5952,
+                "percent_saved": 26.99564586357039,
+                "earliest_consumer_start_advance_ticks": 15904,
+                "host_time_saved_ns": 3000
+              },
+              {
+                "ticks_saved": 5824,
+                "percent_saved": 26.3768115942029,
+                "earliest_consumer_start_advance_ticks": 15936,
+                "host_time_saved_ns": -9100
+              },
+              {
+                "ticks_saved": 5952,
+                "percent_saved": 26.99564586357039,
+                "earliest_consumer_start_advance_ticks": 15936,
+                "host_time_saved_ns": 7300
+              }
+            ],
+            "medians": {
+              "ticks_saved": 5936.0,
+              "percent_saved": 26.923076923076923,
+              "earliest_consumer_start_advance_ticks": 15904.0,
+              "host_time_saved_ns": 6400.0
+            }
+          }
+        },
+        "two-wave-short": {
+          "shape": {
+            "name": "two-wave-short",
+            "producers": 156,
+            "consumers": 13,
+            "first": 64,
+            "tail": 256,
+            "prefix": 512
+          },
+          "rounds": 6,
+          "minimum_primary_overlap_ticks": 768,
+          "maximum_serial_overlap_ticks": -448,
+          "full_edge_trigger_minus_plain_producer_span_median_ticks": -48.0,
+          "explicit": {
+            "rounds": [
+              {
+                "ticks_saved": 352,
+                "percent_saved": 9.90990990990991,
+                "earliest_consumer_start_advance_ticks": 352,
+                "host_time_saved_ns": 2200
+              },
+              {
+                "ticks_saved": 288,
+                "percent_saved": 8.181818181818182,
+                "earliest_consumer_start_advance_ticks": 320,
+                "host_time_saved_ns": 3600
+              },
+              {
+                "ticks_saved": 2272,
+                "percent_saved": 41.040462427745666,
+                "earliest_consumer_start_advance_ticks": 1280,
+                "host_time_saved_ns": -4400
+              },
+              {
+                "ticks_saved": 608,
+                "percent_saved": 9.547738693467336,
+                "earliest_consumer_start_advance_ticks": 608,
+                "host_time_saved_ns": -700
+              },
+              {
+                "ticks_saved": 2432,
+                "percent_saved": 43.18181818181818,
+                "earliest_consumer_start_advance_ticks": 1408,
+                "host_time_saved_ns": 9400
+              },
+              {
+                "ticks_saved": 576,
+                "percent_saved": 9.183673469387756,
+                "earliest_consumer_start_advance_ticks": 576,
+                "host_time_saved_ns": 10600
+              }
+            ],
+            "medians": {
+              "ticks_saved": 592.0,
+              "percent_saved": 9.728824301688622,
+              "earliest_consumer_start_advance_ticks": 592.0,
+              "host_time_saved_ns": 2900.0
+            }
+          },
+          "implicit": {
+            "rounds": [
+              {
+                "ticks_saved": 1152,
+                "percent_saved": 26.470588235294116,
+                "earliest_consumer_start_advance_ticks": 1152,
+                "host_time_saved_ns": 5200
+              },
+              {
+                "ticks_saved": 1120,
+                "percent_saved": 25.735294117647058,
+                "earliest_consumer_start_advance_ticks": 1120,
+                "host_time_saved_ns": 6900
+              },
+              {
+                "ticks_saved": 3552,
+                "percent_saved": 52.11267605633803,
+                "earliest_consumer_start_advance_ticks": 2592,
+                "host_time_saved_ns": -5300
+              },
+              {
+                "ticks_saved": 2016,
+                "percent_saved": 25.925925925925927,
+                "earliest_consumer_start_advance_ticks": 2016,
+                "host_time_saved_ns": 35600
+              },
+              {
+                "ticks_saved": 4608,
+                "percent_saved": 59.01639344262295,
+                "earliest_consumer_start_advance_ticks": 3232,
+                "host_time_saved_ns": 9300
+              },
+              {
+                "ticks_saved": 2080,
+                "percent_saved": 26.74897119341564,
+                "earliest_consumer_start_advance_ticks": 2048,
+                "host_time_saved_ns": 3400
+              }
+            ],
+            "medians": {
+              "ticks_saved": 2048.0,
+              "percent_saved": 26.60977971435488,
+              "earliest_consumer_start_advance_ticks": 2032.0,
+              "host_time_saved_ns": 6050.0
+            }
+          }
+        },
+        "two-wave-long": {
+          "shape": {
+            "name": "two-wave-long",
+            "producers": 156,
+            "consumers": 13,
+            "first": 1536,
+            "tail": 4096,
+            "prefix": 2048
+          },
+          "rounds": 6,
+          "minimum_primary_overlap_ticks": 15424,
+          "maximum_serial_overlap_ticks": -448,
+          "full_edge_trigger_minus_plain_producer_span_median_ticks": 2688.0,
+          "explicit": {
+            "rounds": [
+              {
+                "ticks_saved": -10944,
+                "percent_saved": -26.409266409266408,
+                "earliest_consumer_start_advance_ticks": -192,
+                "host_time_saved_ns": -287600
+              },
+              {
+                "ticks_saved": -24928,
+                "percent_saved": -79.7338792221085,
+                "earliest_consumer_start_advance_ticks": -8832,
+                "host_time_saved_ns": -7000
+              },
+              {
+                "ticks_saved": -21024,
+                "percent_saved": -67.24667349027635,
+                "earliest_consumer_start_advance_ticks": -8512,
+                "host_time_saved_ns": -11700
+              },
+              {
+                "ticks_saved": -736,
+                "percent_saved": -2.3541453428863868,
+                "earliest_consumer_start_advance_ticks": 4032,
+                "host_time_saved_ns": -714700
+              },
+              {
+                "ticks_saved": -928,
+                "percent_saved": -1.7737003058103975,
+                "earliest_consumer_start_advance_ticks": 6592,
+                "host_time_saved_ns": -800
+              },
+              {
+                "ticks_saved": -24544,
+                "percent_saved": -78.50562947799386,
+                "earliest_consumer_start_advance_ticks": -8736,
+                "host_time_saved_ns": -20200
+              }
+            ],
+            "medians": {
+              "ticks_saved": -15984.0,
+              "percent_saved": -46.82796994977138,
+              "earliest_consumer_start_advance_ticks": -4352.0,
+              "host_time_saved_ns": -15950.0
+            }
+          },
+          "implicit": {
+            "rounds": [
+              {
+                "ticks_saved": -14560,
+                "percent_saved": -38.49407783417936,
+                "earliest_consumer_start_advance_ticks": 3872,
+                "host_time_saved_ns": -297600
+              },
+              {
+                "ticks_saved": 8224,
+                "percent_saved": 12.767014406358669,
+                "earliest_consumer_start_advance_ticks": 26880,
+                "host_time_saved_ns": 38400
+              },
+              {
+                "ticks_saved": 6880,
+                "percent_saved": 11.627906976744185,
+                "earliest_consumer_start_advance_ticks": 23328,
+                "host_time_saved_ns": 15300
+              },
+              {
+                "ticks_saved": 33376,
+                "percent_saved": 51.05237395986295,
+                "earliest_consumer_start_advance_ticks": 40160,
+                "host_time_saved_ns": -680600
+              },
+              {
+                "ticks_saved": 7552,
+                "percent_saved": 12.421052631578947,
+                "earliest_consumer_start_advance_ticks": 23872,
+                "host_time_saved_ns": -200
+              },
+              {
+                "ticks_saved": -17888,
+                "percent_saved": -47.17299578059072,
+                "earliest_consumer_start_advance_ticks": 2976,
+                "host_time_saved_ns": 14500
+              }
+            ],
+            "medians": {
+              "ticks_saved": 7216.0,
+              "percent_saved": 12.024479804161565,
+              "earliest_consumer_start_advance_ticks": 23600.0,
+              "host_time_saved_ns": 7150.0
+            }
+          }
+        }
+      },
+      "guard": {
+        "started_utc": "2026-12-17T02:56:36.760912+00:00",
+        "elapsed_s": 3.579,
+        "temperature_range_c": [
+          46,
+          46
+        ],
+        "digests": {
+          "pdl-repeat-02.json": "07d0d7b9d86b8cc9192451a73a6c3d3777eb2be6e70a34c39fcb939313ea736b",
+          "watchdog-pdl-repeat-02.json": "9329d33a8bfa7b827b5fb692bcb7a1d1f95dffe6a9355a5603764d02ef6ca483",
+          "reset-monitor-pdl-repeat-02.json": "38e2d95f4b54a6155f9f81820899ce7c8c3350cab9152b9cf5060a725e730eca"
+        }
+      }
+    },
+    {
+      "run": "pdl-repeat-03.json",
+      "seed": 362603,
+      "marker_lattice_ticks": 32,
+      "producer_blocks_per_sm": [
+        3,
+        3
+      ],
+      "shapes": {
+        "spare-long": {
+          "shape": {
+            "name": "spare-long",
+            "producers": 13,
+            "consumers": 13,
+            "first": 1536,
+            "tail": 4096,
+            "prefix": 2048
+          },
+          "rounds": 6,
+          "minimum_primary_overlap_ticks": 15456,
+          "maximum_serial_overlap_ticks": -448,
+          "full_edge_trigger_minus_plain_producer_span_median_ticks": -352.0,
+          "explicit": {
+            "rounds": [
+              {
+                "ticks_saved": -384,
+                "percent_saved": -2.4340770791075053,
+                "earliest_consumer_start_advance_ticks": 4416,
+                "host_time_saved_ns": -42200
+              },
+              {
+                "ticks_saved": -352,
+                "percent_saved": -2.2357723577235773,
+                "earliest_consumer_start_advance_ticks": 4544,
+                "host_time_saved_ns": -1600
+              },
+              {
+                "ticks_saved": -352,
+                "percent_saved": -2.2357723577235773,
+                "earliest_consumer_start_advance_ticks": 4576,
+                "host_time_saved_ns": -800
+              },
+              {
+                "ticks_saved": -352,
+                "percent_saved": -2.231237322515213,
+                "earliest_consumer_start_advance_ticks": 4544,
+                "host_time_saved_ns": -1200
+              },
+              {
+                "ticks_saved": -416,
+                "percent_saved": -2.6422764227642275,
+                "earliest_consumer_start_advance_ticks": 4544,
+                "host_time_saved_ns": 200
+              },
+              {
+                "ticks_saved": -320,
+                "percent_saved": -2.028397565922921,
+                "earliest_consumer_start_advance_ticks": 4576,
+                "host_time_saved_ns": -900
+              }
+            ],
+            "medians": {
+              "ticks_saved": -352.0,
+              "percent_saved": -2.2357723577235773,
+              "earliest_consumer_start_advance_ticks": 4544.0,
+              "host_time_saved_ns": -1050.0
+            }
+          },
+          "implicit": {
+            "rounds": [
+              {
+                "ticks_saved": 5888,
+                "percent_saved": 26.705370101596518,
+                "earliest_consumer_start_advance_ticks": 15744,
+                "host_time_saved_ns": -36300
+              },
+              {
+                "ticks_saved": 5952,
+                "percent_saved": 26.99564586357039,
+                "earliest_consumer_start_advance_ticks": 15936,
+                "host_time_saved_ns": 7100
+              },
+              {
+                "ticks_saved": 5984,
+                "percent_saved": 27.10144927536232,
+                "earliest_consumer_start_advance_ticks": 15936,
+                "host_time_saved_ns": 6800
+              },
+              {
+                "ticks_saved": 5888,
+                "percent_saved": 26.74418604651163,
+                "earliest_consumer_start_advance_ticks": 15872,
+                "host_time_saved_ns": 5700
+              },
+              {
+                "ticks_saved": 5888,
+                "percent_saved": 26.705370101596518,
+                "earliest_consumer_start_advance_ticks": 15904,
+                "host_time_saved_ns": 7300
+              },
+              {
+                "ticks_saved": 5952,
+                "percent_saved": 26.99564586357039,
+                "earliest_consumer_start_advance_ticks": 15936,
+                "host_time_saved_ns": 4300
+              }
+            ],
+            "medians": {
+              "ticks_saved": 5920.0,
+              "percent_saved": 26.86991595504101,
+              "earliest_consumer_start_advance_ticks": 15920.0,
+              "host_time_saved_ns": 6250.0
+            }
+          }
+        },
+        "two-wave-short": {
+          "shape": {
+            "name": "two-wave-short",
+            "producers": 156,
+            "consumers": 13,
+            "first": 64,
+            "tail": 256,
+            "prefix": 512
+          },
+          "rounds": 6,
+          "minimum_primary_overlap_ticks": 768,
+          "maximum_serial_overlap_ticks": -448,
+          "full_edge_trigger_minus_plain_producer_span_median_ticks": -32.0,
+          "explicit": {
+            "rounds": [
+              {
+                "ticks_saved": 320,
+                "percent_saved": 9.00900900900901,
+                "earliest_consumer_start_advance_ticks": 320,
+                "host_time_saved_ns": -11700
+              },
+              {
+                "ticks_saved": 288,
+                "percent_saved": 8.108108108108109,
+                "earliest_consumer_start_advance_ticks": 288,
+                "host_time_saved_ns": -6900
+              },
+              {
+                "ticks_saved": 320,
+                "percent_saved": 9.00900900900901,
+                "earliest_consumer_start_advance_ticks": 320,
+                "host_time_saved_ns": -2700
+              },
+              {
+                "ticks_saved": 320,
+                "percent_saved": 9.00900900900901,
+                "earliest_consumer_start_advance_ticks": 320,
+                "host_time_saved_ns": 5000
+              },
+              {
+                "ticks_saved": 320,
+                "percent_saved": 9.00900900900901,
+                "earliest_consumer_start_advance_ticks": 320,
+                "host_time_saved_ns": -2800
+              },
+              {
+                "ticks_saved": 320,
+                "percent_saved": 9.00900900900901,
+                "earliest_consumer_start_advance_ticks": 320,
+                "host_time_saved_ns": -21300
+              }
+            ],
+            "medians": {
+              "ticks_saved": 320.0,
+              "percent_saved": 9.00900900900901,
+              "earliest_consumer_start_advance_ticks": 320.0,
+              "host_time_saved_ns": -4850.0
+            }
+          },
+          "implicit": {
+            "rounds": [
+              {
+                "ticks_saved": 1120,
+                "percent_saved": 25.735294117647058,
+                "earliest_consumer_start_advance_ticks": 1120,
+                "host_time_saved_ns": 121600
+              },
+              {
+                "ticks_saved": 1088,
+                "percent_saved": 25.0,
+                "earliest_consumer_start_advance_ticks": 1088,
+                "host_time_saved_ns": 22100
+              },
+              {
+                "ticks_saved": 1120,
+                "percent_saved": 25.735294117647058,
+                "earliest_consumer_start_advance_ticks": 1120,
+                "host_time_saved_ns": 800
+              },
+              {
+                "ticks_saved": 1120,
+                "percent_saved": 25.735294117647058,
+                "earliest_consumer_start_advance_ticks": 1120,
+                "host_time_saved_ns": 2100
+              },
+              {
+                "ticks_saved": 1184,
+                "percent_saved": 26.81159420289855,
+                "earliest_consumer_start_advance_ticks": 1152,
+                "host_time_saved_ns": -3100
+              },
+              {
+                "ticks_saved": 1120,
+                "percent_saved": 25.735294117647058,
+                "earliest_consumer_start_advance_ticks": 1120,
+                "host_time_saved_ns": -22900
+              }
+            ],
+            "medians": {
+              "ticks_saved": 1120.0,
+              "percent_saved": 25.735294117647058,
+              "earliest_consumer_start_advance_ticks": 1120.0,
+              "host_time_saved_ns": 1450.0
+            }
+          }
+        },
+        "two-wave-long": {
+          "shape": {
+            "name": "two-wave-long",
+            "producers": 156,
+            "consumers": 13,
+            "first": 1536,
+            "tail": 4096,
+            "prefix": 2048
+          },
+          "rounds": 6,
+          "minimum_primary_overlap_ticks": 15424,
+          "maximum_serial_overlap_ticks": -448,
+          "full_edge_trigger_minus_plain_producer_span_median_ticks": -688.0,
+          "explicit": {
+            "rounds": [
+              {
+                "ticks_saved": -736,
+                "percent_saved": -2.3493360572012256,
+                "earliest_consumer_start_advance_ticks": 4064,
+                "host_time_saved_ns": -7000
+              },
+              {
+                "ticks_saved": -768,
+                "percent_saved": -2.459016393442623,
+                "earliest_consumer_start_advance_ticks": 4032,
+                "host_time_saved_ns": 1700
+              },
+              {
+                "ticks_saved": -704,
+                "percent_saved": -2.2540983606557377,
+                "earliest_consumer_start_advance_ticks": 4064,
+                "host_time_saved_ns": -200
+              },
+              {
+                "ticks_saved": 22432,
+                "percent_saved": 41.21105232216343,
+                "earliest_consumer_start_advance_ticks": 19968,
+                "host_time_saved_ns": 24900
+              },
+              {
+                "ticks_saved": 13184,
+                "percent_saved": 29.11660777385159,
+                "earliest_consumer_start_advance_ticks": 15264,
+                "host_time_saved_ns": 23000
+              },
+              {
+                "ticks_saved": -736,
+                "percent_saved": -2.3565573770491803,
+                "earliest_consumer_start_advance_ticks": 4064,
+                "host_time_saved_ns": 245400
+              }
+            ],
+            "medians": {
+              "ticks_saved": -720.0,
+              "percent_saved": -2.3017172089284816,
+              "earliest_consumer_start_advance_ticks": 4064.0,
+              "host_time_saved_ns": 12350.0
+            }
+          },
+          "implicit": {
+            "rounds": [
+              {
+                "ticks_saved": 5856,
+                "percent_saved": 15.443037974683545,
+                "earliest_consumer_start_advance_ticks": 15776,
+                "host_time_saved_ns": 8300
+              },
+              {
+                "ticks_saved": 5888,
+                "percent_saved": 15.54054054054054,
+                "earliest_consumer_start_advance_ticks": 15744,
+                "host_time_saved_ns": 9000
+              },
+              {
+                "ticks_saved": 5952,
+                "percent_saved": 15.70945945945946,
+                "earliest_consumer_start_advance_ticks": 15808,
+                "host_time_saved_ns": 9000
+              },
+              {
+                "ticks_saved": 11712,
+                "percent_saved": 26.793557833089313,
+                "earliest_consumer_start_advance_ticks": 21312,
+                "host_time_saved_ns": 4800
+              },
+              {
+                "ticks_saved": 5792,
+                "percent_saved": 15.287162162162161,
+                "earliest_consumer_start_advance_ticks": 15680,
+                "host_time_saved_ns": 3300
+              },
+              {
+                "ticks_saved": 5920,
+                "percent_saved": 15.625,
+                "earliest_consumer_start_advance_ticks": 15744,
+                "host_time_saved_ns": 15000
+              }
+            ],
+            "medians": {
+              "ticks_saved": 5904.0,
+              "percent_saved": 15.58277027027027,
+              "earliest_consumer_start_advance_ticks": 15760.0,
+              "host_time_saved_ns": 8650.0
+            }
+          }
+        }
+      },
+      "guard": {
+        "started_utc": "2026-12-17T02:56:40.688868+00:00",
+        "elapsed_s": 3.094,
+        "temperature_range_c": [
+          46,
+          46
+        ],
+        "digests": {
+          "pdl-repeat-03.json": "2eff81d255056b005c7b5d9d9b3289520811b5cf3ca058941fda7dde88f74190",
+          "watchdog-pdl-repeat-03.json": "e57a2000ee148ec8de9c2494fb7c8a10acc29f29a750be3a03df2fba32eeb00e",
+          "reset-monitor-pdl-repeat-03.json": "8711d2d7ba97e8244e2a8f95b4d97f7c489b507b51378bcce32f3c0e33178bd4"
+        }
+      }
+    },
+    {
+      "run": "pdl-repeat-04.json",
+      "seed": 362604,
+      "marker_lattice_ticks": 32,
+      "producer_blocks_per_sm": [
+        3,
+        3
+      ],
+      "shapes": {
+        "spare-long": {
+          "shape": {
+            "name": "spare-long",
+            "producers": 13,
+            "consumers": 13,
+            "first": 1536,
+            "tail": 4096,
+            "prefix": 2048
+          },
+          "rounds": 6,
+          "minimum_primary_overlap_ticks": 15456,
+          "maximum_serial_overlap_ticks": -448,
+          "full_edge_trigger_minus_plain_producer_span_median_ticks": -352.0,
+          "explicit": {
+            "rounds": [
+              {
+                "ticks_saved": -320,
+                "percent_saved": -2.0242914979757085,
+                "earliest_consumer_start_advance_ticks": 4448,
+                "host_time_saved_ns": 700
+              },
+              {
+                "ticks_saved": -352,
+                "percent_saved": -2.231237322515213,
+                "earliest_consumer_start_advance_ticks": 4544,
+                "host_time_saved_ns": -2500
+              },
+              {
+                "ticks_saved": -352,
+                "percent_saved": -2.231237322515213,
+                "earliest_consumer_start_advance_ticks": 4544,
+                "host_time_saved_ns": 13000
+              },
+              {
+                "ticks_saved": -352,
+                "percent_saved": -2.231237322515213,
+                "earliest_consumer_start_advance_ticks": 4544,
+                "host_time_saved_ns": -900
+              },
+              {
+                "ticks_saved": -352,
+                "percent_saved": -2.231237322515213,
+                "earliest_consumer_start_advance_ticks": 4608,
+                "host_time_saved_ns": 240600
+              },
+              {
+                "ticks_saved": -352,
+                "percent_saved": -2.231237322515213,
+                "earliest_consumer_start_advance_ticks": 4576,
+                "host_time_saved_ns": -8600
+              }
+            ],
+            "medians": {
+              "ticks_saved": -352.0,
+              "percent_saved": -2.231237322515213,
+              "earliest_consumer_start_advance_ticks": 4544.0,
+              "host_time_saved_ns": -100.0
+            }
+          },
+          "implicit": {
+            "rounds": [
+              {
+                "ticks_saved": 5920,
+                "percent_saved": 26.850507982583455,
+                "earliest_consumer_start_advance_ticks": 15776,
+                "host_time_saved_ns": 5100
+              },
+              {
+                "ticks_saved": 5920,
+                "percent_saved": 26.850507982583455,
+                "earliest_consumer_start_advance_ticks": 15904,
+                "host_time_saved_ns": 4400
+              },
+              {
+                "ticks_saved": 5920,
+                "percent_saved": 26.850507982583455,
+                "earliest_consumer_start_advance_ticks": 15936,
+                "host_time_saved_ns": 5300
+              },
+              {
+                "ticks_saved": 5952,
+                "percent_saved": 26.956521739130434,
+                "earliest_consumer_start_advance_ticks": 15968,
+                "host_time_saved_ns": 39700
+              },
+              {
+                "ticks_saved": 5888,
+                "percent_saved": 26.74418604651163,
+                "earliest_consumer_start_advance_ticks": 15904,
+                "host_time_saved_ns": 100
+              },
+              {
+                "ticks_saved": 5920,
+                "percent_saved": 26.850507982583455,
+                "earliest_consumer_start_advance_ticks": 15904,
+                "host_time_saved_ns": 3700
+              }
+            ],
+            "medians": {
+              "ticks_saved": 5920.0,
+              "percent_saved": 26.850507982583455,
+              "earliest_consumer_start_advance_ticks": 15904.0,
+              "host_time_saved_ns": 4750.0
+            }
+          }
+        },
+        "two-wave-short": {
+          "shape": {
+            "name": "two-wave-short",
+            "producers": 156,
+            "consumers": 13,
+            "first": 64,
+            "tail": 256,
+            "prefix": 512
+          },
+          "rounds": 6,
+          "minimum_primary_overlap_ticks": 800,
+          "maximum_serial_overlap_ticks": -448,
+          "full_edge_trigger_minus_plain_producer_span_median_ticks": -64.0,
+          "explicit": {
+            "rounds": [
+              {
+                "ticks_saved": 352,
+                "percent_saved": 9.821428571428571,
+                "earliest_consumer_start_advance_ticks": 320,
+                "host_time_saved_ns": 7400
+              },
+              {
+                "ticks_saved": 352,
+                "percent_saved": 9.90990990990991,
+                "earliest_consumer_start_advance_ticks": 320,
+                "host_time_saved_ns": -1500
+              },
+              {
+                "ticks_saved": 352,
+                "percent_saved": 9.90990990990991,
+                "earliest_consumer_start_advance_ticks": 352,
+                "host_time_saved_ns": 94400
+              },
+              {
+                "ticks_saved": 992,
+                "percent_saved": 15.97938144329897,
+                "earliest_consumer_start_advance_ticks": 768,
+                "host_time_saved_ns": 0
+              },
+              {
+                "ticks_saved": 320,
+                "percent_saved": 8.928571428571429,
+                "earliest_consumer_start_advance_ticks": 320,
+                "host_time_saved_ns": -3800
+              },
+              {
+                "ticks_saved": 352,
+                "percent_saved": 9.90990990990991,
+                "earliest_consumer_start_advance_ticks": 352,
+                "host_time_saved_ns": -600
+              }
+            ],
+            "medians": {
+              "ticks_saved": 352.0,
+              "percent_saved": 9.90990990990991,
+              "earliest_consumer_start_advance_ticks": 336.0,
+              "host_time_saved_ns": -300.0
+            }
+          },
+          "implicit": {
+            "rounds": [
+              {
+                "ticks_saved": 1120,
+                "percent_saved": 25.735294117647058,
+                "earliest_consumer_start_advance_ticks": 1120,
+                "host_time_saved_ns": 4000
+              },
+              {
+                "ticks_saved": 1152,
+                "percent_saved": 26.470588235294116,
+                "earliest_consumer_start_advance_ticks": 1120,
+                "host_time_saved_ns": -2800
+              },
+              {
+                "ticks_saved": 3296,
+                "percent_saved": 50.73891625615764,
+                "earliest_consumer_start_advance_ticks": 2432,
+                "host_time_saved_ns": 115300
+              },
+              {
+                "ticks_saved": -832,
+                "percent_saved": -18.978102189781023,
+                "earliest_consumer_start_advance_ticks": 256,
+                "host_time_saved_ns": -110000
+              },
+              {
+                "ticks_saved": 4608,
+                "percent_saved": 58.53658536585366,
+                "earliest_consumer_start_advance_ticks": 3232,
+                "host_time_saved_ns": 34200
+              },
+              {
+                "ticks_saved": 1152,
+                "percent_saved": 26.470588235294116,
+                "earliest_consumer_start_advance_ticks": 1152,
+                "host_time_saved_ns": 100
+              }
+            ],
+            "medians": {
+              "ticks_saved": 1152.0,
+              "percent_saved": 26.470588235294116,
+              "earliest_consumer_start_advance_ticks": 1136.0,
+              "host_time_saved_ns": 2050.0
+            }
+          }
+        },
+        "two-wave-long": {
+          "shape": {
+            "name": "two-wave-long",
+            "producers": 156,
+            "consumers": 13,
+            "first": 1536,
+            "tail": 4096,
+            "prefix": 2048
+          },
+          "rounds": 6,
+          "minimum_primary_overlap_ticks": 15392,
+          "maximum_serial_overlap_ticks": -448,
+          "full_edge_trigger_minus_plain_producer_span_median_ticks": -608.0,
+          "explicit": {
+            "rounds": [
+              {
+                "ticks_saved": 1760,
+                "percent_saved": 3.418272218769422,
+                "earliest_consumer_start_advance_ticks": 5760,
+                "host_time_saved_ns": -37800
+              },
+              {
+                "ticks_saved": 22496,
+                "percent_saved": 41.30434782608695,
+                "earliest_consumer_start_advance_ticks": 20256,
+                "host_time_saved_ns": 23500
+              },
+              {
+                "ticks_saved": -736,
+                "percent_saved": -2.3541453428863868,
+                "earliest_consumer_start_advance_ticks": 4000,
+                "host_time_saved_ns": -25800
+              },
+              {
+                "ticks_saved": 10048,
+                "percent_saved": 23.914699162223915,
+                "earliest_consumer_start_advance_ticks": 13024,
+                "host_time_saved_ns": 16800
+              },
+              {
+                "ticks_saved": -24640,
+                "percent_saved": -78.89344262295081,
+                "earliest_consumer_start_advance_ticks": -9760,
+                "host_time_saved_ns": -31300
+              },
+              {
+                "ticks_saved": 23232,
+                "percent_saved": 42.11136890951276,
+                "earliest_consumer_start_advance_ticks": 20192,
+                "host_time_saved_ns": 20300
+              }
+            ],
+            "medians": {
+              "ticks_saved": 5904.0,
+              "percent_saved": 13.666485690496668,
+              "earliest_consumer_start_advance_ticks": 9392.0,
+              "host_time_saved_ns": -4500.0
+            }
+          },
+          "implicit": {
+            "rounds": [
+              {
+                "ticks_saved": -2592,
+                "percent_saved": -5.4989816700611,
+                "earliest_consumer_start_advance_ticks": 12512,
+                "host_time_saved_ns": -73100
+              },
+              {
+                "ticks_saved": 6016,
+                "percent_saved": 15.838247683235046,
+                "earliest_consumer_start_advance_ticks": 15872,
+                "host_time_saved_ns": 3600
+              },
+              {
+                "ticks_saved": 14528,
+                "percent_saved": 31.224209078404403,
+                "earliest_consumer_start_advance_ticks": 23936,
+                "host_time_saved_ns": -6600
+              },
+              {
+                "ticks_saved": 5888,
+                "percent_saved": 15.553677092138631,
+                "earliest_consumer_start_advance_ticks": 15744,
+                "host_time_saved_ns": 3500
+              },
+              {
+                "ticks_saved": -17920,
+                "percent_saved": -47.21753794266442,
+                "earliest_consumer_start_advance_ticks": 2048,
+                "host_time_saved_ns": -24200
+              },
+              {
+                "ticks_saved": 32224,
+                "percent_saved": 50.224438902743145,
+                "earliest_consumer_start_advance_ticks": 39424,
+                "host_time_saved_ns": 31900
+              }
+            ],
+            "medians": {
+              "ticks_saved": 5952.0,
+              "percent_saved": 15.695962387686839,
+              "earliest_consumer_start_advance_ticks": 15808.0,
+              "host_time_saved_ns": -1550.0
+            }
+          }
+        }
+      },
+      "guard": {
+        "started_utc": "2026-12-17T02:56:44.153749+00:00",
+        "elapsed_s": 3.141,
+        "temperature_range_c": [
+          46,
+          47
+        ],
+        "digests": {
+          "pdl-repeat-04.json": "7e56088bfada7a3b9867ef01d97885c80b175a7f7a398365f80be5989fff2e86",
+          "watchdog-pdl-repeat-04.json": "bb1b7d8fab9599a65fcc721bf79e186888aa2ff8298ea2c5a500fe91870cf612",
+          "reset-monitor-pdl-repeat-04.json": "cb541bddc726096cb9c0e6abacd7c539ef6a33138d073ddebda900b2257b7480"
+        }
+      }
+    },
+    {
+      "run": "pdl-smoke.json",
+      "seed": 1205060,
+      "marker_lattice_ticks": 32,
+      "producer_blocks_per_sm": [
+        3,
+        3
+      ],
+      "shapes": {
+        "smoke": {
+          "shape": {
+            "name": "smoke",
+            "producers": 4,
+            "consumers": 2,
+            "first": 128,
+            "tail": 512,
+            "prefix": 192
+          },
+          "rounds": 1,
+          "minimum_primary_overlap_ticks": 1664,
+          "maximum_serial_overlap_ticks": -480,
+          "full_edge_trigger_minus_plain_producer_span_median_ticks": -32,
+          "explicit": {
+            "rounds": [
+              {
+                "ticks_saved": -64,
+                "percent_saved": -2.7777777777777777,
+                "earliest_consumer_start_advance_ticks": 544,
+                "host_time_saved_ns": -900
+              }
+            ],
+            "medians": {
+              "ticks_saved": -64,
+              "percent_saved": -2.7777777777777777,
+              "earliest_consumer_start_advance_ticks": 544,
+              "host_time_saved_ns": -900
+            }
+          },
+          "implicit": {
+            "rounds": [
+              {
+                "ticks_saved": 800,
+                "percent_saved": 25.252525252525253,
+                "earliest_consumer_start_advance_ticks": 2016,
+                "host_time_saved_ns": 300
+              }
+            ],
+            "medians": {
+              "ticks_saved": 800,
+              "percent_saved": 25.252525252525253,
+              "earliest_consumer_start_advance_ticks": 2016,
+              "host_time_saved_ns": 300
+            }
+          }
+        }
+      },
+      "guard": {
+        "started_utc": "2026-12-17T02:54:05.226403+00:00",
+        "elapsed_s": 3.656,
+        "temperature_range_c": [
+          45,
+          46
+        ],
+        "digests": {
+          "pdl-smoke.json": "1f1e10e08dda1126a65d561be58c73a2a3863e7eaad883ded500a01013b9b016",
+          "watchdog-pdl-smoke.json": "4388a8e7e489e200146df63ff663fcbae4389313cde6675d12108040550251e3",
+          "reset-monitor-pdl-smoke.json": "b559e16da4eda756e25847cdeb5b58a6ed252ae6cbc74967ece03fa187eea3fb"
+        }
+      }
+    }
+  ]
+}
