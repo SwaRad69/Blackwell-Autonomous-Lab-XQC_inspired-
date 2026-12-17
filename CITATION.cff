@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this artifact and identify the snapshot or Git revision you used."
+title: "Blackwell Autonomous Lab"
+type: software
+authors:
+  - name: "Blackwell Autonomous Lab contributors"
+license: MIT
+preferred-citation:
+  type: report
+  title: "CUDA Graph scheduling and numerical behavior on the RTX 5060 Laptop GPU"
+  authors:
+    - name: "Blackwell Autonomous Lab contributors"
+  year: 2026
+  month: 12
+  license: CC-BY-4.0

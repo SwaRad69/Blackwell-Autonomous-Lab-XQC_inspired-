@@ -2,11 +2,20 @@
 
 **Both research cycles and the CPU-only publication assessment are complete on 2026-12-17. The GPU queue is closed.**
 
+## Public release preparation
+
+- The user selected MIT for project-owned code and CC BY 4.0 for project-owned reports and data. [License terms](../README.md#license-and-citation) · [Citation](../CITATION.cff)
+- A fresh Windows checkout of the release files passed 15 CPU analysis and self-test commands across both cycles. The release attributes preserve LF bytes for archived source checks. Reviewers audited privacy and existing reference links, including the primary report sources. Some historical external URLs could not be reopened through the web index. No new research or GPU work was conducted.
+- The distributable snapshot excludes Git metadata and carries a SHA-256 list of its exact bytes. The original repository retains the full research chronology, checkpoints and negative results. Transient adapter identifiers in the raw evidence sustain the CUDA/DXGI provenance checks. The original manifest files retain historical working-tree hashes.
+- Staging the release-preparation changes was denied at `.git/index.lock`. The release files remain in the working tree alongside the local `blackwell-autonomous-lab-2026-12-17.zip` snapshot.
+
+## Publication assessment
+
 - Research baseline `00b245c` includes both completed cycles. Git records `9f6fa01` for Cycle 1, `84f52c8` for its skeptical review, and `00b245c` for Cycle 2. The user confirmed the GitHub checkpoints, and local tracking reflogs record corresponding push updates.
 - The final verdict is a technical report with a reproducible benchmark artifact. The matched PDL graph-port result supports a device-span improvement in short synthetic schedules, with holdout and longer-shape limitations. The [consolidated technical report](../reports/CONSOLIDATED_TECHNICAL_REPORT.md) and [consolidated autonomy report](../reports/CONSOLIDATED_AUTONOMY_REPORT.md) are the final deliverables.
 - Fresh CPU-only verification used independent Cycle 1 and PDL prior-art review assignments and recalculated all 684 PDL launch records, including the 546 records from the four frozen runs and holdout, and all 288 FP32 result words across both D2 cohorts. No new GPU workload was needed for the chosen publication format. The [Cycle 2 status](cycle2/STATUS.md) and original event logs record the completed research and historical gates.
 - The holdout guard recorded 3.781 s overall and 2.578 s of hardware monitoring. The [corrected review](../research/cycle2/pdl_review.md) records both definitions. All 184 original manifest entries verified in the starting working tree. Git normalizes line endings for 64 of them at `00b245c`, and their file contents agree after newline normalization. Raw records and frozen protocols are unchanged.
-- Publication checkpoint staging was denied at `.git/index.lock` under the managed filesystem profile. The assessment and corrections are preserved in the working tree. The existing research history remains at `00b245c`.
+- Publication assessment staging was denied at `.git/index.lock` in its original session. The local log and push-marked tracking reflog subsequently recorded the completed assessment at `ffc85ab`. The original research baseline remains `00b245c`.
 
 ## Cycle 1 closeout record
 

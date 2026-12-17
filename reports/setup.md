@@ -17,7 +17,7 @@ The project TOML and all six role TOMLs parsed. The project settings match the c
 
 Reviewed all seven skills (`autonomy-audit`, `experiment-analysis`, `gpu-microbenchmark-design`, `literature-and-novelty`, `reproducibility-audit`, `research-swarm`, and `safe-gpu-execution`) and all six registered roles (`architecture_scout`, `data_analyst`, `experiment_engineer`, `independent_auditor`, `literature_scout`, and `novelty_reviewer`). All skills named in role manifests exist. The execution skill requires Stage 02 for GPU launches, while the Stage 03 prompt contemplates gated GPU reproduction. Owner review is needed before a Stage 03 hardware rerun. CPU-only verification remains available.
 
-At the time of the Stage 00 probes, the workspace was under OneDrive and had no Git checkout. The README calls for a local directory outside OneDrive. The audit did not inspect sync settings. `references/prior-work` was absent, leaving the expected Stage 01 overlap review pending. The README assigns reference checkout setup to the user. See the [current checkpoint](../state/STATUS.md) for subsequent Git setup.
+At the time of the Stage 00 probes, the workspace was under OneDrive and had no Git checkout. The starter instructions recommended a local directory outside OneDrive and assigned reference checkout setup to the user. Sync settings were outside the audit. `references/prior-work` was absent, leaving the expected Stage 01 overlap review pending. See the [current checkpoint](../state/STATUS.md) for subsequent Git setup.
 
 ## Windows and CUDA inventory
 

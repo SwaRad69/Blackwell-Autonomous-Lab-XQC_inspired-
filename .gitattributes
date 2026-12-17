@@ -1,0 +1,2 @@
+# Archived checks use byte hashes of frozen source. Keep checkout text stable.
+* text=auto eol=lf
